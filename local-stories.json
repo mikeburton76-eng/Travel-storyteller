@@ -671,5 +671,109 @@
    "title": "Historic England",
    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1014594"
   }
+ },
+ {
+  "id": "heritage-doxey-pool",
+  "name": "Doxey Pool — the mermaid of the Roaches",
+  "subject": "Landscape folklore",
+  "lat": 53.162323,
+  "lon": -1.995473,
+  "text": "Up on the ridge path is Doxey Pool, a small pool with a much bigger reputation. In one local legend its resident is Jenny Greenteeth, a mermaid sometimes called the blue nymph. That is the tale attached to this particular patch of moorland water.",
+  "source": {
+   "kind": "heritage",
+   "title": "East Midlands Geological Society",
+   "url": "https://www.emgs.org.uk/uploads/1/4/9/1/149143154/mg20_4_2023_260_excursion_reports.pdf"
+  }
+ },
+ {
+  "id": "heritage-hen-cloud",
+  "name": "Hen Cloud",
+  "subject": "Local landscape history",
+  "lat": 53.150637,
+  "lon": -1.989493,
+  "text": "The cloud in this hill’s name has little to do with the weather. Staffordshire’s local history archive traces Hen Cloud to an Old English name for a steep rock. In the 1890s Philip Brocklehurst acquired the hill and helped visitors reach this landscape by building paths and bridges.",
+  "source": {
+   "kind": "heritage",
+   "title": "Staffordshire Past Track",
+   "url": "https://www.search.staffspasttrack.org.uk/Details.aspx?ResourceID=5502"
+  }
+ },
+ {
+  "id": "heritage-winking-man",
+  "name": "The Winking Man at Ramshaw Rocks",
+  "subject": "Geology",
+  "lat": 53.158383,
+  "lon": -1.971231,
+  "text": "A face seems to wink from the ridge beside the Leek to Buxton road. The trick depends on movement. From one angle a gap makes an eye in the sandstone profile; as the viewpoint changes, a pinnacle behind it briefly fills the gap.",
+  "source": {
+   "kind": "heritage",
+   "title": "Staffordshire Past Track",
+   "url": "https://www.search.staffspasttrack.org.uk/Details.aspx?ResourceID=26830"
+  }
+ },
+ {
+  "id": "heritage-roaches-ridge",
+  "name": "The Roaches gritstone ridge",
+  "subject": "Geology",
+  "lat": 53.172139,
+  "lon": -1.999855,
+  "text": "The long ridge above Upper Hulme is one part of a much larger gritstone landscape. Hen Cloud and Ramshaw Rocks are its neighbours. Together their rocky edges stand out above the moorland, giving this corner of Staffordshire its distinctive skyline.",
+  "source": {
+   "kind": "heritage",
+   "title": "Staffordshire Wildlife Trust",
+   "url": "https://www.staffs-wildlife.org.uk/nature-reserves/roaches"
+  }
+ },
+ {
+  "id": "heritage-brimham-idol",
+  "name": "Idol Rock, Brimham Rocks",
+  "subject": "Geology",
+  "lat": 54.08204,
+  "lon": -1.68646,
+  "text": "At Brimham Rocks a huge block of stone appears to balance on a foot far too small for it. This is the Idol. It is one of several named shapes among the rocks: nearby formations have earned the names Dancing Bear and Druids’ Writing Desk.",
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust",
+   "url": "https://www.nationaltrust.org.uk/visit/yorkshire/brimham-rocks/pastures-and-panoramas-walk-at-brimham-rocks"
+  }
+ },
+ {
+  "id": "heritage-dinas-emrys",
+  "name": "Dinas Emrys — the hill of the dragons",
+  "subject": "Landscape folklore",
+  "lat": 53.021802,
+  "lon": -4.079289,
+  "text": "On this hill above Nant Gwynant, a tower foundation and defensive banks survive. Welsh legend gives the hill a hidden landscape too: beneath it lay a pool concealing two dragons, one red and one white. They belong to the story of Merlin and the troubled stronghold.",
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust",
+   "url": "https://heritagerecords.nationaltrust.org.uk/HBSMR/MonRecord.aspx?uid=MNA135979"
+  }
+ },
+ {
+  "id": "heritage-old-man-storr",
+  "name": "The Old Man of Storr",
+  "subject": "Geology",
+  "lat": 57.496653,
+  "lon": -6.160821,
+  "text": "On Skye a solitary-looking figure stands in front of the Trotternish ridge. Seen closer, the Old Man is one of a whole gathering of rock pinnacles. Their shapes can look almost human, especially when the taller spire stands out against the sky.",
+  "source": {
+   "kind": "heritage",
+   "title": "Discover the Highlands and Islands",
+   "url": "https://discoverhighlandsandislands.scot/en/tapestry/the-old-man-of-storr"
+  }
+ },
+ {
+  "id": "heritage-loughareema",
+  "name": "Loughareema — the vanishing lake",
+  "subject": "Geology",
+  "lat": 55.15688,
+  "lon": -6.10641,
+  "text": "The hollow beside the Antrim coast road can hold a lake on one visit and look strangely empty on another. At Loughareema the water level sometimes falls gradually and sometimes drops suddenly. That real change in the landscape earned it the name Vanishing Lake.",
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review, Northern Ireland",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=12"
+  }
  }
 ]
