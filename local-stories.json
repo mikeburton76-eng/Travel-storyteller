@@ -775,5 +775,44 @@
    "title": "Earth Science Conservation Review, Northern Ireland",
    "url": "https://www2.habitas.org.uk/escr/summary.php?item=12"
   }
+ },
+ {
+  "id": "heritage-haunted-gallery",
+  "name": "Hampton Court Palace — the Haunted Gallery",
+  "subject": "Ghost folklore",
+  "lat": 51.4036,
+  "lon": -0.3376,
+  "text": "A palace ghost story tells of Catherine Howard hurrying along this gallery to plead with Henry VIII. Historic Royal Palaces records how visitors in the nineteenth century already told stories about seeing her here. The sighting belongs to palace folklore.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Royal Palaces",
+   "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/hampton-court-palace-in-the-19th-century/"
+  }
+ },
+ {
+  "id": "heritage-brodick-ghosts",
+  "name": "Brodick Castle",
+  "subject": "Ghost folklore",
+  "lat": 55.5946,
+  "lon": -5.1507,
+  "text": "Brodick Castle on Arran has two very different figures in its ghost lore. One is known as the Grey Lady; the other is a white stag. The National Trust for Scotland records both as reported sightings in the storytelling tradition of the estate.",
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust for Scotland",
+   "url": "https://www.nts.org.uk/stories/scottish-ghost-stories-witches-murder-and-folklore"
+  }
+ },
+ {
+  "id": "heritage-port-arthur-ghosts",
+  "name": "Port Arthur Historic Site",
+  "subject": "Ghost folklore",
+  "lat": -43.1465,
+  "lon": 147.8517,
+  "text": "At Port Arthur in Tasmania, ghost stories have a history of their own. The historic site dates documented accounts to 1870. Stories from generations of residents and visitors now feature in lantern-lit tours of the former penal settlement.",
+  "source": {
+   "kind": "heritage",
+   "title": "Port Arthur Historic Site",
+   "url": "https://portarthur.org.au/ghost-tour/"
+  }
  }
 ]

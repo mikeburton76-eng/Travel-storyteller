@@ -39,6 +39,18 @@ function fromPage(page){
   !P.allowed(name,intro)||P.sourceMarkup.test(intro)||/^(?:List of|History of|Timeline of) /i.test(name))return null;
  const sentences=completeSentences(intro),first=sentences[0];
  if(!first||first.length>450||/\b(?:is|was) an? (?:[\w-]+ ){0,3}(?:film|actor|novelist|politician|singer|footballer)\b/i.test(first))return null;
+ // Match a reported tradition about the mapped place itself.
+ const placeType=/\b(?:castle|palace|mansion|manor house|hotel|inn|theatre|theater|fort|prison|lighthouse|abbey|historic house)\b/i;
+ const attributed=/\b(?:is|was) (?:said|reputed|believed|reported) to be haunted\b|\bis reportedly haunted\b/i;
+ const siteName=name.replace(/\s*\([^)]*\)$/, '').toLowerCase();
+ const ghost=placeType.test(first) && sentences.slice(0,4).find(s=>{
+  const start=s.toLowerCase().replace(/^the /,'');
+  return s.length<=430 && attributed.test(s) &&
+   (start.startsWith(siteName.replace(/^the /,'')+' ') || /^(?:it|(?:the |this )(?:castle|palace|house|hotel|inn|theatre|theater|fort|prison|lighthouse|abbey)) (?:is|was) /i.test(s));
+ });
+ if(ghost)return {...fields('Ghost folklore'),id:'wiki-'+page.pageid,name,title:name,
+  reason:ghost===first?first:first+' '+ghost,background:ghost,coord:{lat:coord.lat,lon:coord.lon},
+  source:{kind:'wikipedia',title:name,url:'https://en.wikipedia.org/?curid='+page.pageid},selectionBasis:'source'};
  const formerIndustry=/\b(?:former|disused|abandoned|converted) (?:[\w-]+ ){0,2}(?:quarry|mine|mill|colliery|ironworks|factory|brickworks|power station|shipyard)\b/i;
  const newUse=/\b(?:now (?:houses|forms|serves as|an?|part of)|became (?:an?|part of)|converted into)\b[^.!?]{0,65}\b(?:museum|reserve|park|gallery|hotel|trail|theatre|gardens?)\b/i;
  const reuse= formerIndustry.test(first) && !/\b(?:near|beside|overlooking|opposite) (?:an? |the )?(?:former|disused)/i.test(first)

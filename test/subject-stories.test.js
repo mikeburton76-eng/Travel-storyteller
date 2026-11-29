@@ -51,3 +51,11 @@ test('industrial reuse keeps the sourced later use and excludes a neighbouring q
  assert.equal(story.subject,'Industrial heritage');assert.match(story.reason,/now a nature reserve/);
  assert.notEqual(S.fromPage({...page,extract:'Example House stands beside a former quarry. It is now a hotel.'})?.subject,'Industrial heritage');
 });
+
+test('ghost folklore requires an attributed account about the mapped place',()=>{
+ const page={title:'Beacon Castle',pageid:84,coordinates:[{lat:-32,lon:151}]};
+ const match=text=>S.fromPage({...page,extract:text})?.subject;
+ assert.equal(match('Beacon Castle is a ruined castle above the coast. The castle is said to be haunted by a former keeper.'),'Ghost folklore');
+ assert.notEqual(match('Beacon Castle is a ruined castle. A nearby inn is said to be haunted.'),'Ghost folklore');
+ assert.notEqual(match('Beacon Castle is a ruined castle where a ghost film was made.'),'Ghost folklore');
+});
