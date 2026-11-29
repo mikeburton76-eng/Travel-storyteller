@@ -44,3 +44,10 @@ test('the expanded catalogue supplies local plaque stories to Explore and route 
  assert.ok(plan.items.some(x=>x.id===plaque.id));
  assert.match(drive.narration(plaque),/stations/i);
 });
+
+test('industrial reuse keeps the sourced later use and excludes a neighbouring quarry',()=>{
+ const page={title:'Example Works',pageid:77,coordinates:[{lat:53,lon:-2}]};
+ const story=S.fromPage({...page,extract:'Example Works is a former limestone quarry. Production ended in 1930. The site is now a nature reserve.'});
+ assert.equal(story.subject,'Industrial heritage');assert.match(story.reason,/now a nature reserve/);
+ assert.notEqual(S.fromPage({...page,extract:'Example House stands beside a former quarry. It is now a hotel.'})?.subject,'Industrial heritage');
+});

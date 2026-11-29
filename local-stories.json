@@ -515,5 +515,161 @@
    "title": "National Film Archive of Japan location database",
    "url": "https://jl-db.nfaj.go.jp/en/location/280212001/"
   }
+ },
+ {
+  "id": "heritage-grin-low",
+  "name": "Grin Low lime burners",
+  "subject": "Industrial heritage",
+  "lat": 53.2441,
+  "lon": -1.926533,
+  "text": "Some of the people who quarried this hillside lived inside its waste heaps. Lime ash hardened over time, and workers hollowed it out to make shelters. Lime burning on Grin Low is documented as far back as the seventeenth century.",
+  "source": {
+   "kind": "heritage",
+   "title": "Derbyshire Historic Environment Record",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR371"
+  }
+ },
+ {
+  "id": "heritage-bugsworth",
+  "name": "Bugsworth Basin and the limestone tramway",
+  "subject": "Industrial heritage",
+  "lat": 53.334904,
+  "lon": -1.968425,
+  "text": "Why did this village need such a large canal basin? Tramway wagons brought limestone down from the quarries around Dove Holes. At Bugsworth, the stone could change from wheels to water for the next part of its journey.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1021384"
+  }
+ },
+ {
+  "id": "heritage-hulmes-vale",
+  "name": "Tideswell Moor enclosure beside Batham Gate",
+  "subject": "Archaeology",
+  "lat": 53.310907,
+  "lon": -1.792094,
+  "text": "A low bank north of Hulmes Vale Farm traces an enclosure beside Batham Gate. Surveyors have disagreed about which came first: one thought the Roman road cut an older bank, another that people built the bank against the road. The earthworks leave the question open.",
+  "source": {
+   "kind": "heritage",
+   "title": "Derbyshire Historic Environment Record",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR1710"
+  }
+ },
+ {
+  "id": "heritage-tideslow-rake",
+  "name": "Tideslow Rake lead workings",
+  "subject": "Industrial heritage",
+  "lat": 53.298383,
+  "lon": -1.770624,
+  "text": "The long scar at Tideslow follows a vein of lead ore. Water flowing through channels helped miners separate heavy ore from lighter waste. The remains include settling pits, winding platforms and the ruins of a small lime kiln.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1014591"
+  }
+ },
+ {
+  "id": "heritage-tides-low-barrow",
+  "name": "Tides Low burial mound and lime kiln",
+  "subject": "Archaeology",
+  "lat": 53.298259,
+  "lon": -1.776536,
+  "text": "This burial mound had a surprising second life. People dug into its eastern side for limestone and burned it in a small kiln. In the twentieth century the kiln remains even served as a henhouse. The henhouse has since disappeared.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1008819"
+  }
+ },
+ {
+  "id": "heritage-millers-dale-quarry",
+  "name": "Miller’s Dale Quarry nature reserve",
+  "subject": "Industrial heritage",
+  "lat": 53.255618,
+  "lon": -1.787115,
+  "text": "Limestone was quarried and burned here until 1930. Today fragrant orchids grow on the old quarry floor. The thin soil left by the workings gives wildflowers a chance because vigorous grasses struggle to crowd them out.",
+  "source": {
+   "kind": "heritage",
+   "title": "Derbyshire Wildlife Trust",
+   "url": "https://www.derbyshirewildlifetrust.org.uk/nature-reserves/millers-dale-quarry"
+  }
+ },
+ {
+  "id": "heritage-tideswell-dale-quarry",
+  "name": "Tideswell Dale picnic quarry",
+  "subject": "Industrial heritage",
+  "lat": 53.261427,
+  "lon": -1.769097,
+  "text": "Above the dale path lies an old quarry with a grassy floor. A place once worked for stone became a spot for picnic tables. The approach leaves the main path and climbs a steep, rough slope.",
+  "source": {
+   "kind": "heritage",
+   "title": "Accessible Derbyshire",
+   "url": "https://www.accessiblederbyshire.org/things-to-do/perfect-picnic-spots/tideswell-dale/"
+  }
+ },
+ {
+  "id": "heritage-dinorwig-workshops",
+  "name": "Dinorwig quarry workshops at Gilfach Ddu",
+  "subject": "Industrial heritage",
+  "lat": 53.1206,
+  "lon": -4.1151,
+  "text": "Dinorwig quarry needed workshops of its own beneath Elidir mountain. Those Victorian buildings became the National Slate Museum. The place where workers kept the quarry running now preserves the history of their trade.",
+  "source": {
+   "kind": "heritage",
+   "title": "Museum Wales",
+   "url": "https://museum.wales/slate/about/"
+  }
+ },
+ {
+  "id": "heritage-bonawe",
+  "name": "Bonawe Iron Furnace",
+  "subject": "Industrial heritage",
+  "lat": 56.436548,
+  "lon": -5.229714,
+  "text": "Ships brought iron ore from northern England to this Highland furnace. The attraction was the woodland nearby: its charcoal fuelled the works. A quay, homes, a school and a church grew up around an industry whose main raw material arrived by sea.",
+  "source": {
+   "kind": "heritage",
+   "title": "West of Scotland Archaeology Service",
+   "url": "https://www.wosas.net/wosas_site.php?id=1676"
+  }
+ },
+ {
+  "id": "heritage-belfast-drawing-offices",
+  "name": "Harland and Wolff Drawing Offices",
+  "subject": "Industrial heritage",
+  "lat": 54.6082,
+  "lon": -5.9092,
+  "text": "Before Titanic could take shape on the slipway, it took shape on paper. Designers worked in Harland and Wolff’s drawing offices here. The former headquarters and drawing offices now form part of Titanic Hotel Belfast.",
+  "source": {
+   "kind": "heritage",
+   "title": "Maritime Belfast Trust",
+   "url": "https://www.maritimebelfast.com/our-heritage/drawing-offices-hq-building-hotel-project/"
+  }
+ },
+ {
+  "id": "heritage-putwell-hill",
+  "name": "Putwell Hill Mine",
+  "subject": "Industrial heritage",
+  "lat": 53.242528,
+  "lon": -1.740369,
+  "text": "Miners worked this hillside for lead in the sixteenth and seventeenth centuries. Later workers came for a different mineral, calcite, and continued until 1931. Walled enclosures helped keep livestock off contaminated ground.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1412909"
+  }
+ },
+ {
+  "id": "heritage-true-blue",
+  "name": "True Blue lead mine",
+  "subject": "Industrial heritage",
+  "lat": 53.208816,
+  "lon": -1.734838,
+  "text": "At True Blue a circular enclosure marks where a horse once walked round and round to power winding gear. A hollow marks the centre post. Nearby Trueblue Lane carried packhorses between workings in this lead-mining landscape.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1014594"
+  }
  }
 ]

@@ -8,7 +8,8 @@ const rules=[
  ['Filming locations',/\b(?:filming location|filmed (?:here|at)|used as a (?:film set|location for filming))\b/i],
  ['Former uses of buildings',/\b(?:converted (?:into|from)|housed in (?:a|the) former|originally (?:a|an|built as))\b/i],
  ['Old railways',/\b(?:former railway|rail trail|heritage railway|disused railway|railway viaduct)\b/i],
- ['Mines and quarries',/\b(?:lead|copper|coal|slate|salt|tin|iron|gold) (?:mine|quarry|colliery)\b/i],
+ ['Mines and quarries',/\b(?:limestone|sandstone|granite|marble|lead|copper|coal|slate|salt|tin|iron|gold) (?:mine|quarry|colliery)\b/i],
+ ['Industrial heritage',/\b(?:lime ?kilns?|ironworks|brickworks|steelworks)\b/i],
  ['Mills',/\b(?:cotton mill|textile mill|watermill|water mill|flour mill|spinning mill|windmill)\b/i],
  ['Geology',/\b(?:limestone cave|basalt columns|volcanic plug|limestone gorge|geological formation)\b/i],
  ['Animal stories',/\b(?:seabird colony|breeding colony|breeding seabirds|wildlife sanctuary|zoological garden|safari park|puffins|gannets)\b/i],
@@ -38,6 +39,13 @@ function fromPage(page){
   !P.allowed(name,intro)||P.sourceMarkup.test(intro)||/^(?:List of|History of|Timeline of) /i.test(name))return null;
  const sentences=completeSentences(intro),first=sentences[0];
  if(!first||first.length>450||/\b(?:is|was) an? (?:[\w-]+ ){0,3}(?:film|actor|novelist|politician|singer|footballer)\b/i.test(first))return null;
+ const formerIndustry=/\b(?:former|disused|abandoned|converted) (?:[\w-]+ ){0,2}(?:quarry|mine|mill|colliery|ironworks|factory|brickworks|power station|shipyard)\b/i;
+ const newUse=/\b(?:now (?:houses|forms|serves as|an?|part of)|became (?:an?|part of)|converted into)\b[^.!?]{0,65}\b(?:museum|reserve|park|gallery|hotel|trail|theatre|gardens?)\b/i;
+ const reuse= formerIndustry.test(first) && !/\b(?:near|beside|overlooking|opposite) (?:an? |the )?(?:former|disused)/i.test(first)
+  && sentences.slice(0,4).find(s=>s.length<=430 && newUse.test(s) && (s===first || /^(?:It|The (?:site|quarry|mine|mill|building|works))\b/i.test(s)));
+ if(reuse)return {...fields('Industrial heritage'),id:'wiki-'+page.pageid,name,title:name,
+  reason:reuse===first?first:first+' '+reuse,background:intro.slice(0,1800),coord:{lat:coord.lat,lon:coord.lon},
+  source:{kind:'wikipedia',title:name,url:'https://en.wikipedia.org/?curid='+page.pageid},selectionBasis:'source'};
  let subject,hook;
  for(const sentence of sentences){
   if(sentence.length>430)continue;
