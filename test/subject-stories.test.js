@@ -59,3 +59,12 @@ test('ghost folklore requires an attributed account about the mapped place',()=>
  assert.notEqual(match('Beacon Castle is a ruined castle. A nearby inn is said to be haunted.'),'Ghost folklore');
  assert.notEqual(match('Beacon Castle is a ruined castle where a ghost film was made.'),'Ghost folklore');
 });
+
+test('mapped landscape legends retain their attribution and skip unrelated tales',()=>{
+ const page={title:'Example Falls',pageid:970,coordinates:[{lat:-44,lon:169}]};
+ const from=extract=>S.fromPage({...page,extract});
+ const opening='Example Falls is a waterfall above the valley. ';
+ const story=from(opening+'According to local legend, the waterfall conceals a lost bell.');
+ assert.equal(story.subject,'Landscape folklore');assert.match(story.reason,/According to local legend/);
+ assert.notEqual(from(opening+'According to local legend, a nearby inn conceals a lost bell.')?.subject,'Landscape folklore');
+});

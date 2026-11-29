@@ -814,5 +814,200 @@
    "title": "Port Arthur Historic Site",
    "url": "https://portarthur.org.au/ghost-tour/"
   }
+ },
+ {
+  "pageId": 9971,
+  "name": "Eden Project",
+  "subject": "Industrial heritage",
+  "lat": 50.36194444,
+  "lon": -4.74472222,
+  "text": "The great domes near St Austell sit in a hollow made by people. Digging out china clay left a pit where the Eden Project later planted gardens. The shape of the old workings still sets the scene for the plants growing inside them.",
+  "source": {
+   "kind": "heritage",
+   "title": "Eden Project",
+   "url": "https://www.edenproject.com/media-relations/stunning-unreleased-imagery-shows-the-breathtaking-beauty-of-the-eden-project"
+  }
+ },
+ {
+  "pageId": 2839033,
+  "name": "Botallack Mine",
+  "subject": "Industrial heritage",
+  "lat": 50.14,
+  "lon": -5.69083333,
+  "text": "The engine houses below the cliffs mark only the landward edge of this mine. Its workings reached beneath the Atlantic. From the coast, much of the ground that the miners knew is hidden under the water.",
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust",
+   "url": "https://www.nationaltrust.org.uk/visit/cornwall/botallack/botallack-and-kenidjack-coastal-walk"
+  }
+ },
+ {
+  "pageId": 381586,
+  "name": "Whitby Abbey",
+  "subject": "Landscape folklore",
+  "lat": 54.489,
+  "lon": -0.608,
+  "text": "One Whitby legend gives the ruined abbey a bell tower of sorts out at sea. The story says its lost bells can still be heard ringing beneath the waves. English Heritage tells the tale among the traditions of this headland.",
+  "source": {
+   "kind": "heritage",
+   "title": "English Heritage",
+   "url": "https://www.english-heritage.org.uk/visit/places/whitby-abbey/"
+  }
+ },
+ {
+  "pageId": 20550,
+  "name": "Maeshowe",
+  "subject": "Neolithic archaeology",
+  "lat": 58.9966,
+  "lon": -3.1882,
+  "text": "The long entrance to this Orkney tomb does something remarkable around midwinter. As the sun sets, its light reaches along the passage into the chamber. The effect depends on an alignment chosen by the builders around five thousand years ago.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland",
+   "url": "https://www.historicenvironment.scot/protect-and-care/protected-historic-places/world-heritage-sites/heart-of-neolithic-orkney/"
+  }
+ },
+ {
+  "id": "heritage-great-orme-copper-mines",
+  "name": "Great Orme Copper Mines",
+  "subject": "Bronze Age archaeology",
+  "lat": 53.3309,
+  "lon": -3.8477,
+  "text": "What did people use to mine copper in the Bronze Age? At Great Orme the excavators found thousands of stone hammers and tens of thousands of pieces of bone tools. The objects left underground tell a different story from the metal that gives the age its name.",
+  "source": {
+   "kind": "heritage",
+   "title": "Great Orme Mines",
+   "url": "https://www.greatormemines.info/wp-content/uploads/2022/12/article.pdf"
+  }
+ },
+ {
+  "id": "heritage-caerphilly-castle",
+  "name": "Caerphilly Castle",
+  "subject": "Ghost folklore",
+  "lat": 51.5761,
+  "lon": -3.22,
+  "text": "In the castle’s ghost lore a woman in green moves between the turrets. Visit Wales recounts the tradition that she hopes to find her lost love. It is a tale attached to the towers and their silhouette across the moat.",
+  "source": {
+   "kind": "heritage",
+   "title": "Visit Wales",
+   "url": "https://traveltrade.visitwales.com/itineraries/heritage-and-culture/haunted-wales"
+  }
+ },
+ {
+  "pageId": 20588519,
+  "name": "Nendrum Monastery",
+  "subject": "Industrial heritage",
+  "lat": 54.498,
+  "lon": -5.648,
+  "text": "The changing water level in Strangford Lough once did work for the people living here. Excavations on the shore revealed a tide mill in use in the early seventh century, a clue to the importance of this island monastery.",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities, Northern Ireland",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/nendrum-ecclesiastical-site"
+  }
+ },
+ {
+  "pageId": 13257595,
+  "name": "Zollverein Coal Mine Industrial Complex",
+  "subject": "Industrial heritage",
+  "lat": 51.49138889,
+  "lon": 7.04611111,
+  "text": "The striking industrial buildings at Essen belonged to a much larger working landscape. Railway lines, coal pits, coking plants and miners’ housing all formed part of Zollverein. Even the buildings that handled coal were designed with unusual architectural care.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/975/"
+  }
+ },
+ {
+  "pageId": 2244899,
+  "name": "Humberstone and Santa Laura Saltpeter Works",
+  "subject": "Industrial heritage",
+  "lat": -20.209,
+  "lon": -69.805,
+  "text": "In the dry Chilean pampas, workers processed saltpeter for farms an ocean away. People from Chile, Peru and Bolivia lived in company towns here. Their shared life produced a distinctive culture whose people were known as pampinos.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1178/"
+  }
+ },
+ {
+  "pageId": 3017307,
+  "name": "Tomioka Silk Mill",
+  "subject": "Industrial heritage",
+  "lat": 36.25527778,
+  "lon": 138.88777778,
+  "text": "Why build a mechanised silk mill here in 1872? The surrounding region already produced silkworm cocoons, and fresh water and fuel were available. Japanese planners and French engineers brought machinery to a landscape that already knew silk.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/uploads/nominations/1449.pdf"
+  }
+ },
+ {
+  "pageId": 1478613,
+  "name": "Vemork",
+  "subject": "Industrial heritage",
+  "lat": 59.87111111,
+  "lon": 8.49138889,
+  "text": "It took a mountain landscape to make fertiliser from air. Falling water supplied the electricity that industry around Rjukan needed to use atmospheric nitrogen. Workers’ towns, railways and ferries connected this inland industry to the ports.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1486/"
+  }
+ },
+ {
+  "id": "heritage-mapungubwe-hill",
+  "name": "Mapungubwe Hill",
+  "subject": "Archaeology",
+  "lat": -22.1925,
+  "lon": 29.2389,
+  "text": "Where people lived once marked their standing in this kingdom. The hilltop was a royal residence, with other homes on the ground below. Finds including beads, porcelain and shells link this inland settlement to long-distance trade.",
+  "source": {
+   "kind": "heritage",
+   "title": "South African National Parks",
+   "url": "https://www.sanparks.org/parks/mapungubwe/explore/heritage/mapungubwe-hill"
+  }
+ },
+ {
+  "pageId": 246939,
+  "name": "Head-Smashed-In Buffalo Jump",
+  "subject": "Archaeology",
+  "lat": 49.74944444,
+  "lon": -113.625,
+  "text": "The cliff is only one part of this Alberta site. Marked trails above it and traces of a camp below show how generations of Plains people used their knowledge of bison and the shape of the land. The archaeological record stretches back nearly six thousand years.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/158/"
+  }
+ },
+ {
+  "pageId": 1086080,
+  "name": "Moeraki Boulders",
+  "subject": "Landscape folklore",
+  "lat": -45.345275,
+  "lon": 170.82606111,
+  "text": "In a tradition recounted by Ngāi Tahu, the boulders on this stretch of coast are cargo spilled by the ancestral canoe Arai te Uru. The telling continues along the shore: a reef at Shag Point represents the canoe itself.",
+  "source": {
+   "kind": "heritage",
+   "title": "Ngāi Tahu — Te Karaka",
+   "url": "https://ngaitahu.iwi.nz/assets/Documents/TeKaraka04.pdf"
+  }
+ },
+ {
+  "pageId": 1380998,
+  "name": "Fort Monroe",
+  "subject": "Ghost folklore",
+  "lat": 37.00361111,
+  "lon": -76.3075,
+  "text": "At Fort Monroe, a soldier in an attic and chairs that rock by themselves feature in local ghost stories. The fort authority has retold them on walks through the buildings. They belong to the storytelling history of this Virginia post.",
+  "source": {
+   "kind": "heritage",
+   "title": "US National Park Service",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=030E9788-E482-58B9-D8C1896E450736C1"
+  }
  }
 ]

@@ -51,6 +51,14 @@ function fromPage(page){
  if(ghost)return {...fields('Ghost folklore'),id:'wiki-'+page.pageid,name,title:name,
   reason:ghost===first?first:first+' '+ghost,background:ghost,coord:{lat:coord.lat,lon:coord.lon},
   source:{kind:'wikipedia',title:name,url:'https://en.wikipedia.org/?curid='+page.pageid},selectionBasis:'source'};
+ // Keep the tradition tied to the mapped natural feature and preserve its attribution.
+ const feature=/\b(?:rock formation|rock pillar|pinnacle|boulder|pool|lake|cave|waterfall|hill|mountain|island)s?\b/i;
+ const legend=feature.test(first) && sentences.slice(0,4).find(s=>
+  s.length<=430 && /^(?:according to (?:a |an |the )?(?:[\w’-]+ ){0,3}(?:legend|tradition)|(?:a |the )?(?:local |oral )?(?:legend|tradition) (?:says|holds|tells))\b/i.test(s) &&
+  (s.toLowerCase().includes(siteName) || /\b(?:this|the|these) (?:boulders?|rocks?|pool|lake|cave|waterfall|hill|mountain|island)\b/i.test(s)));
+ if(legend)return {...fields('Landscape folklore'),id:'wiki-'+page.pageid,name,title:name,
+  reason:legend===first?first:first+' '+legend,background:legend,coord:{lat:coord.lat,lon:coord.lon},
+  source:{kind:'wikipedia',title:name,url:'https://en.wikipedia.org/?curid='+page.pageid},selectionBasis:'source'};
  const formerIndustry=/\b(?:former|disused|abandoned|converted) (?:[\w-]+ ){0,2}(?:quarry|mine|mill|colliery|ironworks|factory|brickworks|power station|shipyard)\b/i;
  const newUse=/\b(?:now (?:houses|forms|serves as|an?|part of)|became (?:an?|part of)|converted into)\b[^.!?]{0,65}\b(?:museum|reserve|park|gallery|hotel|trail|theatre|gardens?)\b/i;
  const reuse= formerIndustry.test(first) && !/\b(?:near|beside|overlooking|opposite) (?:an? |the )?(?:former|disused)/i.test(first)
