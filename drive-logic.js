@@ -45,7 +45,7 @@
    const interactive=/\b(world of illusions|camera obscura|science cent(?:re|er)|children[’']s museum|chocolatarium)\b/i.test(item.name);
    const family=(!heritage||interactive)&&!walk&&sections.has('family');
    const displayCategory=item.eventArea||sections.has('events')?'events':walk?'walks':family?'family':'attractions';
-   return {...item,displayCategory,familyActivity:!!item.familyActivity||sections.has('family'),
+   return {...item,displayCategory,photoSpot:!!item.photoSpot||sections.has('photos'),familyActivity:!!item.familyActivity||sections.has('family'),
     image:placePhoto({...item,image:item.image||records.find(x=>x.image)?.image||null}),
     background:item.background||records.find(x=>x.background)?.background||''};
   });

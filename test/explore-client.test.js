@@ -1,9 +1,9 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path');
 class Element {constructor(){this.children=[];this.style={};this.attrs={};this.events={};this.hidden=false;this.value='';this.textContent='';this.open=false}before(node){this.beforeNode=node}after(node){this.afterNode=node}removeAttribute(k){delete this.attrs[k]}replaceChildren(...c){this.children=c}append(...c){this.children.push(...c)}setAttribute(k,v){this.attrs[k]=v}addEventListener(k,fn){this.events[k]=fn}showModal(){this.open=true}close(){this.open=false;this.events.close?.()}}
-function app(fetchImpl,search='',extras={}){const nodes={},document={hidden:false,body:new Element(),getElementById:id=>nodes[id]??=new Element(),createElement:()=>new Element(),createTextNode:text=>({textContent:text}),addEventListener(){}};const context=vm.createContext({document,navigator:{},console,Date,setInterval(){},setTimeout,clearTimeout,AbortController,URLSearchParams,location:{search},fetch:fetchImpl,...extras});vm.runInContext(fs.readFileSync(path.join(__dirname,'../explore-client.js'),'utf8'),context);return{nodes,run:source=>vm.runInContext(source,context)}}
+function app(fetchImpl,search='',extras={}){const nodes={},document={hidden:false,body:new Element(),getElementById:id=>nodes[id]??=new Element(),createElement:()=>new Element(),createTextNode:text=>({textContent:text}),addEventListener(){}};const context=vm.createContext({DriveLogic:require('../drive-logic'),document,navigator:{},console,Date,setInterval(){},setTimeout,clearTimeout,AbortController,URLSearchParams,location:{search},fetch:fetchImpl,...extras});vm.runInContext(fs.readFileSync(path.join(__dirname,'../explore-client.js'),'utf8'),context);return{nodes,run:source=>vm.runInContext(source,context)}}
 const fixture={location:{label:'Sample Town',mode:'area'},overview:'A town by a river.',coverage:{notes:[]},sources:[],checkedAt:'2026-10-28T12:00:00Z',cacheUntil:'2026-10-28T18:00:00Z',selectionMode:'ai',items:[{id:'a',name:'A garden',title:'A garden',theme:'nature',section:'attractions',reason:'<img src=x onerror=alert(1)>',background:'Source background.',coord:{lat:1,lon:2},distanceKm:1,source:{title:'Garden source',url:'https://en.wikipedia.org/wiki/Garden'},image:null}]};
-test('renders categories, candid empty sections, literal external text and accessible reading panel',()=>{const a=app();a.run('guide='+JSON.stringify(fixture)+';render()');assert.equal(a.nodes.cards.children.length,1);assert.equal(a.nodes.tabs.children.length,2);assert.equal(a.nodes.tabs.children[0].attrs['aria-pressed'],'true');assert.match(a.nodes.cards.children[0].children[1].children[2].textContent,/<img/);a.run('openItem(guide.items[0])');assert.equal(a.nodes.dialog.open,true);assert.equal(a.nodes.detailBackground.textContent,'Source background.');a.run('selected="gems";render()');assert.equal(a.nodes.tabs.children[0].attrs['aria-pressed'],'true');assert.equal(a.nodes.cards.children.length,1);});
+test('renders categories, candid empty sections, literal external text and accessible reading panel',()=>{const a=app();const title='<img src=x onerror=alert(1)>';const background='Visitors can follow the riverside path through the garden.';const item={...fixture.items[0],title,reason:'The garden overlooks the town square.',background};a.run('guide='+JSON.stringify({...fixture,items:[item]})+';render()');assert.equal(a.nodes.cards.children.length,1);assert.equal(a.nodes.tabs.children.length,1);assert.equal(a.nodes.tabs.children[0].attrs['aria-pressed'],'true');const heading=a.nodes.cards.children[0].children[1].children[1].children[0];assert.equal(heading.textContent,title);assert.equal(heading.children.length,0);a.run('openItem(guide.items[0])');assert.equal(a.nodes.dialog.open,true);assert.equal(a.nodes.detailBackground.textContent,background);a.run('selected="gems";render()');assert.equal(a.nodes.tabs.children[0].attrs['aria-pressed'],'true');assert.equal(a.nodes.cards.children.length,1);});
 test('latest search wins even when an older response arrives afterwards',async()=>{const pending=[];const a=app(()=>new Promise(resolve=>pending.push(resolve)));const first=a.run('explore({place:"First"})'),second=a.run('explore({place:"Second"})');pending[1]({ok:true,json:async()=>({...fixture,location:{label:'Second',mode:'area'}})});await second;pending[0]({ok:true,json:async()=>({...fixture,location:{label:'First',mode:'area'}})});await first;assert.equal(a.nodes.locationName.textContent,'Second');assert.equal(a.nodes.searchBtn.disabled,false);});
 test('shows provisional cards before the completed guide and keeps categories usable',async()=>{
  let requests=0;
@@ -24,15 +24,15 @@ test('specialist trial is explicitly selected and carried with the search reques
 test('categories fold legacy sections and retain photo labels',()=>{
  const a=app();const base=fixture.items[0];
  const items=[{...base,id:'building',name:'Town Hall',theme:'architecture',section:'buildings'},{...base,id:'museum',name:'Town Museum',theme:'culture',section:'museums'},{...base,id:'garden',section:'attractions',name:'Town Gardens'},{...base,id:'garden',section:'walks',name:'Town Gardens'},{...base,id:'garden',section:'photos',name:'Town Gardens'}];
- a.run('guide='+JSON.stringify({...fixture,items})+';selected="history";render()');assert.equal(a.nodes.cards.children.filter(x=>x.className==='card').length,2);assert.equal(a.nodes.cards.children.length,2);
- a.run('selected="walks";render()');assert.equal(a.nodes.cards.children.length,1);assert.equal(a.nodes.cards.children[0].children[1].children[0].textContent,'Walk');
+ a.run('guide='+JSON.stringify({...fixture,items})+';selected="attractions";render()');assert.equal(a.nodes.cards.children.filter(x=>x.className==='card').length,2);assert.equal(a.nodes.cards.children.length,2);
+ a.run('selected="walks";render()');assert.equal(a.nodes.cards.children.length,1);assert.equal(a.nodes.cards.children[0].children[1].children[0].textContent,'Place to see');
  assert.ok(a.nodes.cards.children[0].children[1].children.some(x=>x.textContent==='📷 Photo spot'));
  a.run('openItem(guide.items[1])');assert.equal(a.nodes.detailKind.textContent,'Museum or gallery');
 });
 
 test('empty categories are hidden only when complete and an empty guide has no dead-end buttons',()=>{
- const a=app();a.run('guide='+JSON.stringify({...fixture,complete:false})+';render()');assert.equal(a.nodes.tabs.children.length,4);
- a.run('guide.complete=true;selected="family";render()');assert.equal(a.nodes.tabs.children.length,2);assert.equal(a.nodes.tabs.children[0].attrs['aria-pressed'],'true');
+ const a=app();a.run('guide='+JSON.stringify({...fixture,complete:false})+';render()');assert.equal(a.nodes.tabs.children.length,3);
+ a.run('guide.complete=true;selected="family";render()');assert.equal(a.nodes.tabs.children.length,1);assert.equal(a.nodes.tabs.children[0].attrs['aria-pressed'],'true');
  a.run('guide.items=[];render()');assert.equal(a.nodes.tabs.children.length,0);assert.equal(a.nodes.results.hidden,true);assert.match(a.nodes.categoryMsg.textContent,/No supported suggestions/);
 });
 test('visitor information appears separately from attraction categories with its source and map',()=>{
@@ -73,7 +73,7 @@ test('food navigation carries the selected place and coordinates without changin
 
 test('returning from Food restores the guide without another AI request',()=>{
  let saved;const state={save:(key,value)=>{if(key==='explore')saved=value},load:()=>null};
- const a=app(()=>assert.fail('No request expected'),'',{DiscoverReturnState:state});a.run('guide='+JSON.stringify(fixture)+';render()');a.nodes.place.value='Sample Town';a.nodes.foodTile.events.click();assert.equal(saved.guide.location.label,'Sample Town');
+ const a=app(()=>assert.fail('No request expected'),'',{DiscoverReturnState:state});a.run('guide='+JSON.stringify(fixture)+';render()');a.run("$('place').value='Sample Town'");a.nodes.foodTile.events.click();assert.equal(saved.guide.location.label,'Sample Town');
  const b=app(()=>assert.fail('Returning must not rebuild the guide'),'',{DiscoverReturnState:{load:()=>saved}});assert.equal(b.nodes.locationName.textContent,'Sample Town');assert.equal(b.nodes.cards.children.length,1);
 });
 test('reading panel has top/bottom close controls and browser Back closes it without leaving the guide',()=>{
@@ -86,8 +86,8 @@ test('reading panel has top/bottom close controls and browser Back closes it wit
 test('Places to stay carries the selected location and preserves the return point',()=>{let saved;const a=app(undefined,'',{DiscoverReturnState:{load:()=>null,save:(_key,value)=>saved=value}});a.run('guide='+JSON.stringify({...fixture,location:{label:'Tideswell',mode:'area',lat:53.278,lon:-1.773}})+';render()');const u=new URL(a.nodes.stayTile.href,'https://test.example');assert.equal(u.pathname,'/stay');assert.equal(u.searchParams.get('place'),'Tideswell');assert.equal(u.searchParams.get('lat'),'53.278');a.nodes.stayTile.events.click();assert.equal(saved.guide.location.label,'Tideswell');});
 
 test('every category sorts by real distance after choosing the appropriate duplicate card',()=>{
- const a=app();for(const category of ['attractions','walks','family','history','events']){
- const nearSection=category==='attractions'?'gems':category==='history'?'buildings':category==='walks'?'photos':category;
+ const a=app();for(const category of ['attractions','walks','family','events']){
+ const nearSection=category==='attractions'?'gems':category;
  const rows=[{...fixture.items[0],id:'far',name:'Far sight',section:category,coord:{lat:0,lon:.02},distanceKm:.1},{...fixture.items[0],id:'near',name:category==='walks'?'Near garden':'Near sight',section:nearSection,coord:{lat:0,lon:.001},distanceKm:.1},{...fixture.items[0],id:'unknown',name:'Unknown location',section:category,coord:null,distanceKm:0}];
  a.run('guide='+JSON.stringify({...fixture,location:{label:'Search point',mode:'nearby',lat:0,lon:0},items:rows.map(item=>category==='events'?{...item,eventTiming:{start:'2099-07-01',end:'2099-07-02'}}:item)}));
  assert.deepEqual(JSON.parse(a.run('JSON.stringify(itemsForCategory(guide.items,'+JSON.stringify(category)+').map(x=>x.id))')),['near','far','unknown'],category);
@@ -105,9 +105,9 @@ test('history, museums and galleries share one nearest-first grid',()=>{
   {...base,id:'museum',name:'City Museum',title:'City Museum',section:'museums',coord:{lat:0,lon:.001},website:'https://example.org/museum'},
   {...base,id:'gallery',name:'City Gallery',title:'City Gallery',section:'museums',coord:{lat:0,lon:.03}}
  ];
- a.run('guide='+JSON.stringify({...fixture,location:{label:'Example city',mode:'area',lat:0,lon:0},items})+';selected="history";render()');
+ a.run('guide='+JSON.stringify({...fixture,location:{label:'Example city',mode:'area',lat:0,lon:0},items})+';selected="attractions";render()');
  assert.deepEqual(a.nodes.cards.children.map(card=>card.children[1].children[1].children[0].textContent),['City Museum','Local story','City Gallery']);
- assert.equal(a.nodes.sectionTitle.textContent,'History & culture near Example city');
+ assert.equal(a.nodes.sectionTitle.textContent,'Sights & heritage near Example city');
  assert.equal(a.nodes.categoryMsg.hidden,true);
  assert.ok(a.nodes.sectionHelp.children.some(c=>c.href?.startsWith('https://www.google.com/maps/search/?api=1&query=museums')));
  a.run('openItem(guide.items[1])');
@@ -118,7 +118,7 @@ test('history, museums and galleries share one nearest-first grid',()=>{
 test('a museum uses its visitor description rather than a duplicate history-story angle',()=>{
  const a=app(),base={...fixture.items[0],id:'museum',name:'City Museum',theme:'culture'};
  const rows=[{...base,section:'history',title:'How the town changed',reason:'A historical story about the town.'},{...base,section:'museums',title:'City Museum',reason:'Explore the museum collections and displays.'}];
- a.run('guide='+JSON.stringify({...fixture,items:rows})+';selected="history";render()');
+ a.run('guide='+JSON.stringify({...fixture,items:rows})+';selected="attractions";render()');
  const cards=a.nodes.cards.children.filter(c=>c.className==='card');assert.equal(cards.length,1);assert.equal(cards[0].children[1].children[2].textContent,'Explore the museum collections and displays.');
 });
 
