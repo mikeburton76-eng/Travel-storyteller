@@ -7,7 +7,7 @@ const families=require('./family-venues.json').map(v=>({name:v.name,coord:{lat:v
 function nearest(location,category){
  const venues=category==='walks'?walks:families;
  const ranked=venues.map(v=>({...v,km:distanceKm(location,v.coord)}))
-  .filter(v=>category==='walks'||v.km<=48.28032).sort((a,b)=>a.km-b.km);
+  .filter(v=>v.km<=48.28032).sort((a,b)=>a.km-b.km);
  const names=new Set();
  return ranked.filter(v=>{const key=v.name.trim().toLowerCase();if(names.has(key))return false;names.add(key);return true}).slice(0,8);
 }

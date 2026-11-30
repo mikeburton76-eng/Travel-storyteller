@@ -165,7 +165,13 @@ async function appendDirectory(panel,category,loc,items){
   const seen=new Set(items.map(i=>i.name.trim().toLowerCase()));
   const rows=(await request).filter(v=>!seen.has(v.name.trim().toLowerCase())).slice(0,category==='walks'?Math.max(0,4-items.filter(i=>i.source?.kind==='route-publisher').length):4);
   panel.replaceChildren();
-  if(!rows.length&&!items.length)panel.append(node('p','No local listings found in this directory.'));
+  if(!rows.length&&!items.length){
+   if(category==='walks'){
+    panel.append(node('p','No named route found nearby.'),link('Explore the walking map around '+loc.label+' ↗','https://hiking.waymarkedtrails.org/#routelist?map=13!'+loc.lat+'!'+loc.lon));
+   }else{
+    panel.append(node('p','No family venue listed within 30 miles.'),link('Find playgrounds nearby ↗','https://www.google.com/maps/search/playgrounds/@'+loc.lat+','+loc.lon+',13z'));
+   }
+  }
   for(const v of rows){
    const article=node('article','');article.className='card';
    const body=node('div','');body.className='body';
