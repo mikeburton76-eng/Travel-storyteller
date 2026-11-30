@@ -6,6 +6,7 @@ const {fallbackSelection}=require('../explore-service');
 const {canonicalPlaces}=require('../drive-logic');
 const config=require('../explore-config.json');
 for(const [label,lat,lon,scale,expected] of [
+ ['Whitby',54.486,-.615,'town',['Dracula Trail','Fish, Fangs','Ruswarp Round','Robin Hood']],
  ['Stirling',56.1165,-3.9369,'city',['Back Walk','Airthrey','Wallace Way','Raploch']],
  ['Buxton',53.258,-1.915,'town',['Solomon','Corbar','Georgian Buxton','Errwood']],
  ['Tideswell',53.278,-1.773,'village',['Tideswell Dale —','village history','Cressbrook Dale','Wormhill']],

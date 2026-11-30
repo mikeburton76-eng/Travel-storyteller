@@ -445,5 +445,61 @@
       "url": "https://www.outdoorcardiff.com/walks/rhymney-trail/"
     },
     "reviewedAt": "2026-11-19"
+  },
+  {
+    "name": "Whitby’s Dracula Trail",
+    "coord": {
+      "lat": 54.4848,
+      "lon": -0.6156
+    },
+    "text": "Start at Whitby railway station for a self-guided town walk tracing Bram Stoker’s Whitby. The trail includes the harbour area and the 199 Steps to St Mary’s churchyard.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Visit North Yorkshire",
+      "url": "https://visitnorthyorkshire.com/index/whitbys-dracula-trail"
+    },
+    "reviewedAt": "2026-11-29"
+  },
+  {
+    "name": "Fish, Fangs and Fossils",
+    "coord": {
+      "lat": 54.49035,
+      "lon": -0.61665
+    },
+    "text": "Walk from the Whalebone Arch on West Cliff to St Mary’s Church on the opposite side of the harbour. This town trail explores the landscape and stories behind Whitby’s two sides.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Visit North Yorkshire",
+      "url": "https://visitnorthyorkshire.com/index/whitby-trail-fish-fangs-and-fossils"
+    },
+    "reviewedAt": "2026-11-29"
+  },
+  {
+    "name": "The Ruswarp Round",
+    "coord": {
+      "lat": 54.4821,
+      "lon": -0.6124
+    },
+    "text": "From Whitby Marina car park, follow the Esk and railway towards Ruswarp, then return on the old Monks’ Trod. This circular walk includes steps.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Visit North Yorkshire",
+      "url": "https://visitnorthyorkshire.com/index/the-ruswarp-round-circular-route"
+    },
+    "reviewedAt": "2026-11-29"
+  },
+  {
+    "name": "Whitby Abbey to Robin Hood’s Bay",
+    "coord": {
+      "lat": 54.4881,
+      "lon": -0.6076
+    },
+    "text": "Follow the Cleveland Way south from Whitby Abbey past Saltwick Bay. This is a one-way coastal walk, so plan the return separately.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Visit North Yorkshire",
+      "url": "https://visitnorthyorkshire.com/index/whitby-to-robin-hoods-bay-walk"
+    },
+    "reviewedAt": "2026-11-29"
   }
 ]

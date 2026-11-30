@@ -26,6 +26,12 @@ for (const [publisher, rows] of sources) {
   published.push({name, coord:{lat,lon}, text, source:{kind:'route-publisher',title:publisher,url}, supportingSources, reviewedAt:'2026-11-19'});
  }
 }
+// Forestry England Recreation Routes, Open Government Licence v3. Map points lie on the trail.
+for (const [name,lat,lon,type,id] of require('./walks-forestry-england.json')) {
+ published.push({name,coord:{lat,lon},text: name+' is a '+type.toLowerCase()+' recorded by Forestry England. The pin marks a point on the route. Check local signs for the entrance and current access.',
+  source:{kind:'route-publisher',title:'Forestry England · Contains public sector information licensed under the Open Government Licence v3.0',url:'https://services2.arcgis.com/mHXjwgl3OARRqqD4/ArcGIS/rest/services/Forestry_England_Recreation_Routes/FeatureServer/0/'+id},
+  supportingSources:[{title:'Forestry England walking trails',url:'https://www.forestryengland.uk/activities/walking-trails-and-routes'},{title:'Open Government Licence v3.0',url:'https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/'}]});
+}
 function nearbyWalks(location,radiusKm) {
  const nearby=[...reviewed,...published].filter(route=>P.distanceKm(location,route.coord)<=radiusKm)
   .map(route=>({...route,coord:{...route.coord},theme:'nature',walkOnly:true,guideListed:true,supportingSources:[...(route.supportingSources||[])]}));
@@ -63,5 +69,5 @@ function scatterWalks(candidates,location,count=6){
 function walkingRadius(location,limit,config){
  return location.mode==='area'&&location.scale==='city'?Math.max(limit,Math.min(30,Number(config.cityWalkRadiusKm)||30)):limit;
 }
-module.exports={nearbyWalks,walkingParagraphs,walkCandidate,scatterWalks,walkingRadius,gardenEvidence};
+module.exports={catalogue:[...reviewed,...published],nearbyWalks,walkingParagraphs,walkCandidate,scatterWalks,walkingRadius,gardenEvidence};
 

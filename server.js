@@ -250,6 +250,15 @@ const server = http.createServer(async (req, res) => {
   };
   const exploreFiles = { '/journey-route.js':['journey-route.js','text/javascript; charset=utf-8'], '/route-test-data.js':['route-test-data.js','text/javascript; charset=utf-8'], '/drive-history.js': ['drive-history.js', 'text/javascript; charset=utf-8'], '/drive-player.js': ['drive-player.js', 'text/javascript; charset=utf-8'], '/return-state.js': ['return-state.js', 'text/javascript; charset=utf-8'], '/place-search.js': ['place-search.js', 'text/javascript; charset=utf-8'], '/drive-test': ['drive-test.html', 'text/html; charset=utf-8'], '/drive-client.js': ['drive-client.js', 'text/javascript; charset=utf-8'], '/drive-test.css': ['drive-test.css', 'text/css; charset=utf-8'], '/drive-logic.js': ['drive-logic.js', 'text/javascript; charset=utf-8'], '/drive-test-sw.js': ['drive-test-sw.js', 'text/javascript; charset=utf-8'], '/discover-design.css': ['discover-design.css', 'text/css; charset=utf-8'], '/narrator-settings.js': ['narrator-settings.js', 'text/javascript; charset=utf-8'], '/': ['explore.html', 'text/html; charset=utf-8'], '/explore-audio.js': ['explore-audio.js', 'text/javascript; charset=utf-8'], '/navigation.css': ['navigation.css', 'text/css; charset=utf-8'], '/navigation.js': ['navigation.js', 'text/javascript; charset=utf-8'], '/explore': ['explore.html', 'text/html; charset=utf-8'], '/explore-client.js': ['explore-client.js', 'text/javascript; charset=utf-8'] };
   const route = req.url.split('?')[0];
+  if(req.method==='GET' && route==='/api/explore-directory'){
+    const q=new URL(req.url,'http://localhost').searchParams;
+    const coord=require('./explore-policy').coordinate(q.get('lat'),q.get('lon'));
+    const category=q.get('category');
+    if(!coord || !['walks','family'].includes(category))return sendJson(res,400,{error:'Choose a place and category.'});
+    if(category==='family'&&!familyTasterEnabled)return sendJson(res,404,{error:'Directory unavailable.'});
+    if(coord.lat<49.7||coord.lat>61.1||coord.lon< -8.3||coord.lon>2.1)return sendJson(res,400,{error:'Choose a UK location.'});
+    return sendJson(res,200,await require('./explore-directory').suggestions(coord,category));
+  }
   const exploreFile = exploreFiles[route] || (familyTasterEnabled && familyFiles[route]);
   if (req.method === 'GET' && exploreFile) {
     res.writeHead(200, { 'Content-Type': exploreFile[1], 'Cache-Control': 'private, no-store' });
