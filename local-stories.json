@@ -1009,5 +1009,57 @@
    "title": "US National Park Service",
    "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=030E9788-E482-58B9-D8C1896E450736C1"
   }
+ },
+ {
+  "id": "highland-her-56884",
+  "name": "Drumbeg shipwreck",
+  "subject": "Maritime history",
+  "text": "Scallop divers found the remains of a merchant ship offshore from Drumbeg. Finds from the wreck include cannonballs and a Delft tile decorated with a sailing ship. The site lies underwater.",
+  "lat": 58.25055,
+  "lon": -5.19797,
+  "source": {
+   "kind": "heritage",
+   "title": "Highland Historic Environment Record",
+   "url": "https://her.highland.gov.uk/Monument/MHG56884"
+  }
+ },
+ {
+  "id": "highland-her-12103",
+  "name": "Ardvreck Castle",
+  "subject": "Castles and historic houses",
+  "text": "The ruined tower stands on a rocky peninsula in Loch Assynt. In 1650 the captured Marquis of Montrose was taken to this stronghold of the MacLeods.",
+  "lat": 58.16634,
+  "lon": -4.99397,
+  "source": {
+   "kind": "heritage",
+   "title": "Highland Historic Environment Record",
+   "url": "https://her.highland.gov.uk/Monument/MHG12103"
+  }
+ },
+ {
+  "id": "highland-her-13002",
+  "name": "Clachtoll Broch",
+  "subject": "Iron Age archaeology",
+  "text": "On a rocky ledge beside the sea are the remains of an Iron Age tower. The entrance passage had a small chamber on either side, built into the thickness of the stone walls.",
+  "lat": 58.19553,
+  "lon": -5.34231,
+  "source": {
+   "kind": "heritage",
+   "title": "Highland Historic Environment Record",
+   "url": "https://her.highland.gov.uk/Monument/MHG13002"
+  }
+ },
+ {
+  "id": "highland-her-12104",
+  "name": "Calda House",
+  "subject": "Castles and historic houses",
+  "text": "The MacKenzies built this house on Loch Assynt as a successor to nearby Ardvreck Castle. The two ruins stand less than half a kilometre apart.",
+  "lat": 58.1639,
+  "lon": -4.98696,
+  "source": {
+   "kind": "heritage",
+   "title": "Highland Historic Environment Record",
+   "url": "https://her.highland.gov.uk/Monument/MHG12104"
+  }
  }
 ]

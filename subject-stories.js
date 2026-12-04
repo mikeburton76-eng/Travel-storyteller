@@ -108,6 +108,22 @@ function forGuide(items,pool){
  const radius=pool.location.mode==='nearby'?Math.min(pool.radiusKm,3):pool.radiusKm;
  const nearby=[...(pool.subjectStories||[]),...stored].filter(s=>P.distanceKm(pool.location,s.coord)<=radius)
   .map(s=>({...s,distanceKm:Number(P.distanceKm(pool.location,s.coord).toFixed(2))}));
- return mergeStories(items,nearby);
+ const local=mergeStories(items,nearby);
+ if(pool.location.mode!=='area'||!pool.location.scale||radius>=20)return local;
+ const heritageCount=local.filter(item=>item.displayCategory==='attractions').length;
+ if(heritageCount>=4)return local;
+ const {lat,lon}=pool.location;
+ if(lat<49.7||lat>61.1||lon< -8.3||lon>2.1)return local;
+ const ukPlace=require('./family-towns.json').some(([,a,b])=>Math.abs(a-lat)<0.03&&Math.abs(b-lon)<0.05&&P.distanceKm(pool.location,{lat:a,lon:b})<=3);
+ if(!ukPlace)return local;
+ const wider=stored.filter(s=>s.displayCategory==='attractions').map(s=>({...s,distanceKm:P.distanceKm(pool.location,s.coord)}))
+  .filter(s=>s.distanceKm>radius&&s.distanceKm<=20).sort((a,b)=>a.distanceKm-b.distanceKm);
+ const result=local.slice();
+ for(const story of wider){
+  if(result.some(s=>s.id===story.id||s.source?.url===story.source.url||s.name===story.name))continue;
+  result.push({...story,widerHeritage:true,distanceKm:Number(story.distanceKm.toFixed(2))});
+  if(result.length-local.length>=4-heritageCount)break;
+ }
+ return result;
 }
 module.exports={stored,fromPage,forGuide,mergeStories};

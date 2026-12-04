@@ -254,6 +254,7 @@ function createExploreService({fetchImpl=fetch,provider=createSourceProvider({fe
   chosen.items=require('./subject-stories').forGuide(curatedPlaces(chosen.items,pool.location),pool);
   const visitorInfo=await infoTask;
   const notes=[];
+  if(chosen.items.some(s=>s.widerHeritage))notes.push('Heritage suggestions further afield are within 20 km in a straight line. Road journeys can be longer.');
   if(pool.walkRadiusKm>pool.radiusKm)notes.push('Walks and gardens include the wider city area, up to '+pool.walkRadiusKm+' km from the search centre. Distances shown are not walk lengths.');
   if(mode==='ai'&&chosen.items.some(x=>x.selectionBasis==='source'))notes.push('Some category suggestions use direct source descriptions rather than an AI-written summary.');
   const highlights=pool.candidates.filter(c=>c.mustSee),shown=new Set(chosen.items.filter(c=>c.section==='attractions').map(c=>c.id));
