@@ -68,3 +68,17 @@ test('mapped landscape legends retain their attribution and skip unrelated tales
  assert.equal(story.subject,'Landscape folklore');assert.match(story.reason,/According to local legend/);
  assert.notEqual(from(opening+'According to local legend, a nearby inn conceals a lost bell.')?.subject,'Landscape folklore');
 });
+
+test('sparse area guides include wider heritage across countries while nearby playback stays local',()=>{
+ for(const [label,lat,lon,expected] of [
+  ['Drumbeg',58.2414,-5.199,'Ardvreck Castle'],
+  ['Uzès',44.012,4.42,'Pont du Gard'],
+  ['Matamata',-37.81,175.773,'Hobbiton Movie Set']
+ ]){
+  const location={label,lat,lon,mode:'area',scale:'village'};
+  const wider=S.forGuide([],{location,radiusKm:6}).find(s=>s.name===expected);
+  assert.ok(wider?.widerHeritage,label);
+  assert.ok(wider.distanceKm>6&&wider.distanceKm<=20,label);
+  assert.ok(!S.forGuide([],{location:{...location,mode:'nearby'},radiusKm:6}).some(s=>s.id===wider.id),label);
+ }
+});

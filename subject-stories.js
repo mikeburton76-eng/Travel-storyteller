@@ -112,10 +112,6 @@ function forGuide(items,pool){
  if(pool.location.mode!=='area'||!pool.location.scale||radius>=20)return local;
  const heritageCount=local.filter(item=>item.displayCategory==='attractions').length;
  if(heritageCount>=4)return local;
- const {lat,lon}=pool.location;
- if(lat<49.7||lat>61.1||lon< -8.3||lon>2.1)return local;
- const ukPlace=require('./family-towns.json').some(([,a,b])=>Math.abs(a-lat)<0.03&&Math.abs(b-lon)<0.05&&P.distanceKm(pool.location,{lat:a,lon:b})<=3);
- if(!ukPlace)return local;
  const wider=stored.filter(s=>s.displayCategory==='attractions').map(s=>({...s,distanceKm:P.distanceKm(pool.location,s.coord)}))
   .filter(s=>s.distanceKm>radius&&s.distanceKm<=20).sort((a,b)=>a.distanceKm-b.distanceKm);
  const result=local.slice();
