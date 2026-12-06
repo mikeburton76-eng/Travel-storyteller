@@ -113,15 +113,22 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
   }
   const page=candidates.find(valid);if(!page)throw Object.assign(Error('We could not identify this place. Try its region and country.'),{status:404});
   const coord=page.coordinates[0];
-  return {lat:coord.lat,lon:coord.lon,label:page.title,title:page.title,scale:/\b(village|hamlet)\b/i.test(page.description||'')?'village':/\btown\b/i.test(page.description||'')?'town':'city',mode:'area',overview:P.cleanParagraphs(page.extract||'').slice(0,1800),source:{kind:'wikipedia',title:page.title,url:pageUrl('wikipedia',page.title)}};
+  return {lat:coord.lat,lon:coord.lon,label:page.title,title:page.title,wikidata:page.pageprops?.wikibase_item,scale:/\b(village|hamlet)\b/i.test(page.description||'')?'village':/\btown\b/i.test(page.description||'')?'town':'city',mode:'area',overview:P.cleanParagraphs(page.extract||'').slice(0,1800),source:{kind:'wikipedia',title:page.title,url:pageUrl('wikipedia',page.title)}};
  }
  async function collect(location, config, onProgress) {
   const warnings=[],candidates=[];
   const radius=location.mode==='nearby'?config.nearbyRadiusKm:location.scale==='village'?config.villageRadiusKm:location.scale==='town'?config.townRadiusKm:config.areaRadiusKm;
-  const subjectStories=[];
+  const regionalTask=require('./regional-discovery').regionalDiscovery(location,radius,fetchImpl).catch(()=>({titles:[],terms:[]}));
+  const storiesByPage=new Map();
+  function considerSubject(page){
+   const coord=page.coordinates?.[0];
+   if(!coord||storiesByPage.has(page.pageid)||P.distanceKm(location,coord)>radius)return;
+   const story=require('./subject-stories').fromPage(page);
+   if(story)storiesByPage.set(page.pageid,story);
+  }
   const base = async radiusKm => {
    const d=await api('wikipedia',{generator:'geosearch',ggscoord:`${location.lat}|${location.lon}`,ggsradius:Math.min(10000,radiusKm*1000),ggslimit:50,prop:'description|coordinates|pageprops|extracts',exintro:1,explaintext:1,exlimit:'max',colimit:'max'});
-   for(const page of pages(d)){const story=require('./subject-stories').fromPage(page);if(story)subjectStories.push(story);}
+   for(const page of pages(d))considerSubject(page);
    return pages(d).filter(p=>p.title&&p.title!==location.title&&p.pageprops?.disambiguation===undefined&&P.allowed(p.title,p.description||'')&&visitorPage(p)&&!/^List of |^Timeline of /i.test(p.title));
   };
   const limit=location.mode==='nearby'?config.nearbyWiderRadiusKm:radius;
@@ -175,12 +182,21 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
    }
   }catch{warnings.push('A travel guide was not available for this place.');}}
   if(location.title){
-   const terms=['(battlefield OR siege OR "battle memorial") (museum OR castle OR monument OR bridge OR abbey)', 'tourism','walk','viewpoint','(family OR children OR \"interactive experiences\")','(museum OR \"science centre\" OR \"natural history\")','(optical illusions OR mirror maze OR chocolate making OR hands-on workshop)','park','beach','market','bridge','tourist information','visitor centre','(festival OR fringe OR jazz)','(\"wakes week\" OR \"well dressing\" OR carnival)','(bookshop OR bookstore OR bookbinding)','(antiques OR artisan OR \"record shop\")','(hiking OR trail OR footpath OR circular walk OR woodland OR hill walk OR coastal path OR heritage walk)','(botanical garden OR arboretum OR promenade OR boardwalk)','(barrow OR hillfort OR "stone circle" OR "deserted medieval village")','(zoo OR aquarium OR planetarium OR "water park" OR "theme park" OR "amusement park" OR wildlife)'];
+   const terms=['(battlefield OR siege OR "battle memorial") (museum OR castle OR monument OR bridge OR abbey)', 'tourism','walk','viewpoint','(family OR children OR \"interactive experiences\")','(museum OR \"science centre\" OR \"natural history\")','(optical illusions OR mirror maze OR chocolate making OR hands-on workshop)','park','beach','market','bridge','tourist information','visitor centre','(festival OR fringe OR jazz)','(\"wakes week\" OR \"well dressing\" OR carnival)','(bookshop OR bookstore OR bookbinding)','(antiques OR artisan OR \"record shop\")','(hiking OR trail OR footpath OR circular walk OR woodland OR hill walk OR coastal path OR heritage walk)','(botanical garden OR arboretum OR promenade OR boardwalk)','(barrow OR hillfort OR "stone circle" OR "archaeological site" OR oppidum OR pueblo OR "deserted medieval village")','(zoo OR aquarium OR planetarium OR "water park" OR "theme park" OR "amusement park" OR wildlife)'];
+   const regional=await regionalTask;
+   if(regional.titles.length){
+    try{
+     const articles=await api('wikipedia',{titles:regional.titles.join('|'),redirects:1,prop:'coordinates|pageprops|extracts',colimit:'max',exintro:1,explaintext:1,exlimit:'max'});
+     for(const article of pages(articles))considerSubject(article);
+    }catch{warnings.push('Some regional heritage sources were unavailable.');}
+   }
+   terms.push(...regional.terms);
    const searchName=location.title.replace(/,.*$/,'');
    const results=await Promise.allSettled(terms.map(terms=>api('wikipedia',{generator:'search',gsrsearch:`"${searchName.replace(/["\\]/g,'')}" ${terms}`,gsrnamespace:0,gsrlimit:12,prop:'coordinates|description|extracts|pageimages|pageprops',exintro:1,explaintext:1,exlimit:'max',piprop:'name'})));
    for(const result of results){if(result.status!=='fulfilled'){warnings.push('Some subject searches were unavailable.');continue}
     const found=pages(result.value).sort((a,b)=>(a.index||0)-(b.index||0));
     for(const [rank,p] of found.entries()){
+     considerSubject(p);
      const q=p.coordinates?.[0];if(!q||!p.extract||p.title===location.title||p.pageprops?.disambiguation!==undefined||!P.allowed(p.title,p.extract)||P.closed.test(p.extract)||!visitorPage(p))continue;
      candidates.push({name:p.title,text:p.extract.slice(0,1400),coord:{lat:q.lat,lon:q.lon},imageFile:p.pageimage,wikidata:p.pageprops?.wikibase_item,queryFeatured:rank<3,guideListed:false,source:{kind:'wikipedia',title:p.title,url:pageUrl('wikipedia',p.title)}});
     }
@@ -306,7 +322,7 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
   while(groups.some(g=>g.length)&&balanced.length<config.maxCandidates)for(const g of groups)if(g.length&&balanced.length<config.maxCandidates)balanced.push(g.shift());
   balanced.forEach(c=>c.id=placeId(c.name,c.coord));
   
-  return {location,subjectStories,candidates:balanced,walkRadiusKm:walkLimit,warnings:[...new Set(warnings)],radiusKm:limit,travelSource:travelRoot?{kind:'wikivoyage',title:travelRoot.title,url:pageUrl('wikivoyage',travelRoot.title)}:null};
+  return {location,subjectStories:[...storiesByPage.values()],candidates:balanced,walkRadiusKm:walkLimit,warnings:[...new Set(warnings)],radiusKm:limit,travelSource:travelRoot?{kind:'wikivoyage',title:travelRoot.title,url:pageUrl('wikivoyage',travelRoot.title)}:null};
  }
  async function images(candidates) {
   const files=[...new Set(candidates.filter(c=>!c.historyOnly&&c.imageFile).map(c=>'File:'+c.imageFile.replace(/^File:/,'')))].slice(0,36);const result=new Map();

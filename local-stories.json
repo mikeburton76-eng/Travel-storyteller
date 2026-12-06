@@ -1061,5 +1061,369 @@
    "title": "Highland Historic Environment Record",
    "url": "https://her.highland.gov.uk/Monument/MHG12104"
   }
+ },
+ {
+  "id": "heritage-the-high-line",
+  "name": "The High Line",
+  "subject": "Old railways",
+  "country": "United States",
+  "text": "Freight trains once ran above these Manhattan streets. The last one passed along the High Line in 1980 with three carloads of frozen turkeys.",
+  "lat": 40.739,
+  "lon": -74.008,
+  "source": {
+   "kind": "heritage",
+   "title": "Friends of the High Line",
+   "url": "https://assets.thehighline.org/pdf/2014-corporate-membership-brochure.pdf"
+  }
+ },
+ {
+  "id": "heritage-boulders-penguin-colony",
+  "name": "Boulders penguin colony",
+  "subject": "Animal stories",
+  "country": "South Africa",
+  "text": "The African penguin colony at Boulders began with just two breeding pairs in 1982. The sheltered coves beside Simon’s Town became a mainland breeding ground.",
+  "lat": -34.197,
+  "lon": 18.451,
+  "source": {
+   "kind": "heritage",
+   "title": "South African National Parks",
+   "url": "https://www.sanparks.org/wp-content/uploads/2024/02/boulders-brochure.pdf"
+  }
+ },
+ {
+  "id": "heritage-penguin-parade",
+  "name": "Penguin Parade",
+  "subject": "Animal stories",
+  "country": "Australia",
+  "text": "At sunset little penguins come ashore on Phillip Island. After a day feeding at sea, they cross the beach to reach their burrows.",
+  "lat": -38.508,
+  "lon": 145.148,
+  "source": {
+   "kind": "heritage",
+   "title": "Phillip Island Nature Parks",
+   "url": "https://www.penguins.org.au/attractions/penguin-parade/"
+  }
+ },
+ {
+  "id": "heritage-kinderdijk-windmills",
+  "name": "Kinderdijk windmills",
+  "subject": "Mills",
+  "country": "Netherlands",
+  "text": "These windmills helped drain land for farming and settlement. They worked as part of a system of dykes, reservoirs and channels that moved water out of the polders.",
+  "lat": 51.8836,
+  "lon": 4.6422,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/818/"
+  }
+ },
+ {
+  "id": "heritage-puerto-princesa-underground-river",
+  "name": "Puerto Princesa underground river",
+  "subject": "Hidden waterways",
+  "country": "Philippines",
+  "text": "A river runs through the limestone of Palawan and emerges directly into the sea. The tide reaches back inside the cave, changing the water level underground.",
+  "lat": 10.2006,
+  "lon": 118.9242,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/652/"
+  }
+ },
+ {
+  "id": "heritage-anne-frank-house",
+  "name": "Anne Frank House",
+  "subject": "Famous people",
+  "country": "Netherlands",
+  "text": "In August 1942 Johan Voskuijl built a hinged bookcase to hide the entrance to the Secret Annex. The original bookcase survives in the museum.",
+  "lat": 52.3752,
+  "lon": 4.8839,
+  "source": {
+   "kind": "heritage",
+   "title": "Anne Frank House",
+   "url": "https://www.annefrank.org/en/museum/collection/anne-frank-collection/3/bobbin-used-open-and-close-bookcase/"
+  }
+ },
+ {
+  "id": "heritage-sydney-opera-house",
+  "name": "Sydney Opera House",
+  "subject": "Important buildings",
+  "country": "Australia",
+  "text": "The white roof on Bennelong Point is made up of three groups of vaulted shells. Under them are two main performance halls and a restaurant.",
+  "lat": -33.8572,
+  "lon": 151.2153,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/166/"
+  }
+ },
+ {
+  "id": "heritage-newgrange",
+  "name": "Newgrange",
+  "subject": "Neolithic archaeology",
+  "country": "Ireland",
+  "text": "Newgrange is one of three great passage tombs in the bend of the Boyne. Its entrance aligns with sunrise at the winter solstice.",
+  "lat": 53.6947,
+  "lon": -6.4755,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/659/"
+  }
+ },
+ {
+  "id": "heritage-su-nuraxi-di-barumini",
+  "name": "Su Nuraxi di Barumini",
+  "subject": "Bronze Age archaeology",
+  "country": "Italy",
+  "text": "At Barumini, massive stone towers form a Bronze Age defensive complex. This Sardinian form of building is called a nuraghe.",
+  "lat": 39.7058,
+  "lon": 8.9914,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/833/"
+  }
+ },
+ {
+  "id": "heritage-bibracte",
+  "name": "Bibracte",
+  "subject": "Iron Age archaeology",
+  "country": "France",
+  "text": "A fortified town stood on Mont Beuvray in the late Iron Age. Archaeologists call it an oppidum, one of a network of large towns that developed across Celtic Europe.",
+  "lat": 46.923,
+  "lon": 4.037,
+  "source": {
+   "kind": "heritage",
+   "title": "Bibracte Museum",
+   "url": "https://www.bibracte.fr/en/bibracte-museum"
+  }
+ },
+ {
+  "id": "heritage-volubilis",
+  "name": "Volubilis",
+  "subject": "Roman archaeology",
+  "country": "Morocco",
+  "text": "At the foot of Jebel Zerhoun stand the remains of a fortified Roman town. Floor mosaics and inscriptions survive alongside the foundations of its buildings.",
+  "lat": 34.0739,
+  "lon": -5.5547,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/836/"
+  }
+ },
+ {
+  "id": "heritage-vasa-museum",
+  "name": "Vasa Museum",
+  "subject": "Maritime history",
+  "country": "Sweden",
+  "text": "Vasa sank in Stockholm harbour in 1628. Cold water with very little oxygen preserved the ship’s timber for centuries before it was raised in 1961.",
+  "lat": 59.328,
+  "lon": 18.091,
+  "source": {
+   "kind": "heritage",
+   "title": "Vasa Museum",
+   "url": "https://www.vasamuseet.se/en/explore/research/how-we-preserve-vasa/preservation-timeline"
+  }
+ },
+ {
+  "id": "heritage-the-round-tower-copenhagen",
+  "name": "The Round Tower, Copenhagen",
+  "subject": "Royal visits",
+  "country": "Denmark",
+  "text": "In October 1716 Peter the Great rode up the tower’s spiral ramp on horseback. The shape of the passage made this unusual royal visit possible.",
+  "lat": 55.6814,
+  "lon": 12.5758,
+  "source": {
+   "kind": "heritage",
+   "title": "Rundetaarn",
+   "url": "https://www.rundetaarn.dk/en/article/spiral-ramp-with-obstacles/"
+  }
+ },
+ {
+  "id": "heritage-gastown-steam-clock",
+  "name": "Gastown Steam Clock",
+  "subject": "Street features",
+  "country": "Canada",
+  "text": "This clock on Water Street looks Victorian, but Raymond Saunders built it in 1977. On the hour you can hear its whistles and see steam rise above the clock faces.",
+  "lat": 49.2844,
+  "lon": -123.108,
+  "source": {
+   "kind": "heritage",
+   "title": "Destination Vancouver",
+   "url": "https://www.destinationvancouver.com/things-to-do/listings/steamclock"
+  }
+ },
+ {
+  "id": "heritage-batad-rice-terraces",
+  "name": "Batad rice terraces",
+  "subject": "Local landscape history",
+  "country": "Philippines",
+  "text": "Generations of Ifugao farmers shaped these rice terraces around the contours of the mountains. The stepped slopes preserve a living farming landscape in the Philippine Cordilleras.",
+  "lat": 16.935,
+  "lon": 121.137,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/722/"
+  }
+ },
+ {
+  "id": "heritage-bia-owie-a-forest",
+  "name": "Białowieża Forest",
+  "subject": "Woods and nature reserves",
+  "country": "Poland and Belarus",
+  "text": "This forest spans the Polish and Belarusian border. It was one of the last places where European bison survived in the wild into the twentieth century.",
+  "lat": 52.741,
+  "lon": 23.866,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/33/"
+  }
+ },
+ {
+  "id": "heritage-kumano-hongu-taisha-pilgrimage-routes",
+  "name": "Kumano Hongu Taisha pilgrimage routes",
+  "subject": "Walking",
+  "country": "Japan",
+  "text": "Forest pilgrimage routes converge at Kumano Hongu Taisha. The paths link sacred places in the Kii Mountains and reflect the intertwined histories of Shinto and Buddhism.",
+  "lat": 33.84,
+  "lon": 135.773,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/1142/"
+  }
+ },
+ {
+  "id": "heritage-cliff-palace-mesa-verde",
+  "name": "Cliff Palace, Mesa Verde",
+  "subject": "Ancestral Puebloan archaeology",
+  "country": "United States",
+  "text": "Ancestral Pueblo people built a settlement of about 150 rooms beneath this rock overhang. Its many kivas give archaeologists clues to the community life of the people who lived here.",
+  "lat": 37.1675,
+  "lon": -108.473,
+  "source": {
+   "kind": "heritage",
+   "title": "US National Park Service",
+   "url": "https://home.nps.gov/meve/learn/historyculture/cliff_palace.htm"
+  }
+ },
+ {
+  "id": "heritage-nan-madol",
+  "name": "Nan Madol",
+  "subject": "Archaeology",
+  "country": "Federated States of Micronesia",
+  "text": "Off Pohnpei, builders used basalt to construct a ceremonial centre across more than a hundred small islands. Stone walls mark the sites of residences, temples and palaces.",
+  "lat": 6.844,
+  "lon": 158.336,
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/1503/"
+  }
+ },
+ {
+  "id": "appian-way-rome",
+  "name": "Via Appia near Cecilia Metella",
+  "subject": "Roman archaeology",
+  "country": "Italy",
+  "lat": 41.8525,
+  "lon": 12.5205,
+  "text": "The Via Appia began as a strategic road in 312 BC. As it extended across southern Italy it became one of the great routes linking Rome with the east.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/1708/"
+  }
+ },
+ {
+  "id": "rindoon-settlement",
+  "name": "Rindoon",
+  "subject": "Deserted medieval villages",
+  "country": "Ireland",
+  "lat": 53.545,
+  "lon": -7.989,
+  "text": "A castle founded in 1227 was the focus of this medieval town. The settlement on the lakeside promontory was later abandoned, leaving its defences in the landscape.",
+  "source": {
+   "kind": "heritage",
+   "title": "Roscommon County Council",
+   "url": "https://www.roscommoncoco.ie/en/services/community/heritage/archaeology/rinn_duin-rindoon_deserted_medieval_town/"
+  }
+ },
+ {
+  "id": "antequera-dolmens",
+  "name": "Antequera Dolmens",
+  "subject": "Neolithic and Bronze Age archaeology",
+  "country": "Spain",
+  "lat": 37.024,
+  "lon": -4.549,
+  "text": "Builders in the Neolithic and Bronze Age created three stone chambers around Antequera. Two have roofs made of slabs spanning the walls, while El Romeral has a roof built up in narrowing courses.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/1501/"
+  }
+ },
+ {
+  "id": "lanse-plaque",
+  "name": "L’Anse aux Meadows heritage plaques",
+  "subject": "Commemorative plaques",
+  "country": "Canada",
+  "lat": 51.595,
+  "lon": -55.533,
+  "text": "Two plaques here record different recognitions of the Norse settlement. One marks its World Heritage status and the other is a Canadian national historic site plaque.",
+  "source": {
+   "kind": "heritage",
+   "title": "Parks Canada",
+   "url": "https://www.parks.canada.ca/lhn-nhs/nl/meadows/visit/cartes-maps"
+  }
+ },
+ {
+  "id": "himeji-hikone",
+  "name": "Hikone Castle",
+  "subject": "Castles and historic houses",
+  "country": "Japan",
+  "lat": 35.2764,
+  "lon": 136.2518,
+  "text": "The castle above Hikone preserves part of the system of defences built by the Ii family. The surviving keep stands at the centre of the fortified hill.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/tentativelists/374/"
+  }
+ },
+ {
+  "id": "liangzhu-city",
+  "name": "Liangzhu ancient city",
+  "subject": "Late Neolithic archaeology",
+  "country": "China",
+  "lat": 30.3955,
+  "lon": 119.994,
+  "text": "Nearly five thousand years ago a regional state grew around rice cultivation in the Yangtze basin. The earthen city and waterworks at Liangzhu preserve evidence of how that society organised its landscape.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO",
+   "url": "https://whc.unesco.org/en/list/1592/"
+  }
+ },
+ {
+  "id": "petit-chasseur-sion",
+  "name": "Petit-Chasseur necropolis",
+  "subject": "Late Neolithic and Bronze Age archaeology",
+  "country": "Switzerland",
+  "lat": 46.2328,
+  "lon": 7.352,
+  "text": "Archaeologists at Sion found a large stone tomb on a triangular base, surrounded by smaller burial structures. The evidence spans the Late Neolithic and the Early Bronze Age.",
+  "source": {
+   "kind": "heritage",
+   "title": "University of Geneva archaeological archive",
+   "url": "https://access.archive-ouverte.unige.ch/access/metadata/047f3247-ea86-4500-b241-4e5dace23764/download"
+  }
  }
 ]

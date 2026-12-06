@@ -1,21 +1,29 @@
 'use strict';
 const P=require('./explore-policy');
 const {completeSentences}=require('./drive-logic');
+// These subjects describe the mapped site itself, so match the opening sentence.
+const siteRules=[
+ ['Commemorative plaques',/\b(?:commemorative plaque|historical marker|memorial plaque)\b/i],
+ ['Maritime history',/\b(?:shipwreck|maritime museum|historic dockyard|ship museum)\b/i],
+ ['Castles and historic houses',/\b(?:medieval castle|hilltop castle|royal palace|historic house museum|Japanese castle|fortified palace|feudal castle)\b/i],
+ ['Archaeology',/\b(?:archaeological site|archeological site|excavated settlement)\b/i],
+ ['Local landscape history',/\b(?:historic cultural landscape|historic terraced landscape|reclaimed polder|historic irrigation landscape)\b/i]
+];
 const rules=[
- ['Deserted medieval villages',/\bdeserted (?:medieval|mediaeval) (?:village|settlement)\b/i],
- ['Hidden waterways',/\b(?:subterranean river|culverted (?:river|stream)|flows? (?:in a culvert|underground|beneath))\b/i],
- ['Street features',/\b(?:mounting block|market cross|mercat cross|milepost|milestone|drinking fountain|horse trough|cabmen.s shelter)\b/i],
+ ['Deserted medieval villages',/\b(?:deserted|abandoned) (?:medieval|mediaeval) (?:village|settlement)\b/i],
+ ['Hidden waterways',/\b(?:subterranean river|underground river|buried stream|culverted (?:river|stream)|flows? (?:in a culvert|underground|beneath))\b/i],
+ ['Street features',/\b(?:steam clock|mounting block|market cross|mercat cross|milepost|milestone|drinking fountain|horse trough|cabmen.s shelter)\b/i],
  ['Filming locations',/\b(?:filming location|filmed (?:here|at)|used as a (?:film set|location for filming))\b/i],
  ['Former uses of buildings',/\b(?:converted (?:into|from)|housed in (?:a|the) former|originally (?:a|an|built as))\b/i],
- ['Old railways',/\b(?:former railway|rail trail|heritage railway|disused railway|railway viaduct)\b/i],
+ ['Old railways',/\b(?:former (?:railway|railroad|freight line)|heritage railroad|rail trail|heritage railway|disused railway|railway viaduct)\b/i],
  ['Mines and quarries',/\b(?:limestone|sandstone|granite|marble|lead|copper|coal|slate|salt|tin|iron|gold) (?:mine|quarry|colliery)\b/i],
  ['Industrial heritage',/\b(?:lime ?kilns?|ironworks|brickworks|steelworks)\b/i],
- ['Mills',/\b(?:cotton mill|textile mill|watermill|water mill|flour mill|spinning mill|windmill)\b/i],
+ ['Mills',/\b(?:cotton mill|textile mill|silk mill|rice mill|sugar mill|watermill|water mill|flour mill|spinning mill|windmill)\b/i],
  ['Geology',/\b(?:limestone cave|basalt columns|volcanic plug|limestone gorge|geological formation)\b/i],
- ['Animal stories',/\b(?:seabird colony|breeding colony|breeding seabirds|wildlife sanctuary|zoological garden|safari park|puffins|gannets)\b/i],
- ['Woods and nature reserves',/\b(?:ancient woodland|temperate rainforest|nature reserve|national wildlife refuge)\b/i],
+ ['Animal stories',/\b(?:penguin colony|sea turtle nesting beach|seabird colony|breeding colony|breeding seabirds|wildlife sanctuary|zoological garden|safari park|puffins|gannets)\b/i],
+ ['Woods and nature reserves',/\b(?:old-growth forest|biosphere reserve|ancient woodland|temperate rainforest|nature reserve|national wildlife refuge)\b/i],
  ['Rivers and bridges',/\b(?:packhorse bridge|suspension bridge|aqueduct|stone arch bridge|tidal river)\b/i],
- ['Walking',/\b(?:long-distance footpath|walking trail|rail trail|walking route)\b/i],
+ ['Walking',/\b(?:long-distance footpath|walking trail|pilgrimage route|hiking trail|walking route)\b/i],
  ['Famous people',/\b(?:birthplace museum|writer.s house museum|former home of|birthplace of)\b/i],
  ['Important buildings',/\b(?:listed building|national historic landmark|world heritage site|opera house)\b/i]
 ];
@@ -69,14 +77,15 @@ function fromPage(page){
  let subject,hook;
  for(const sentence of sentences){
   if(sentence.length>430)continue;
-  const era=sentence.match(/\b(Neolithic|Bronze Age|Iron Age|Roman) (?:auxiliary |military |chambered |long |round |burial )?(?:settlement|hillfort|fort|stone circle|henge|barrow|tomb|villa|amphitheatre)\b/i);
+  const era=sentence.match(/\b((?:Late )?Neolithic and (?:Early )?Bronze Age|Late Neolithic|Neolithic|Bronze Age|Iron Age|Roman|Medieval|Jōmon|Maya|Inca|Ancestral Puebloan|Norse) (?:auxiliary |military |chambered |long |round |burial )?(?:settlement|hillfort|fort|stone circle|henge|barrow|tomb|villa|amphitheatre|temple|city|oppidum|village|pueblo|nuraghe|road)\b/i);
   if(era&&sentence===first){
-   subject=era[1]+' archaeology';hook=sentence;break;
+   subject=era[1].replace(/ and Early Bronze Age/i,' and Bronze Age')+' archaeology';hook=sentence;break;
   }
-  if(/\b(?:King|Queen)\s+[A-Z]/.test(sentence)&&/\b(?:stayed|visited|lodged|took refuge)\b/i.test(sentence)&&/\b[1-2]\d{3}\b/.test(sentence)){
+  if(/\b(?:King|Queen|Emperor|Empress|Sultan|Tsar|Maharaja)\s+[A-Z]/.test(sentence)&&/\b(?:stayed|visited|lodged|took refuge)\b/i.test(sentence)&&/\b[1-2]\d{3}\b/.test(sentence)){
    subject='Royal visits';hook=sentence;break;
   }
-  const match=rules.find(([,pattern])=>pattern.test(sentence));
+  const definingFeature=sentence===first && !/\b(?:near|beside|opposite|overlooking|next to)\b/i.test(first) && siteRules.find(([,pattern])=>pattern.test(first));
+  const match=definingFeature||rules.find(([,pattern])=>pattern.test(sentence));
   if(match){
    const label=match[0];
    if(['Deserted medieval villages','Important buildings'].includes(label)&&sentence!==first)continue;
