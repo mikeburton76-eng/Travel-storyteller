@@ -113,7 +113,7 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
   }
   const page=candidates.find(valid);if(!page)throw Object.assign(Error('We could not identify this place. Try its region and country.'),{status:404});
   const coord=page.coordinates[0];
-  return {lat:coord.lat,lon:coord.lon,label:page.title,title:page.title,wikidata:page.pageprops?.wikibase_item,scale:/\b(village|hamlet)\b/i.test(page.description||'')?'village':/\btown\b/i.test(page.description||'')?'town':'city',mode:'area',overview:P.cleanParagraphs(page.extract||'').slice(0,1800),source:{kind:'wikipedia',title:page.title,url:pageUrl('wikipedia',page.title)}};
+  return {lat:coord.lat,lon:coord.lon,label:page.title,title:page.title,wikidata:page.pageprops?.wikibase_item,scale:/\b(village|hamlet)\b/i.test(page.description||'')?'village':/\btown\b/i.test(page.description||'')?'town':'city',mode:'area',description:P.plain(page.description),overview:P.cleanParagraphs(page.extract||'').slice(0,1800),source:{kind:'wikipedia',title:page.title,url:pageUrl('wikipedia',page.title)}};
  }
  async function collect(location, config, onProgress) {
   const warnings=[],candidates=[];

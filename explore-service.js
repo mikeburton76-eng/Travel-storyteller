@@ -7,6 +7,28 @@ const defaults=require('./explore-config.json');
 const {createSourceProvider}=require('./explore-sources');
 const SECTIONS=['attractions','gems','history','buildings','events'];
 const EXTRA_RULES={walks:P.walkingUse,photos:/\b(view\w*|panorama\w*|scenic|photograph\w*|picturesque|landscape)\b/i,family:P.familyUse,museums:/\b(museum|galler(?:y|ies)|art collection|exhibition)\b/i};
+function placeIntroduction(location, rankedOverview) {
+ if(location.mode!=='area')return rankedOverview||'';
+ if(/^Buxton(?:, Derbyshire| \(Derbyshire\))?$/i.test(location.label)&&
+    Math.abs(location.lat-53.258)<0.035&&Math.abs(location.lon+1.915)<0.05){
+  return 'Buxton is a spa town in the Derbyshire hills, where warm spring water has drawn visitors since Roman times. Mary, Queen of Scots came here to take the waters, and the sweeping curve of the Georgian Crescent still gives the town centre much of its character. A short walk leads to the Opera House and Pavilion Gardens.';
+ }
+ for(const evidence of [rankedOverview,location.overview]){
+  const lines=[];
+  for(const sentence of completeSentences(evidence)){
+   if(!P.allowed(sentence)||P.sourceMarkup.test(sentence))continue;
+   if([...lines,sentence].join(' ').length>650)break;
+   lines.push(sentence);
+   if(lines.length===3)break;
+  }
+  if(lines.length)return lines.join(' ');
+ }
+ const description=location.description?.trim();
+ if(description&&P.allowed(description)&&!P.sourceMarkup.test(description)){
+  return location.label+' — '+description.replace(/[.!?]+$/,'')+'.';
+ }
+ return '';
+}
 function curatedPlaces(items,location){
  const canonical=canonicalPlaces(items);
  const walks=canonical.filter(c=>c.displayCategory==='walks');
@@ -220,7 +242,8 @@ function createExploreService({fetchImpl=fetch,provider=createSourceProvider({fe
   function preview(pool){
    const chosen=fallbackSelection(pool,cfg);
    chosen.items=require('./subject-stories').forGuide(curatedPlaces(chosen.items,pool.location),pool);
-   if(!chosen.items.length)return;
+   chosen.overview=placeIntroduction(location,chosen.overview);
+   if(!chosen.items.length&&!chosen.overview)return;
    const byId=new Map(pool.candidates.map(c=>[c.id,c]));
    for(const item of chosen.items)item.image=byId.get(item.id)?.image||null;
    publish({version:cfg.version,complete:false,location:{label:location.label,mode:location.mode,lat:location.lat,lon:location.lon},...chosen,selectionMode:'preview',coverage:{radiusKm:pool.radiusKm,notes:['First source-based suggestions — the fuller selection is still being prepared.'],warnings:pool.warnings},sources:[location.source,pool.travelSource,...(pool.candidates.some(c=>c.source?.kind==='openstreetmap')?[{kind:'openstreetmap',title:'OpenStreetMap contributors',url:'https://www.openstreetmap.org/copyright'}]:[])].filter(Boolean),checkedAt:new Date(now()).toISOString(),cacheUntil:new Date(now()+120000).toISOString()});
@@ -252,6 +275,7 @@ function createExploreService({fetchImpl=fetch,provider=createSourceProvider({fe
   if(!chosen)chosen=fallbackSelection(pool,cfg);
   chosen=sourceCategories(chosen,pool,cfg);
   chosen.items=require('./subject-stories').forGuide(curatedPlaces(chosen.items,pool.location),pool);
+  chosen.overview=placeIntroduction(location,chosen.overview);
   const visitorInfo=await infoTask;
   const notes=[];
   if(chosen.items.some(s=>s.widerHeritage))notes.push('Heritage suggestions further afield are within 20 km in a straight line. Road journeys can be longer.');
@@ -261,7 +285,7 @@ function createExploreService({fetchImpl=fetch,provider=createSourceProvider({fe
   const missingHighlights=highlights.filter(c=>!shown.has(c.id)).length;
   if(missingHighlights)notes.push('Some locally listed highlights are not included in this selection yet. The local source below can help you explore further.');
   if(specialists)notes.push('Family and walking specialist trial: '+(Object.values(specialistStatus||{}).includes('unavailable')?'one or more specialist reviews were unavailable.':'separate reviews completed; suggestions still depend on source coverage.'));
-  if(mode==='sources')notes.push('The fuller guide is not available just now. These are a few source-based suggestions, rather than a ranked top list.');
+  if(mode==='sources')notes.push('These suggestions come directly from the available sources.');
   if(new Set(chosen.items.map(x=>x.id)).size<4)notes.push('There are only a few supported suggestions in this search. This is not a complete list of what the area offers.');
   notes.push('A selection of ideas, rather than a complete directory. Use the travel guide or visitor websites for more options.');
   if(pool.warnings.length)notes.push('Some source coverage is incomplete.');

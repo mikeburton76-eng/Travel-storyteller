@@ -185,7 +185,7 @@ async function appendDirectory(panel,category,loc,items){
 function render(){
  guide.items=globalThis.DriveLogic.canonicalPlaces(guide.items);
  $('introduction').hidden=false;$('results').hidden=false;$('locationName').textContent=guide.location.label;
- $('overview').textContent=guide.overview||'Choose a suggestion below to start exploring. We have kept the selection to what the available sources can support.';
+ $('overview').textContent=guide.overview||''; $('overview').hidden=!guide.overview;
  $('coverage').replaceChildren(...guide.coverage.notes.map(text=>node('p',text)));
  $('checked').textContent='Sources retrieved '+new Date(guide.checkedAt).toLocaleString('en-GB')+'. Next refresh when in use after '+new Date(guide.cacheUntil).toLocaleString('en-GB')+'.';
  $('areaSources').replaceChildren();for(const source of guide.sources){$('areaSources').append(link(source.kind==='wikivoyage'?'Travel guide ↗':source.kind==='openstreetmap'?'Map data: OpenStreetMap ↗':'Place background ↗',source.url),document.createTextNode(' '))}
