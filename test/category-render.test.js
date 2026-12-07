@@ -48,3 +48,10 @@ test('Buxton From Home pilot filters real guide cards and stays local',()=>{
   a.run(change+';render()');assert.equal(a.run('sections===standardSections'),true);
  }
 });
+
+test('walk directory keeps additional routes visible after four publisher cards',async()=>{
+ const rows=[{name:'Waterfall Trail',url:'https://example.org/walk',description:'A walk.'}];
+ const a=app(async()=>({ok:true,json:async()=>rows}));
+ await a.run("appendDirectory($('panel'),'walks',{lat:37.747,lon:-119.59},[1,2,3,4].map(n=>({name:'Walk '+n,source:{kind:'route-publisher'}})))");
+ assert.equal(a.nodes.panel.children[0].children[0].textContent,'More walks (1)');
+});

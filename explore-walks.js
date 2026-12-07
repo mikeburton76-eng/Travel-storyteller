@@ -19,6 +19,13 @@ const sources = [
 const published = require('./published-walks.json').map(route => ({
  ...route, reviewedAt:route.reviewedAt || '2026-11-18'
 }));
+for (const [name,lat,lon,publisher,url,text] of require('./walks-regional-publishers.json')) {
+ published.push({name,coord:{lat,lon},text,source:{kind:'route-publisher',title:publisher,url},reviewedAt:'2026-12-07'});
+}
+for (const [name,lat,lon,km,id] of require('./walks-ecrins.json')) {
+ published.push({name,coord:{lat,lon},text:'A '+km+' km walking itinerary published by the national park. See the park guide for the route profile and access.',
+  source:{kind:'route-publisher',title:'Parc national des Écrins · Licence Ouverte 2.0',url:'https://destination.ecrins-parcnational.fr/trek/'+id},reviewedAt:'2026-12-07'});
+}
 for (const [publisher, rows] of sources) {
  for (const [name, lat, lon, text, url] of rows) {
   const supportingSources = publisher === 'New Zealand Department of Conservation'

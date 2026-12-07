@@ -161,7 +161,7 @@ async function appendDirectory(panel,category,loc,items){
  }
  try{
   const seen=new Set(items.map(i=>i.name.trim().toLowerCase()));
-  const rows=(await request).filter(v=>!seen.has(v.name.trim().toLowerCase())).slice(0,category==='walks'?Math.max(0,4-items.filter(i=>i.source?.kind==='route-publisher').length):4);
+  const rows=(await request).filter(v=>!seen.has(v.name.trim().toLowerCase())).slice(0,category==='walks'?32:4);
   panel.replaceChildren();
   if(!rows.length&&!items.length){
    if(category==='walks'){
@@ -170,14 +170,21 @@ async function appendDirectory(panel,category,loc,items){
     panel.append(node('p','No family venue listed within 30 miles.'),link('Find playgrounds nearby ↗','https://www.google.com/maps/search/playgrounds/@'+loc.lat+','+loc.lon+',13z'));
    }
   }
-  for(const v of rows){
+  const first=category==='walks'?Math.max(0,4-items.filter(i=>i.source?.kind==='route-publisher').length):rows.length;
+  const more=node('details','');
+  if(rows.length>first)more.append(node('summary','More walks ('+(rows.length-first)+')'));
+  for(const [index,v] of rows.entries()){
    const article=node('article','');article.className='card';
    const body=node('div','');body.className='body';
    const miles=v.km/1.609344;
    body.append(node('small',Number.isFinite(miles)?(miles>7.46?'Further afield · ':'')+miles.toFixed(1)+' miles straight-line distance':'Mapped trail in the search area'),node('h3',v.name),node('p',v.description),link(category==='walks'?'Route details ↗':'Activity details ↗',v.url));
+   if(category==='walks'&&mappedPoint(v.coord))body.append(link('View mapped point ↗','https://www.google.com/maps/search/?api=1&query='+v.coord.lat+','+v.coord.lon));
    if(v.credit)body.append(node('small',v.credit));
-   article.append(body);panel.append(article);
+   article.append(body);
+   if(index<first)panel.append(article);else more.append(article);
   }
+  if(rows.length>first)panel.append(more);
+  if(category==='walks'&&rows.length<4)directoryCache.delete(query);
  }catch{directoryCache.delete(query);panel.textContent='The nearby directory could not load. Select the category again to retry.';}
 }
 function render(){

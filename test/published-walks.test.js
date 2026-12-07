@@ -46,3 +46,18 @@ test('Cape Point has four distinct publisher walks in the nearby directory offli
  assert.equal(new Set(local.map(walk=>walk.name)).size,4);
  assert.ok(local.every(walk=>walk.km<20 && walk.url.startsWith('https://capepoint.co.za/')));
 });
+
+test('Yosemite Village offers both short valley walks and longer climbs',()=>{
+ const routes=require('../explore-directory').nearest({lat:37.747,lon:-119.59},'walks');
+ const names=routes.map(route=>route.name);
+ for(const name of ['Cook’s Meadow Loop','Bridalveil Fall Trail','Four Mile Trail','Yosemite Falls Trail','Mist Trail to Vernal and Nevada Falls'])assert.ok(names.includes(name),name);
+ assert.equal(names.length,new Set(names).size);
+});
+
+test('a mapped area abroad retains nearby routes when the network is unavailable',async t=>{
+ t.mock.method(global,'fetch',async()=>{throw Error('offline')});
+ const {suggestions}=require('../explore-directory');
+ const rows=await suggestions({lat:45.923,lon:6.869},'walks');
+ assert.ok(rows.filter(row=>row.credit.includes('OpenStreetMap')).length>=4);
+ assert.ok(rows.every(row=>row.url.startsWith('https://')));
+});
