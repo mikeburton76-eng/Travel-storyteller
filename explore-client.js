@@ -170,10 +170,8 @@ async function appendDirectory(panel,category,loc,items){
     panel.append(node('p','No family venue listed within 30 miles.'),link('Find playgrounds nearby ↗','https://www.google.com/maps/search/playgrounds/@'+loc.lat+','+loc.lon+',13z'));
    }
   }
-  const first=category==='walks'?Math.max(0,4-items.filter(i=>i.source?.kind==='route-publisher').length):rows.length;
-  const more=node('details','');
-  if(rows.length>first)more.append(node('summary','More walks ('+(rows.length-first)+')'));
-  for(const [index,v] of rows.entries()){
+  if(rows.length)panel.className='directory-card-list';
+  for(const v of rows){
    const article=node('article','');article.className='card';
    const body=node('div','');body.className='body';
    const miles=v.km/1.609344;
@@ -181,9 +179,8 @@ async function appendDirectory(panel,category,loc,items){
    if(category==='walks'&&mappedPoint(v.coord))body.append(link('View mapped point ↗','https://www.google.com/maps/search/?api=1&query='+v.coord.lat+','+v.coord.lon));
    if(v.credit)body.append(node('small',v.credit));
    article.append(body);
-   if(index<first)panel.append(article);else more.append(article);
+   panel.append(article);
   }
-  if(rows.length>first)panel.append(more);
   if(category==='walks'&&rows.length<4)directoryCache.delete(query);
  }catch{directoryCache.delete(query);panel.textContent='The nearby directory could not load. Select the category again to retry.';}
 }
@@ -213,7 +210,7 @@ function render(){
   const links=document.createElement('div');links.className='links';const listen=node('button','▶ Listen to this place');listen.className='textbutton';listen.onclick=()=>listenToItem(item);const read=node('button','Read about this place');read.className='textbutton';read.onclick=()=>openItem(item);links.append(read,listen,link(item.eventArea?(item.eventTiming?.venue?'Event venue ↗':'Event area ↗'):item.historyOnly?'Related area ↗':'View map ↗',mapUrl(item)));if(item.website)links.append(link('Venue website ↗',item.website));body.append(links);card.append(photo,body);$('cards').append(card);
  }
  if(supplement){
-  const panel=node('div','Finding nearby suggestions…');panel.className='cards';
+  const panel=node('div','Finding nearby suggestions…');panel.className='directory-results';
   $('cards').append(panel);appendDirectory(panel,selected,guide.location,items);
  }
 }

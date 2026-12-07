@@ -50,8 +50,10 @@ test('Buxton From Home pilot filters real guide cards and stays local',()=>{
 });
 
 test('walk directory keeps additional routes visible after four publisher cards',async()=>{
- const rows=[{name:'Waterfall Trail',url:'https://example.org/walk',description:'A walk.'}];
+ const rows=Array.from({length:14},(_,i)=>({name:'Waterfall Trail '+i,url:'https://example.org/walk',description:'A walk.'}));
  const a=app(async()=>({ok:true,json:async()=>rows}));
  await a.run("appendDirectory($('panel'),'walks',{lat:37.747,lon:-119.59},[1,2,3,4].map(n=>({name:'Walk '+n,source:{kind:'route-publisher'}})))");
- assert.equal(a.nodes.panel.children[0].children[0].textContent,'More walks (1)');
+ assert.equal(a.nodes.panel.className,'directory-card-list');
+ assert.equal(a.nodes.panel.children.length,14);
+ assert.ok(a.nodes.panel.children.every(item=>item.className==='card'));
 });
