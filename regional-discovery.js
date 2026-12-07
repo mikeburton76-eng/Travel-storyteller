@@ -3,6 +3,12 @@
 // Local geosearch also covers sites whose local and English names are unrelated.
 // Named-place searches use languages recorded for the place, then its country.
 const countryTerms={
+ Q155:'(quilombo OR engenho OR sambaqui OR "historic railway")',
+ Q414:'(estancia OR reducción OR pucará OR ferrocarril)',
+ Q114:'(Swahili OR kaya OR "rock art" OR "railway museum")',
+ Q45:'(levada OR castro OR aqueduto OR moinho)',
+ Q30:'(earthworks OR petroglyphs OR "historic district" OR "rail trail")',
+ Q334:'(shophouse OR kampong OR reservoir OR boardwalk)',
  Q17:'(kofun OR jōmon OR shukuba OR "pilgrimage route")',
  Q142:'(oppidum OR bastide OR lavoir OR aqueduct)',
  Q96:'(cenote OR chinampa OR Maya OR Mexica)',

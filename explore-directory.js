@@ -1,7 +1,7 @@
 'use strict';
 const {distanceKm}=require('./explore-policy');
 const {catalogue}=require('./explore-walks');
-const walks=catalogue.filter(r=>r.coord.lat>=49.7&&r.coord.lat<=61.1&&r.coord.lon>=-11&&r.coord.lon<=2.1)
+const walks=catalogue
  .map(r=>({name:r.name,coord:r.coord,description:r.text,url:r.source.url,credit:r.source.title}));
 const families=require('./family-venues.json').map(v=>({name:v.name,coord:{lat:v.lat,lon:v.lon},description:v.description||v.playNote||Object.keys(v.activities).join(' · '),url:Object.values(v.activities)[0]}));
 function nearest(location,category){
@@ -17,6 +17,7 @@ module.exports={nearest,walks,families};
 // routes crossing the area and do not establish a trailhead or route length.
 const mappedCache=new Map();
 async function mappedRoutes(location){
+ if(Math.abs(location.lat)>85)return [];
  const key=[location.lat.toFixed(2),location.lon.toFixed(2)].join(',');
  const cached=mappedCache.get(key);
  if(cached&&cached.until>Date.now())return cached.rows;

@@ -256,7 +256,7 @@ const server = http.createServer(async (req, res) => {
     const category=q.get('category');
     if(!coord || !['walks','family'].includes(category))return sendJson(res,400,{error:'Choose a place and category.'});
     if(category==='family'&&!familyTasterEnabled)return sendJson(res,404,{error:'Directory unavailable.'});
-    if(coord.lat<49.7||coord.lat>61.1||coord.lon< -8.3||coord.lon>2.1)return sendJson(res,400,{error:'Choose a UK location.'});
+    if(category==='family'&&(coord.lat<49.7||coord.lat>61.1||coord.lon< -8.3||coord.lon>2.1))return sendJson(res,400,{error:'Choose a UK location.'});
     return sendJson(res,200,await require('./explore-directory').suggestions(coord,category));
   }
   const exploreFile = exploreFiles[route] || (familyTasterEnabled && familyFiles[route]);

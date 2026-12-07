@@ -501,5 +501,201 @@
       "url": "https://visitnorthyorkshire.com/index/whitby-to-robin-hoods-bay-walk"
     },
     "reviewedAt": "2026-11-29"
+  },
+  {
+    "name": "PR 11 – Vereda dos Balcões",
+    "coord": {
+      "lat": 32.735,
+      "lon": -16.887
+    },
+    "text": "From Ribeiro Frio, follow the levada to the Balcões viewpoint. The publisher gives current access information for this out-and-back walk.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Visit Madeira",
+      "url": "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-11-vereda-dos-balcoes/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Lighthouse Keeper’s Trail",
+    "coord": {
+      "lat": -34.3556,
+      "lon": 18.4968
+    },
+    "text": "Start behind the upper funicular station. The cliffside path passes bunkers below the old lighthouse on its way towards the newer light.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Cape Point",
+      "url": "https://capepoint.co.za/best-short-walks-and-hikes-around-cape-point/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Cape of Good Hope Trail",
+    "coord": {
+      "lat": -34.353,
+      "lon": 18.489
+    },
+    "text": "From the main Cape Point parking area, follow the boardwalk above Diaz Beach towards the Cape of Good Hope. Allow for the climb back.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Cape Point",
+      "url": "https://capepoint.co.za/best-short-walks-and-hikes-around-cape-point/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Antoniesgat Trail",
+    "coord": {
+      "lat": -34.325,
+      "lon": 18.46
+    },
+    "text": "Look for the start at the traffic circle south of Buffels Bay Beach. This coastal walk takes in the rocky shore and views across the bay.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Cape Point",
+      "url": "https://capepoint.co.za/best-short-walks-and-hikes-around-cape-point/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Cape Point Shipwreck Trail",
+    "coord": {
+      "lat": -34.26,
+      "lon": 18.384
+    },
+    "text": "Walk from Olifantsbos parking area towards the shipwreck coast. The publisher links to a guide to the different route options.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Cape Point",
+      "url": "https://capepoint.co.za/best-short-walks-and-hikes-around-cape-point/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Nairobi Safari Walk",
+    "coord": {
+      "lat": -1.334,
+      "lon": 36.772
+    },
+    "text": "An elevated boardwalk near the Kenya Wildlife Service headquarters offers a way to explore wildlife habitats on foot. Check admission and opening arrangements with the operator.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Kenya Wildlife Service",
+      "url": "https://kws.go.ke/park/nairobi-safari-walk/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Big Trees Trail",
+    "coord": {
+      "lat": 36.565,
+      "lon": -118.773
+    },
+    "text": "A paved loop circles Round Meadow in the Giant Forest. Benches and interpretation stops give you places to pause among the sequoias.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "US National Park Service",
+      "url": "https://www.nps.gov/thingstodo/big-trees-trail.htm"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Laguna Capri",
+    "coord": {
+      "lat": -49.321,
+      "lon": -72.894
+    },
+    "text": "The route leaves the northern end of Avenida San Martín in El Chaltén and climbs to Laguna Capri. The government guide gives the return distance as 8 km.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Argentina tourism",
+      "url": "https://www.argentina.gob.ar/jefatura/turismo/viaja-por-argentina/hacer-trekking-en-el-chalten"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Pista Cláudio Coutinho",
+    "coord": {
+      "lat": -22.9532,
+      "lon": -43.1637
+    },
+    "text": "At the northern end of Praia Vermelha, a paved promenade follows the foot of the hills beside the sea. Rio’s tourism guide gives its length as 1.25 km each way.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Riotur",
+      "url": "https://riotur.rio/que_fazer/pista-claudio-coutinho/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Three Sisters walk",
+    "coord": {
+      "lat": -33.732,
+      "lon": 150.312
+    },
+    "text": "Start at Echo Point in Katoomba for this walk to the Three Sisters. The park guide describes the viewpoints and steps along the route.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "NSW National Parks and Wildlife Service",
+      "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/three-sisters-walk/visitor-info"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Ahmedabad Heritage Walk",
+    "coord": {
+      "lat": 23.0303,
+      "lon": 72.5895
+    },
+    "text": "This guided morning walk starts at the Swaminarayan Temple in Kalupur and ends at Jama Masjid. Check the organiser’s page for joining arrangements.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Ahmedabad Municipal Corporation",
+      "url": "https://heritage.ahmedabadcity.gov.in/morning-walk/"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Nakasendō from Magome to Tsumago",
+    "coord": {
+      "lat": 35.526,
+      "lon": 137.568
+    },
+    "text": "Walk between the post towns of Magome and Tsumago on the historic Nakasendō. This is a linear walk, so plan the return journey separately.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Visit Kiso",
+      "url": "https://en.visitkiso.com/nakasendo/magome-tsumago"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Dragon’s Back",
+    "coord": {
+      "lat": 22.226,
+      "lon": 114.239
+    },
+    "text": "From To Tei Wan the route climbs to a ridge with coastal views. Consult the route profile and transport details before setting off.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Hong Kong Leisure and Cultural Services Department",
+      "url": "https://www.lcsd.gov.hk/en/healthy/hiking/road_sky/road_sky1.html"
+    },
+    "reviewedAt": "2026-12-06"
+  },
+  {
+    "name": "Prunus Trail at MacRitchie Reservoir",
+    "coord": {
+      "lat": 1.343,
+      "lon": 103.835
+    },
+    "text": "The Prunus Trail follows the reservoir edge. Use the National Parks Board map to choose where to join the boardwalk.",
+    "source": {
+      "kind": "route-publisher",
+      "title": "Singapore National Parks Board",
+      "url": "https://www.nparks.gov.sg/visit/parks/central-catchment-nature-reserve/activities/hiking-nature-walk"
+    },
+    "reviewedAt": "2026-12-06"
   }
 ]

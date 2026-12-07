@@ -38,3 +38,11 @@ for(const [label,lat,lon,minimum] of [
   if(label==='London')assert.ok(!walks.some(item=>item.name.includes('Basildon Park')));
  });
 }
+
+test('Cape Point has four distinct publisher walks in the nearby directory offline',()=>{
+ const {nearest}=require('../explore-directory');
+ const walks=nearest({lat:-34.353,lon:18.489},'walks');
+ const local=walks.filter(walk=>walk.credit==='Cape Point');
+ assert.equal(new Set(local.map(walk=>walk.name)).size,4);
+ assert.ok(local.every(walk=>walk.km<20 && walk.url.startsWith('https://capepoint.co.za/')));
+});

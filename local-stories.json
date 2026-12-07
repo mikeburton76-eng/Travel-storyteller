@@ -1425,5 +1425,44 @@
    "title": "University of Geneva archaeological archive",
    "url": "https://access.archive-ouverte.unige.ch/access/metadata/047f3247-ea86-4500-b241-4e5dace23764/download"
   }
+ },
+ {
+  "id": "unesco-922",
+  "name": "Rani-ki-Vav",
+  "lat": 23.8589,
+  "lon": 72.1019,
+  "subject": "Important buildings",
+  "text": "This stepwell at Patan was built as a memorial to an 11th-century king. Descending seven levels towards the water, a visitor would pass sculpted figures as if entering a temple turned upside down.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/922/"
+  }
+ },
+ {
+  "id": "unesco-1464",
+  "name": "Fray Bentos Industrial Landscape",
+  "lat": -33.117,
+  "lon": -58.331,
+  "subject": "Industrial heritage",
+  "text": "From 1865 this riverside works sent meat extract and corned beef to Europe. Frozen meat followed in 1924. Its factories and workers’ homes preserve two sides of the same export trade.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1464/"
+  }
+ },
+ {
+  "id": "unesco-1055",
+  "name": "Lamu Old Town",
+  "lat": -2.269,
+  "lon": 40.902,
+  "subject": "Important buildings",
+  "text": "In Lamu, carved wooden doors open into Swahili courtyard homes built with coral stone and mangrove timber. The town has also hosted major Muslim religious festivals since the 19th century.",
+  "source": {
+   "kind": "heritage",
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/1055/"
+  }
  }
 ]
