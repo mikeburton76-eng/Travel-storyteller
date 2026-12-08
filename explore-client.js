@@ -100,7 +100,7 @@ function itemsForCategory(items,category){
  }
  if(category==='events')matched=matched.filter(item=>item.eventTiming?.start&&Date.parse(item.eventTiming.end+'T23:59:59.999Z')>=Date.now());
  const unique=new Map(matched.map(item=>[item.id,item]));
- return [...unique.values()].sort((a,b)=>distanceFromReference(a)-distanceFromReference(b)||a.name.localeCompare(b.name,'en'));
+ return [...unique.values()].sort((a,b)=>Number(!!b.parkGuide)-Number(!!a.parkGuide)||distanceFromReference(a)-distanceFromReference(b)||a.name.localeCompare(b.name,'en'));
 }
 
 function hasFamilyTaster(){
@@ -193,7 +193,7 @@ function render(){
  $('areaSources').replaceChildren();for(const source of guide.sources){$('areaSources').append(link(source.kind==='wikivoyage'?'Travel guide ↗':source.kind==='openstreetmap'?'Map data: OpenStreetMap ↗':'Place background ↗',source.url),document.createTextNode(' '))}
  renderCategories();renderVisitorInformation();if($('listenNearby'))$('listenNearby').disabled=!guide.items.length;
  if(!isBuxtonPilot()&&!mappedPoint(guide?.location)&&!Object.keys(sections).some(key=>itemsForCategory(guide.items,key).length)&&guide.complete!==false){$('results').hidden=true;return;}
- $('sectionTitle').textContent=sections[selected][1]+' near '+guide.location.label;$('sectionHelp').textContent=(isBuxtonPilot()?sections[selected][2]:categoryHelp[selected]||sections[selected][2])+' Nearest first; distances are in a straight line.';
+ $('sectionTitle').textContent=sections[selected][1]+' near '+guide.location.label;$('sectionHelp').textContent=(isBuxtonPilot()?sections[selected][2]:categoryHelp[selected]||sections[selected][2])+(itemsForCategory(guide.items,selected).some(i=>i.parkGuide)?' Park sights first. Distances are in a straight line.':' Nearest first; distances are in a straight line.');
  if(selected==='attractions'){
   const where=mappedPoint(guide.location)?guide.location.lat+','+guide.location.lon:guide.location.label;
   const query='museums and galleries near '+where;
@@ -283,7 +283,9 @@ for(const id of ['foodTile','stayTile'])if($(id))$(id).addEventListener('click',
 globalThis.window?.addEventListener?.('pagehide',saveExploreReturn);
 try{
  const saved=globalThis.DiscoverReturnState?.load('explore');
- if(saved?.guide?.location&&Array.isArray(saved.guide.items)&&saved.guide.coverage&&Array.isArray(saved.guide.sources)){
+ if(saved?.guide?.version<33&&saved.lastInput){
+  $('place').value=saved.place||'';explore(saved.lastInput);
+ }else if(saved?.guide?.location&&Array.isArray(saved.guide.items)&&saved.guide.coverage&&Array.isArray(saved.guide.sources)){
   guide=saved.guide;selected=saved.selected;lastInput=saved.lastInput||null;$('place').value=saved.place||'';render();setTimeout(()=>globalThis.window?.scrollTo?.({top:Number(saved.scroll)||0,behavior:'instant'}),0);
  }
 }catch{/* A missing return point must not prevent a fresh search. */}

@@ -220,8 +220,11 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
   // are screened locally; only a bounded selection enters the AI prompt.
   if(location.title){try{
    const d=await api('wikipedia',{titles:location.title,redirects:1,prop:'extracts',explaintext:1});const page=pages(d)[0];
-   const paragraphs=(page?.extract||'').slice(0,65000).split(/\n\s*\n/).filter(p=>p.length>110&&p.length<1600&&P.allowed(p)&&/\b(1[0-9]{3}|20[0-2][0-9]|century|centuries|ancient|historic|traditional)\b/i.test(p));
-   const topics=[['Inventions and connections',/\b(invent\w*|discover\w*|engineer\w*|railway|canal|transport|scientist)\b/i],['Traditions and everyday life',/\b(tradition\w*|festival|craft|market|indigenous|language|cultural)\b/i],['How the place grew',/\b(settlement|settled|grew|founded|harbour|harbor|port|industry|industrial)\b/i]];
+   const prose=(page?.extract||'').split(/^\s*(?:=+\s*)?(?:references|notes(?: and references)?|citations|bibliography|further reading|external links)(?:\s*=+)?\s*$/im)[0];
+   const paragraphs=prose.slice(0,65000).split(/\n\s*\n/).filter(p=>p.length>110&&p.length<1600&&P.allowed(p)&&
+    !/\b(?:HAER|HABS|ISBN|ISSN|retrieved|archived from the original)\b|https?:\/\//i.test(p)&&
+    /\b(1[0-9]{3}|20[0-2][0-9]|century|centuries|ancient|historic|traditional)\b/i.test(p));
+   const topics=[['Traditions and everyday life',/\b(tradition\w*|festival|craft|market|indigenous|language|cultural)\b/i],['How the place grew',/\b(settlement|settled|grew|founded|harbour|harbor|port|industry|industrial)\b/i]];
    if(location.scale!=='city')for(const [label,re]of [['Wakes Week',/\bwakes? week\b/i],['Well dressing',/\bwell[ -]dressing\b/i]]){
     const paragraph=paragraphs.find(p=>re.test(p));
     if(paragraph)candidates.push({name:location.label+' — '+label,text:paragraph.slice(0,1200),coord:{lat:location.lat,lon:location.lon},source:location.source,eventArea:true,eventTiming:null,theme:'culture'});

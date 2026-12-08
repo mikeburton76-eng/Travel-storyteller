@@ -118,6 +118,14 @@ function forGuide(items,pool){
  const nearby=[...(pool.subjectStories||[]),...stored].filter(s=>P.distanceKm(pool.location,s.coord)<=radius)
   .map(s=>({...s,distanceKm:Number(P.distanceKm(pool.location,s.coord).toFixed(2))}));
  const local=mergeStories(items,nearby);
+ for(const sight of require('./us-visitor-sights').visitorSights(pool.location,radius)){
+  const index=local.findIndex(item=>item.id===sight.id||item.source?.url===sight.source.url||
+   (item.name.toLowerCase()===sight.name.toLowerCase()&&item.coord&&P.distanceKm(item.coord,sight.coord)<2));
+  if(index<0){local.push(sight);continue;}
+  const old=local[index];
+  if(old.displayCategory==='walks'){local.push(sight);continue;}
+  local[index]={...old,...sight,id:old.id,supportingSources:[...old.supportingSources||[]]};
+ }
  if(pool.location.mode!=='area'||!pool.location.scale||radius>=20)return local;
  const heritageCount=local.filter(item=>item.displayCategory==='attractions').length;
  if(heritageCount>=4)return local;
