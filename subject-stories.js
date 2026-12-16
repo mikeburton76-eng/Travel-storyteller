@@ -36,8 +36,10 @@ const plaques=require('./plaque-stories.json').filter(p=>P.allowed(p.name,p.text
  id:'openplaque-'+p.id,name:p.name+' plaque',subject:p.subject,text:p.text,lat:p.lat,lon:p.lon,
  source:{kind:'heritage',title:'Open Plaques — '+p.name,url:'https://openplaques.org/plaques/'+p.id}
 }));
+const placePhotos=require('./place-photos.json');
 const stored=[...require('./local-stories.json'),...plaques].map(row=>({
  ...fields(row.subject),id:row.pageId?'wiki-'+row.pageId:row.id,name:row.name,title:row.name,coord:{lat:row.lat,lon:row.lon},
+ image:placePhotos[row.pageId?'wiki-'+row.pageId:row.id]||null,
  reason:row.text,background:row.text,supportingSources:row.supportingSources||[],selectionBasis:'source',
  source:row.source||{kind:'wikipedia',title:row.name,url:'https://en.wikipedia.org/?curid='+row.pageId}
 }));
@@ -105,9 +107,12 @@ function mergeStories(items,stories){
    (item.name.toLowerCase()===story.name.toLowerCase()&&P.distanceKm(item.coord,story.coord)<1));
   if(i<0){result.push(story);continue;}
   const old=result[i];
-  if(old.subject===story.subject&&old.reason===story.reason)continue;
+  if(old.subject===story.subject&&old.reason===story.reason){
+   if(!old.image&&story.image)result[i]={...old,image:story.image};
+   continue;
+  }
   if(old.romanRoad||old.eventArea||old.historyOnly||old.source?.kind==='route-publisher')continue;
-  result[i]={...old,subject:story.subject,reason:story.reason,source:story.source,
+  result[i]={...old,image:old.image||story.image||null,subject:story.subject,reason:story.reason,source:story.source,
    background:[story.background,old.background].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' '),
    supportingSources:[...new Map([old.source,...old.supportingSources||[],...story.supportingSources||[]].filter(s=>s&&s.url!==story.source.url).map(s=>[s.url,s])).values()]};
  }
