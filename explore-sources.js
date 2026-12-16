@@ -345,6 +345,30 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
   }catch{/* An icon is preferable to an uncredited or uncertain picture. */}}
   return result;
  }
- return {resolve,collect,images,visitorInformation:location=>require('./explore-visitor-info').visitorInformation(location,{fetchImpl})};
+ // Resolve only the exact Wikipedia record already attached to a local story.
+ async function localStoryImages(items) {
+  const missing=items.filter(item=>!item.image && item.subject && !item.historyOnly && /^wiki-\d+$/.test(item.id));
+  const ids=[...new Set(missing.map(item=>item.id.slice(5)))].slice(0,36);
+  const result=new Map();
+  if(!ids.length)return result;
+  try {
+   const data=await api('wikipedia',{pageids:ids.join('|'),prop:'pageimages|coordinates',pilicense:'free',piprop:'name',colimit:'max'});
+   const candidates=[];
+   for(const page of pages(data)){
+    const id='wiki-'+page.pageid;
+    const coord=page.coordinates?.[0];
+    const item=missing.find(row=>row.id===id);
+    if(item?.coord && coord && page.pageimage && P.distanceKm(item.coord,coord)<=1)
+     candidates.push({id,imageFile:page.pageimage});
+   }
+   const approved=await images(candidates);
+   for(const candidate of candidates){
+    const image=approved.get(candidate.imageFile.replace(/_/g,' '));
+    if(image)result.set(candidate.id,image);
+   }
+  }catch{/* A photo lookup must not interrupt the guide. */}
+  return result;
+ }
+ return {resolve,collect,images,localStoryImages,visitorInformation:location=>require('./explore-visitor-info').visitorInformation(location,{fetchImpl})};
 }
 module.exports={createSourceProvider,parseListings,districtTitles,stripWiki,tourismHighlights};
