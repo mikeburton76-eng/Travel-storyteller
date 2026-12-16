@@ -2,19 +2,11 @@
 const $=id=>document.getElementById(id);
 const researchMode=typeof location!=='undefined'&&new URLSearchParams(location.search).get('research')==='1';
 $('researchOptions').hidden=!researchMode;
-const standardSections={
- attractions:['📍','Sights & heritage','Landmarks, museums, historic places and local stories'],
- walks:['🥾','Walks & gardens','Documented walks, gardens and parks'],
- family:['👨‍👩‍👧','Friends & family activities','Things to do together'],
- events:['🎭','What’s on','Festivals, fairs and local events']
-};
-const buxtonSections={
- history:['🏛️','Architecture & heritage','Historic buildings, spa heritage and local stories'],
- nature:['🌿','Nature & scenery','Caves, gardens and viewpoints'],
- arts:['🎨','Arts & culture','Theatres, museums and galleries'],
- family:['👨‍👩‍👧','Friends & family activities','Days out, games and places to play'],
- walks:['🥾','Walks','Published routes around Buxton'],
- events:['🎭','What’s on','Dated events and performances']
+const sections={
+ attractions:['🏛️','History & local life','Buildings, people, industry and local stories'],
+ nature:['🌿','Nature & landscapes','Wildlife, scenery and geology'],
+ walks:['🥾','Walks & routes','Walks and routes around this place'],
+ family:['🎟️','Things to do','Activities, days out and local events']
 };
 function isBuxtonPilot(){
  const place=guide?.location;
@@ -49,8 +41,9 @@ function buxtonSegment(item,category){
  return item.historyOnly||item.theme==='history'||item.section==='history'?'Local history':'';
 }
 function segmentLabels(item){
- const labels=[buxtonSegment(item,selected)];
- if(selected==='history'){
+ const labels=item.subject==='Geology'?['Geology']:[];
+ if(isBuxtonPilot()){const label=buxtonSegment(item,selected==='attractions'?'history':selected);if(label)labels.push(label);}
+ if(selected==='attractions'){
   // A property's own visitor website can establish its operator.
   const website=item.website||'';
   if(/^https:\/\/(?:www\.)?nationaltrust\.org\.uk\/visit\/[^/]+\/[^/?#]+/i.test(website))labels.push('National Trust');
@@ -61,10 +54,10 @@ function segmentLabels(item){
 function renderSegments(items){
  const controls=$('segmentFilters');
  controls.replaceChildren();
- controls.hidden=!isBuxtonPilot()||!items.length;
- if(controls.hidden)return items;
  const segments=[...new Set(items.flatMap(segmentLabels))];
  if(!segments.includes(selectedSegment))selectedSegment='';
+ controls.hidden=!segments.length;
+ if(controls.hidden)return items;
  for(const label of ['',...segments]){
   const button=node('button',label||'All');
   button.type='button';button.className='action secondary';
@@ -74,8 +67,7 @@ function renderSegments(items){
  }
  return selectedSegment?items.filter(item=>segmentLabels(item).includes(selectedSegment)):items;
 }
-let sections=standardSections,selectedSegment='';
-const categoryHelp={events:'Upcoming and ongoing events with dates checked against the organiser. Check the organiser for the latest programme and age guidance.',walks:'Walks and outdoor places. Each card distinguishes a documented walk from a place to visit. Check routes, terrain and access; map distances are not walk lengths.',family:'Local places to explore together. Check venue details for age guidance and access.',history:'Discover local stories, museums, galleries and heritage. Map links for stories may show a related area.',attractions:'Landmarks, museums, heritage and local stories, each shown once. A town search includes the surrounding area.'};
+let selectedSegment='';
 const originalNames={attractions:'Place to see',gems:'Lesser-known place',walks:'Walk',photos:'Photo spot',family:'Family activity',museums:'Museum or gallery',history:'History & stories',buildings:'Building & architecture',events:'Local event'};
 function eventDateLabel(item){
  const t=item.eventTiming;if(!t?.start||!t?.end)return 'Dates to be confirmed — check the organiser';
@@ -91,14 +83,34 @@ function distanceFromReference(item){
  return 6371*2*Math.asin(Math.min(1,Math.sqrt(Math.sin(a/2)**2+Math.cos(r(origin.lat))*Math.cos(r(item.coord.lat))*Math.sin(b/2)**2)));
 }
 function distanceText(item){const km=distanceFromReference(item);return !Number.isFinite(km)?'Distance unavailable':km<1?Math.round(km*1000)+' m':km.toFixed(1)+' km';}
-function itemsForCategory(items,category){
- const canonical=globalThis.DriveLogic.canonicalPlaces(items);
- let matched=canonical.filter(item=>isBuxtonPilot()?buxtonSegment(item,category):item.displayCategory===category);
- if(category==='family'&&!isBuxtonPilot()){
-  const removed=/\b(cinemas?|movie theat(?:re|er)s?|bowling|escape rooms?|(?:mini(?:ature)?[ -]?|crazy |adventure )golf)\b/i;
-  matched=matched.filter(item=>!removed.test(item.name));
+function menuCategory(item){
+ const previous=item.displayCategory;
+ if(previous==='events'){
+  if(!item.eventTiming?.start||!(Date.parse(item.eventTiming.end+'T23:59:59.999Z')>=Date.now()))return '';
+  return 'family';
  }
- if(category==='events')matched=matched.filter(item=>item.eventTiming?.start&&Date.parse(item.eventTiming.end+'T23:59:59.999Z')>=Date.now());
+ if(isBuxtonPilot()){
+  // Preserve the pilot's existing selection, including places eligible for several old tiles.
+  for(const [old,home] of [['walks','walks'],['history','attractions'],['nature','nature'],['arts','family'],['family','family']]){
+   if(buxtonSegment(item,old))return home;
+  }
+  return '';
+ }
+ if(previous==='family'){
+  if(/\b(cinemas?|movie theat(?:re|er)s?|bowling|escape rooms?|(?:mini(?:ature)?[ -]?|crazy |adventure )golf)\b/i.test(item.name))return '';
+  return 'family';
+ }
+ if(previous==='walks'){
+  if(item.source?.kind==='route-publisher'||item.subject==='Walking'||/\b(walk|trail|route|footpath|promenade)\b/i.test(item.name))return 'walks';
+  return outdoorPlace(item)||/\b(gardens?|parks?|woods)\b/i.test(item.name)?'nature':'walks';
+ }
+ if(previous!=='attractions')return '';
+ if(item.subject==='Geology'||item.theme==='nature')return 'nature';
+ if(item.section==='museums'||item.theme==='experience')return 'family';
+ return 'attractions';
+}
+function itemsForCategory(items,category){
+ const matched=globalThis.DriveLogic.canonicalPlaces(items).filter(item=>menuCategory(item)===category);
  const unique=new Map(matched.map(item=>[item.id,item]));
  return [...unique.values()].sort((a,b)=>Number(!!b.parkGuide)-Number(!!a.parkGuide)||distanceFromReference(a)-distanceFromReference(b)||a.name.localeCompare(b.name,'en'));
 }
@@ -108,12 +120,8 @@ function hasFamilyTaster(){
  return !!$('familyFinder') && !!loc && loc.lat>=49.7 && loc.lat<=61.1 && loc.lon>=-8.3 && loc.lon<=2.1;
 }
 function renderCategories(){
- sections=isBuxtonPilot()?buxtonSections:standardSections;
- const visible=isBuxtonPilot()?Object.keys(sections):Object.keys(sections).filter(key=>key==='events'
-  ? guide&&itemsForCategory(guide.items,key).length
-  : (key==='family'&&hasFamilyTaster())||(key==='walks'&&mappedPoint(guide?.location))||!guide||guide.complete===false||itemsForCategory(guide.items,key).length);
- if(!visible.length)$('backToCategories').hidden=true;
- if(!visible.includes(selected))selected=visible[0]||'attractions';
+ const visible=Object.keys(sections);
+ if(!visible.includes(selected))selected=['arts','events'].includes(selected)?'family':'attractions';
  $('tabs').replaceChildren();
  for(const[key,[icon,name,hint]]of Object.entries(sections)){
   if(!visible.includes(key))continue;
@@ -193,7 +201,7 @@ function render(){
  $('areaSources').replaceChildren();for(const source of guide.sources){$('areaSources').append(link(source.kind==='wikivoyage'?'Travel guide ↗':source.kind==='openstreetmap'?'Map data: OpenStreetMap ↗':'Place background ↗',source.url),document.createTextNode(' '))}
  renderCategories();renderVisitorInformation();if($('listenNearby'))$('listenNearby').disabled=!guide.items.length;
  if(!isBuxtonPilot()&&!mappedPoint(guide?.location)&&!Object.keys(sections).some(key=>itemsForCategory(guide.items,key).length)&&guide.complete!==false){$('results').hidden=true;return;}
- $('sectionTitle').textContent=sections[selected][1]+' near '+guide.location.label;$('sectionHelp').textContent=(isBuxtonPilot()?sections[selected][2]:categoryHelp[selected]||sections[selected][2])+(itemsForCategory(guide.items,selected).some(i=>i.parkGuide)?' Park sights first. Distances are in a straight line.':' Nearest first; distances are in a straight line.');
+ $('sectionTitle').textContent=sections[selected][1]+' near '+guide.location.label;$('sectionHelp').textContent=sections[selected][2]+(itemsForCategory(guide.items,selected).some(i=>i.parkGuide)?' Park sights first. Distances are in a straight line.':' Nearest first; distances are in a straight line.');
  if(selected==='attractions'){
   const where=mappedPoint(guide.location)?guide.location.lat+','+guide.location.lon:guide.location.label;
   const query='museums and galleries near '+where;
@@ -289,4 +297,5 @@ try{
   guide=saved.guide;selected=saved.selected;lastInput=saved.lastInput||null;$('place').value=saved.place||'';render();setTimeout(()=>globalThis.window?.scrollTo?.({top:Number(saved.scroll)||0,behavior:'instant'}),0);
  }
 }catch{/* A missing return point must not prevent a fresh search. */}
+
 
