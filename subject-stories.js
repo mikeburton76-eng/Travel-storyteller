@@ -38,7 +38,7 @@ const plaques=require('./plaque-stories.json').filter(p=>P.allowed(p.name,p.text
 }));
 const stored=[...require('./local-stories.json'),...plaques].map(row=>({
  ...fields(row.subject),id:row.pageId?'wiki-'+row.pageId:row.id,name:row.name,title:row.name,coord:{lat:row.lat,lon:row.lon},
- reason:row.text,background:row.text,selectionBasis:'source',
+ reason:row.text,background:row.text,supportingSources:row.supportingSources||[],selectionBasis:'source',
  source:row.source||{kind:'wikipedia',title:row.name,url:'https://en.wikipedia.org/?curid='+row.pageId}
 }));
 function fromPage(page){
@@ -109,7 +109,7 @@ function mergeStories(items,stories){
   if(old.romanRoad||old.eventArea||old.historyOnly||old.source?.kind==='route-publisher')continue;
   result[i]={...old,subject:story.subject,reason:story.reason,source:story.source,
    background:[story.background,old.background].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' '),
-   supportingSources:[...new Map([old.source,...old.supportingSources||[]].filter(s=>s&&s.url!==story.source.url).map(s=>[s.url,s])).values()]};
+   supportingSources:[...new Map([old.source,...old.supportingSources||[],...story.supportingSources||[]].filter(s=>s&&s.url!==story.source.url).map(s=>[s.url,s])).values()]};
  }
  return result;
 }
