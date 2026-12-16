@@ -1620,5 +1620,300 @@
    "title": "Discover Northern Ireland",
    "url": "https://discovernorthernireland.com/listing/whiterocks/68604101/"
   }
+ },
+ {
+  "id": "geo-winnats-pass",
+  "name": "Winnats Pass",
+  "subject": "Geology",
+  "text": "The road through Winnats Pass cuts between limestone walls that began in a tropical sea around 330 million years ago. Corals and sea lilies lived here. Despite their flowery name, sea lilies were animals. Pieces of their jointed stems survive in the local limestone as fossils called screwstones.",
+  "lat": 53.342,
+  "lon": -1.799,
+  "source": {
+   "kind": "heritage",
+   "title": "Picture the Past",
+   "url": "https://picturethepast.org.uk/image-library/image-overview/poster/dccw000092/posterid/dccw000092.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Peak District National Park",
+    "url": "https://www.peakdistrict.gov.uk/__data/assets/pdf_file/0028/73864/Moorland-Discovery-Teachers-Pack3.pdf#page=20"
+   }
+  ]
+ },
+ {
+  "id": "geo-castlehill-flagstone-trail",
+  "name": "Castlehill Flagstone Trail",
+  "subject": "Geology",
+  "text": "The flagstones at Castlehill split along natural layers in the rock. That made it possible to lift broad, flat paving slabs here. The quarry once stretched from below the car park for almost a mile into Castletown.",
+  "lat": 58.598,
+  "lon": -3.39,
+  "source": {
+   "kind": "heritage",
+   "title": "Caithness Community",
+   "url": "https://caithness.org/geography/walksincaithness/castlehillflagstonetrail.htm"
+  }
+ },
+ {
+  "id": "geo-scourie-bay",
+  "name": "Scourie Bay",
+  "subject": "Geology",
+  "text": "The pale banded rock at Scourie is around three billion years old. Much later, molten rock filled a crack about 55 metres wide and cooled into a dark stripe. Waves breaking down that stripe still make the black sand on the beach.",
+  "lat": 58.353,
+  "lon": -5.158,
+  "source": {
+   "kind": "heritage",
+   "title": "Scottish Geology Trust",
+   "url": "https://www.scottishgeologytrust.org/geology/51-best-places/scourie-bay-and-laxford/"
+  }
+ },
+ {
+  "id": "geo-knockan-crag",
+  "name": "Knockan Crag",
+  "subject": "Geology",
+  "text": "The rock layers at Knockan Crag are in a surprising order. Older rocks sit on top of younger ones. As mountains formed, enormous forces pushed one mass of rock over another. The join exposed here is called the Moine Thrust.",
+  "lat": 58.034,
+  "lon": -5.062,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/doc/management-plan-knockan-crag-national-nature-reserve-2024-2034"
+  }
+ },
+ {
+  "id": "geo-arthur-s-seat",
+  "name": "Arthur’s Seat",
+  "subject": "Geology",
+  "text": "The hill rising above Holyrood Park is the remains of a volcano that erupted around 340 million years ago. Glacial ice later helped carve the skyline. For a sense of how old that volcano is, even the earliest dinosaurs were still more than 100 million years away.",
+  "lat": 55.944,
+  "lon": -3.161,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/fire-and-ice/arthurs-seat-salisbury-crags/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Natural History Museum",
+    "url": "https://www.nhm.ac.uk/discover/where-did-dinosaurs-come-from.html"
+   }
+  ]
+ },
+ {
+  "id": "geo-the-needles",
+  "name": "The Needles",
+  "subject": "Geology",
+  "text": "The white stacks at the western tip of the Isle of Wight mark the line of a chalk ridge that once extended towards Dorset. Once the sea broke through the chalk, it could wash away the softer sands and clays behind it.",
+  "lat": 50.662,
+  "lon": -1.589,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/adventurous/needles/"
+  }
+ },
+ {
+  "id": "geo-south-stack",
+  "name": "South Stack",
+  "subject": "Geology",
+  "text": "Look at the stripes in the cliffs opposite South Stack lighthouse. Small ripples ride on the backs of much larger folds where pressure bent the rock. In spring those same cliffs become a breeding ground for guillemots, razorbills and puffins.",
+  "lat": 53.306,
+  "lon": -4.694,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/folding-and-faulting/south-stack-anglesey/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "RSPB",
+    "url": "https://www.rspb.org.uk/days-out/reserves/south-stack"
+   }
+  ]
+ },
+ {
+  "id": "geo-kynance-cove",
+  "name": "Kynance Cove",
+  "subject": "Geology",
+  "text": "The green and red streaks in the rocks at Kynance belong to a rock called serpentinite. Its story began in the mantle beneath an ancient ocean. A piece of that ocean floor ended up here on the Cornish coast.",
+  "lat": 49.975,
+  "lon": -5.23,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/historical-scientific-importance/kynance-cove/"
+  }
+ },
+ {
+  "id": "geo-crinkle-crags",
+  "name": "Crinkle Crags",
+  "subject": "Geology",
+  "text": "The jagged skyline above Great Langdale preserves pieces of a vanished chain of volcanoes. Some of the rock began as flowing lava. Other layers began as fragments blasted out in eruptions along the edge of an ancient ocean.",
+  "lat": 54.433,
+  "lon": -3.16,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/fire-and-ice/borrowdale-volcanics-crinkle-crags/"
+  }
+ },
+ {
+  "id": "geo-hunstanton-cliffs",
+  "name": "Hunstanton cliffs",
+  "subject": "Geology",
+  "text": "Three stripes tell the story of a rising sea around 100 million years ago. Orange sandstone at the foot of the cliff gives way to sandy red chalk. Higher up, as the shoreline moved away, almost pure white chalk accumulated.",
+  "lat": 52.95,
+  "lon": 0.488,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/ks3/gsl/education/resources/rockcycle/page3825.html"
+  }
+ },
+ {
+  "id": "geo-wren-s-nest",
+  "name": "Wren’s Nest",
+  "subject": "Geology",
+  "text": "Some of the little stone discs found in Dudley’s limestone once fitted together like beads on a string. They formed the stems of sea creatures called crinoids. Fossils from this inland hill now sit in museums around the world.",
+  "lat": 52.526,
+  "lon": -2.099,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/educational/wrens-nest/"
+  }
+ },
+ {
+  "id": "geo-the-whin-sill-at-housesteads",
+  "name": "The Whin Sill at Housesteads",
+  "subject": "Geology",
+  "text": "Along this stretch of Hadrian’s Wall the Romans used two rocks for two different jobs. Hard dolerite provided a natural line of cliffs. It was so difficult to cut into neat blocks that the builders used nearby sandstone for the wall itself.",
+  "lat": 55.013,
+  "lon": -2.33,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/human-habitation/hadrians-wall/"
+  }
+ },
+ {
+  "id": "geo-lyme-regis-ledges",
+  "name": "Lyme Regis ledges",
+  "subject": "Geology",
+  "text": "West of Lyme Regis the shore looks like a flight of shallow steps. Tough limestone stands out as softer mudstone wears away. Some boulders hold the curled shells of ammonites, sea animals related to today’s squid and octopuses.",
+  "lat": 50.722,
+  "lon": -2.944,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/educational/lyme-regis-beaches/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Natural History Museum",
+    "url": "https://www.nhm.ac.uk/discover/life-in-jurassic-oceans.html"
+   }
+  ]
+ },
+ {
+  "id": "geo-cwm-idwal",
+  "name": "Cwm Idwal",
+  "subject": "Geology",
+  "text": "The lake sits in a great bowl carved by glacial ice. The rocks around it tell an earlier story. Layers of volcanic material and sediment accumulated in a shallow sea before being folded into a huge trough.",
+  "lat": 53.116,
+  "lon": -4.03,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/fire-and-ice/"
+  }
+ },
+ {
+  "id": "geo-strangford-lough-s-tidal-flats",
+  "name": "Strangford Lough’s tidal flats",
+  "subject": "Geology",
+  "text": "At the north end of Strangford Lough, low tide uncovers wide flats between smooth rounded hills. Ice shaped those hills, known as drumlins. The sea has since eaten into their edges, leaving an intricate shoreline.",
+  "lat": 54.528,
+  "lon": -5.68,
+  "source": {
+   "kind": "heritage",
+   "title": "Northern Ireland Earth Science Conservation Review",
+   "url": "https://www.habitas.org.uk/escr/site.asp?Item=1133"
+  }
+ },
+ {
+  "id": "geo-dawlish-red-cliffs",
+  "name": "Dawlish red cliffs",
+  "subject": "Geology",
+  "text": "The red cliffs beside the railway at Dawlish began as desert dunes around 250 million years ago. Wind tipped sand down the faces of the dunes. The sloping lines preserved in the sandstone record those moving slopes.",
+  "lat": 50.58,
+  "lon": -3.464,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/outcrops/permian-red-sandstone-dawlish/"
+  }
+ },
+ {
+  "id": "geo-fingal-s-cave",
+  "name": "Fingal’s Cave",
+  "subject": "Geology",
+  "text": "At Fingal’s Cave, waves roll into a hall lined with basalt pillars. Up above is a different world. In summer, puffins raise their chicks in burrows in the turf on top of Staffa’s cliffs. The island gives them solid rock below and soft ground to dig into above.",
+  "lat": 56.432,
+  "lon": -6.341,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/adventurous/staffa/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "National Trust for Scotland",
+    "url": "https://www.nts.org.uk/visit/places/staffa/highlights/seabirds"
+   }
+  ]
+ },
+ {
+  "id": "geo-stanage-edge",
+  "name": "Stanage Edge",
+  "subject": "Geology",
+  "text": "The long rim above Hathersage is made of gritstone. The grit began as coarse sand carried by ancient rivers. Once cemented together, it formed a tough layer that stands out as a step across the moor.",
+  "lat": 53.345,
+  "lon": -1.633,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/plate-tectonic-stories/stanage-edge/"
+  }
+ },
+ {
+  "id": "geo-yr-wyddfa-s-volcanic-rocks",
+  "name": "Yr Wyddfa’s volcanic rocks",
+  "subject": "Geology",
+  "text": "Around 450 million years ago eruptions spread lava and hot ash across this part of Wales. The layers later bent into a great fold. The summit of Yr Wyddfa, also called Snowdon, preserves some of that ancient volcanic material.",
+  "lat": 53.0685,
+  "lon": -4.076,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/ks3/gsl/education/resources/rockcycle/page3799.html"
+  }
+ },
+ {
+  "id": "geo-slemish-mountain",
+  "name": "Slemish Mountain",
+  "subject": "Geology",
+  "text": "The steep hump east of Ballymena is the solid core of an ancient volcano. Molten rock hardened inside the passage that fed the eruptions. Millions of years of erosion stripped away the volcano around it, leaving the plug standing alone.",
+  "lat": 54.88,
+  "lon": -6.191,
+  "source": {
+   "kind": "heritage",
+   "title": "Northern Ireland Earth Science Conservation Review",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=1116"
+  }
  }
 ]
