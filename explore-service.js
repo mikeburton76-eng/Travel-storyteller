@@ -83,7 +83,7 @@ function validateSelection(answer,pool,config) {
   seen.add(c.id+'|'+choice.section);
   selected.push({id:c.id,name:c.name,title:choice.section==='history'?choice.storyTitle:c.name,section:choice.section,theme:c.theme,reason:choice.reason,
    background:c.text,website:c.website||null,source:c.source,supportingSources:c.supportingSources||[],mustSee:!!c.mustSee,distanceKm:c.distanceKm,coord:c.coord,historyOnly:!!c.historyOnly,eventArea:!!c.eventArea||P.eventPlace(c.name,c.text),eventTiming:c.eventTiming||null,
-   image:choice.imageId&&choice.imageId===c.image?.id?c.image:null});
+   image:!choice.imageId||choice.imageId===c.image?.id?c.image||null:null});
   if(Array.isArray(choice.extraCategories))for(const extra of choice.extraCategories.slice(0,4))extras.push({candidate:c,choice:extra,base:selected[selected.length-1]});
  }
  let extraCount=0;
@@ -245,7 +245,7 @@ function createExploreService({fetchImpl=fetch,provider=createSourceProvider({fe
    chosen.overview=placeIntroduction(location,chosen.overview);
    if(!chosen.items.length&&!chosen.overview)return;
    const byId=new Map(pool.candidates.map(c=>[c.id,c]));
-   for(const item of chosen.items)item.image=byId.get(item.id)?.image||null;
+   for(const item of chosen.items)item.image=item.image||byId.get(item.id)?.image||null;
    publish({version:cfg.version,complete:false,location:{label:location.label,mode:location.mode,lat:location.lat,lon:location.lon},...chosen,selectionMode:'preview',coverage:{radiusKm:pool.radiusKm,notes:['First source-based suggestions — the fuller selection is still being prepared.'],warnings:pool.warnings},sources:[location.source,pool.travelSource,...(pool.candidates.some(c=>c.source?.kind==='openstreetmap')?[{kind:'openstreetmap',title:'OpenStreetMap contributors',url:'https://www.openstreetmap.org/copyright'}]:[])].filter(Boolean),checkedAt:new Date(now()).toISOString(),cacheUntil:new Date(now()+120000).toISOString()});
   }
   const pool=await provider.collect(location,cfg,preview);
@@ -275,6 +275,10 @@ function createExploreService({fetchImpl=fetch,provider=createSourceProvider({fe
   if(!chosen)chosen=fallbackSelection(pool,cfg);
   chosen=sourceCategories(chosen,pool,cfg);
   chosen.items=require('./subject-stories').forGuide(curatedPlaces(chosen.items,pool.location),pool);
+  if(provider.localStoryImages){
+   const photos=await provider.localStoryImages(chosen.items);
+   for(const item of chosen.items)if(photos.has(item.id))item.image=photos.get(item.id);
+  }
   chosen.overview=placeIntroduction(location,chosen.overview);
   const visitorInfo=await infoTask;
   const notes=[];
