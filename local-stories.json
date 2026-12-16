@@ -1915,5 +1915,255 @@
    "title": "Northern Ireland Earth Science Conservation Review",
    "url": "https://www2.habitas.org.uk/escr/summary.php?item=1116"
   }
+ },
+ {
+  "id": "geo-millook-haven",
+  "name": "Millook Haven",
+  "subject": "Geology",
+  "text": "The cliff face at Millook looks like a stack of paper crushed sideways. Its alternating beds of sandstone and shale accumulated in deep water. Their sharp zigzags record the pressure that later squeezed those once-level beds together.",
+  "lat": 50.7761,
+  "lon": -4.57356,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesMillook"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC Geological Conservation Review — Millook to Foxhole Point",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-kimmeridge-bay",
+  "name": "Kimmeridge Bay",
+  "subject": "Geology",
+  "text": "A bay in Dorset gave its name to the Kimmeridge Clay. Mud rich in organic remains settled on a Jurassic seabed here. Deeply buried rocks of this kind later supplied oil to reservoirs as far away as the North Sea.",
+  "lat": 50.61017,
+  "lon": -2.14481,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesKimmeridge"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC Geological Conservation Review — Gaulter Gap to Broad Bench (Kimmeridge Bay)",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gaping-gill",
+  "name": "Gaping Gill",
+  "subject": "Geology",
+  "text": "Fell Beck runs across the moor and vanishes into a shaft about 98 metres deep. Its journey continues underground. The water returns to daylight lower down the hill beside Ingleborough Cave.",
+  "lat": 54.148,
+  "lon": -2.383,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesGapingGill"
+  }
+ },
+ {
+  "id": "geo-kilve-beach",
+  "name": "Kilve Beach",
+  "subject": "Geology",
+  "text": "On the shore at Kilve, follow a pale line of rock until it suddenly jumps sideways or bends. These little breaks and folds record movement in the Jurassic beds. You can trace on one ledge the same patterns geologists map across whole hillsides.",
+  "lat": 51.192,
+  "lon": -3.222,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesKilve"
+  }
+ },
+ {
+  "id": "geo-the-wrekin",
+  "name": "The Wrekin",
+  "subject": "Geology",
+  "text": "The wooded ridge rising above the Shropshire plain contains some of England’s oldest volcanic rocks. Eruptions supplied material for this hill long before the surrounding landscape took shape. Its skyline today is the result of a long history of erosion.",
+  "lat": 52.67,
+  "lon": -2.551,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesWrekin"
+  }
+ },
+ {
+  "id": "geo-beachy-head",
+  "name": "Beachy Head",
+  "subject": "Geology",
+  "text": "The chalk at Beachy Head continues beneath the waves. The cliff shows you a vertical slice of it; reefs on the seabed show where the same chalk stretches out across the shore.",
+  "lat": 50.737,
+  "lon": 0.242,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesSevenSisters"
+  }
+ },
+ {
+  "id": "geo-porth-yr-ogof",
+  "name": "Porth yr Ogof",
+  "subject": "Geology",
+  "text": "Near Ystradfellte a broad dark opening interrupts a narrow band of limestone. Its size explains the Welsh name Porth yr Ogof, the mouth of the cave. Water has found a way through a rock laid down in the Carboniferous seas.",
+  "lat": 51.811,
+  "lon": -3.557,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesPorthYrOgof"
+  }
+ },
+ {
+  "id": "geo-pen-y-fan",
+  "name": "Pen y Fan",
+  "subject": "Geology",
+  "text": "The broad shoulders of the highest summit in south Wales are built from layers of Old Red Sandstone. The sand was deposited during the Devonian period. The beds stacked above one another help give the mountain its stepped profile.",
+  "lat": 51.884,
+  "lon": -3.436,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesPenYFan"
+  }
+ },
+ {
+  "id": "geo-schiehallion",
+  "name": "Schiehallion",
+  "subject": "Geology",
+  "text": "In 1774 this mountain became part of an experiment to weigh the Earth. A mountain has its own tiny gravitational pull. Measuring how far it drew a hanging line away from vertical gave scientists a way to compare its mass with that of the whole planet.",
+  "lat": 56.667,
+  "lon": -4.101,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesSchiehallion"
+  }
+ },
+ {
+  "id": "geo-funzie",
+  "name": "Funzie",
+  "subject": "Geology",
+  "text": "The pebbles preserved in the rock on Fetlar began round. Some now look like flattened discs, others like rods. They were already buried when mountain-building forces squeezed and stretched them, leaving the pebbles as a record of which way the rock moved.",
+  "lat": 60.6,
+  "lon": -0.81,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesFunzie"
+  }
+ },
+ {
+  "id": "geo-lundy",
+  "name": "Lundy",
+  "subject": "Geology",
+  "text": "Much of this island in the Bristol Channel is granite. It crystallised from molten rock underground. On the west coast the Devil’s Slide exposes a great sloping slab of it, a glimpse of rock once hidden far below the surface.",
+  "lat": 51.178,
+  "lon": -4.672,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesLundy"
+  }
+ },
+ {
+  "id": "geo-elgol-shore",
+  "name": "Elgol shore",
+  "subject": "Geology",
+  "text": "The shore at Elgol preserves an unusual meeting of fire and water. Molten rock forced its way into sediment while the sediment was still wet. The contacts between the two record what happened underground on Skye.",
+  "lat": 57.144,
+  "lon": -6.107,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/GeositesElgol"
+  }
+ },
+ {
+  "id": "geo-carrick-a-rede",
+  "name": "Carrick-a-Rede",
+  "subject": "Geology",
+  "text": "The little island beside the rope bridge marks an old volcanic vent. The sea has cut away the land around the opening through which volcanic material once reached the surface. The gap crossed by the bridge gives a glimpse into that volcanic past.",
+  "lat": 55.23855,
+  "lon": -6.34779,
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=63"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-cushendun-red-caves",
+  "name": "Cushendun Red Caves",
+  "subject": "Geology",
+  "text": "The caves at Cushendun tell two stories of different ages. The reddish rock belongs to the Devonian period. The sea came much later and cut openings into that older rock, leaving hollow chambers along the coast.",
+  "lat": 55.12434,
+  "lon": -6.0374,
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=308"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-belshaw-s-quarry",
+  "name": "Belshaw’s Quarry",
+  "subject": "Geology",
+  "text": "The quarry outside Lisburn exposes pale chalk and dark basalt. One began as sediment in a sea; the other began as flowing lava. The quarry walls bring two very different chapters in Northern Ireland’s history into view together.",
+  "lat": 54.53777,
+  "lon": -6.10121,
+  "source": {
+   "kind": "heritage",
+   "title": "DAERA",
+   "url": "https://www.daera-ni.gov.uk/articles/belshaws-quarry"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ballyquintin-point",
+  "name": "Ballyquintin Point",
+  "subject": "Geology",
+  "text": "Near the tip of the Ards Peninsula, an old beach stands above the modern shore. It marks where land and sea met late in the Ice Age. The waves working along the point today are shaping a shoreline at a different level.",
+  "lat": 54.33559,
+  "lon": -5.50778,
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=1138"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
  }
 ]
