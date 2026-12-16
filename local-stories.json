@@ -1464,5 +1464,161 @@
    "title": "UNESCO World Heritage Centre",
    "url": "https://whc.unesco.org/en/list/1055/"
   }
+ },
+ {
+  "name": "Mam Tor’s broken road",
+  "subject": "Geology",
+  "text": "Look at the old road below Mam Tor. Strips of tarmac sit at different heights because the hillside beneath them is creeping downhill. For nearly 190 years the road crossed a moving landslide. In 1979, the road finally closed.",
+  "lat": 53.348,
+  "lon": -1.803,
+  "id": "geo-mam-tor-s-broken-road",
+  "source": {
+   "kind": "heritage",
+   "title": "University of Manchester",
+   "url": "https://research.manchester.ac.uk/en/publications/strains-and-displacements-in-the-mam-tor-landslip-derbyshire-engl/"
+  }
+ },
+ {
+  "name": "Malham Cove",
+  "subject": "Geology",
+  "text": "The limestone cliff curves like a horseshoe, rising over 70 metres in the middle. That curve is a clue. The centre wore away faster than the sides, probably under a great waterfall. Today the stream appears at the foot of the cliff.",
+  "lat": 54.0617,
+  "lon": -2.1586,
+  "id": "geo-malham-cove",
+  "source": {
+   "kind": "heritage",
+   "title": "Yorkshire Dales National Park",
+   "url": "https://www.yorkshiredales.org.uk/documents/the-geology-of-malham/html"
+  }
+ },
+ {
+  "name": "Formby’s footprints in the mud",
+  "subject": "Geology",
+  "text": "At low tide, dark patches of mud sometimes show through the beach sand. People and animals left tracks here as far back as 8000 BC. Sunshine dried the impressions and sand covered them. The same tide that reveals a footprint can wash it away.",
+  "lat": 53.559,
+  "lon": -3.097,
+  "id": "geo-formby-s-footprints-in-the-mud",
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust",
+   "url": "https://www.nationaltrust.org.uk/visit/liverpool-lancashire/formby/history-of-formby"
+  }
+ },
+ {
+  "name": "Chesil Beach",
+  "subject": "Geology",
+  "text": "From Portland, the long bank of pebbles looks like a narrow road across the water. It stretches 18 miles towards West Bay. Along part of the bank, waves break on one side while the sheltered water of the Fleet lagoon lies on the other.",
+  "lat": 50.566,
+  "lon": -2.45,
+  "id": "geo-chesil-beach",
+  "source": {
+   "kind": "heritage",
+   "title": "Visit Dorset",
+   "url": "https://www.visit-dorset.com/explore/areas-to-visit/portland/"
+  }
+ },
+ {
+  "name": "Merthyr Mawr’s buried cliffs",
+  "subject": "Geology",
+  "text": "There are cliffs beneath these dunes. Wind piled sand over old limestone cliffs, and the dunes now spread across 840 acres. The highest of them, the Big Dipper, is the tallest sand dune in Wales.",
+  "lat": 51.48,
+  "lon": -3.633,
+  "id": "geo-merthyr-mawr-s-buried-cliffs",
+  "source": {
+   "kind": "heritage",
+   "title": "Visit Wales",
+   "url": "https://www.visitwales.com/attraction/nature-or-wildlife/merthyr-mawr-warren-national-nature-reserve-549661"
+  }
+ },
+ {
+  "name": "Bendricks Bay dinosaur tracks",
+  "subject": "Geology",
+  "text": "The flat slabs on this shore were once soft desert mud. A dinosaur pressed its toes into that mud around 220 million years ago. In 2021, four-year-old Lily Wilder spotted one of the tracks on a loose block by the sea.",
+  "lat": 51.392,
+  "lon": -3.241,
+  "id": "geo-bendricks-bay-dinosaur-tracks",
+  "source": {
+   "kind": "heritage",
+   "title": "Museum Wales",
+   "url": "https://museum.wales/news/1209/content/"
+  }
+ },
+ {
+  "name": "Ynyslas dunes",
+  "subject": "Geology",
+  "text": "At the mouth of the Dyfi, a tongue of sand reaches towards Aberdyfi across the water. Wind carries loose grains inland from the beach. Where grass catches the sand, little ridges grow into dunes, with sheltered hollows where orchids grow.",
+  "lat": 52.526,
+  "lon": -4.057,
+  "id": "geo-ynyslas-dunes",
+  "source": {
+   "kind": "heritage",
+   "title": "Natural Resources Wales",
+   "url": "https://naturalresources.wales/ynyslas?lang=en"
+  }
+ },
+ {
+  "name": "Siccar Point",
+  "subject": "Geology",
+  "text": "Look where the red rock crosses the edges of darker layers standing almost upright. The older beds had time to fold, rise and wear away before the red sediment arrived. Right where those rocks touch, about 65 million years are missing from the record.",
+  "lat": 55.931,
+  "lon": -2.301,
+  "id": "geo-siccar-point",
+  "source": {
+   "kind": "heritage",
+   "title": "Edinburgh Geological Society",
+   "url": "https://edinburghgeolsoc.org/edinburghs-geology/huttons-unconformity/"
+  }
+ },
+ {
+  "name": "Glen Roy’s Parallel Roads",
+  "subject": "Geology",
+  "text": "Three parallel lines run along the sides of this glen. Each marks a shoreline. Ice once blocked the valley and trapped a lake here. As the ice shifted, the water settled at different heights, leaving a series of level shelves high above the river.",
+  "lat": 56.943,
+  "lon": -4.802,
+  "id": "geo-glen-roy-s-parallel-roads",
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/enjoying-outdoors/visit-our-nature-reserves/glen-roy-national-nature-reserve"
+  }
+ },
+ {
+  "name": "South Uist’s shell sand",
+  "subject": "Geology",
+  "text": "Some of the sand beneath these fields started as seashells. Atlantic winds carried broken shell fragments inland from the beach. Together with rain, grazing and generations of farming, they helped create the flower-rich grassland known as machair.",
+  "lat": 57.289,
+  "lon": -7.399,
+  "id": "geo-south-uist-s-shell-sand",
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/landscapes-and-habitats/habitat-types/coast-and-seas/coastal-habitats/machair"
+  }
+ },
+ {
+  "name": "Marble Arch Caves",
+  "subject": "Geology",
+  "text": "The walls of these underground passages began on the floor of a warm sea around 330 million years ago. Ireland was close to the equator then. The shells and skeletons of sea creatures accumulated as limestone, which water later hollowed into caves.",
+  "lat": 54.258,
+  "lon": -7.814,
+  "id": "geo-marble-arch-caves",
+  "source": {
+   "kind": "heritage",
+   "title": "Marble Arch Caves",
+   "url": "https://marblearchcaves.co.uk/2024/01/07/geology-marble-arch-caves/"
+  }
+ },
+ {
+  "name": "Whiterocks Beach",
+  "subject": "Geology",
+  "text": "Follow the white band of limestone along the coast from Curran Strand towards Dunluce Castle. Waves have worked into cracks at the foot of the cliffs, opening up caves and arches. The bright strip changes shape with every headland.",
+  "lat": 55.204,
+  "lon": -6.611,
+  "id": "geo-whiterocks-beach",
+  "source": {
+   "kind": "heritage",
+   "title": "Discover Northern Ireland",
+   "url": "https://discovernorthernireland.com/listing/whiterocks/68604101/"
+  }
  }
 ]
