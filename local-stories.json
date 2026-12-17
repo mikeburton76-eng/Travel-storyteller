@@ -3250,5 +3250,630 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-2983",
+  "name": "The Cree’s branching creeks",
+  "subject": "Geology",
+  "text": "From above, the creeks on the Cree saltmarsh look like the branches of a tree. At high tide they carry water onto the marsh. As it slows among the plants, fine mud settles out. When the tide drains away, the marsh has gained another dusting of land.",
+  "lat": 54.86213,
+  "lon": -4.39234,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr28/gcr28_creeestuary"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2983",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2306",
+  "name": "The folds of Cruggleton Bay",
+  "subject": "Geology",
+  "text": "On the north side of Cruggleton Bay, geologists have mapped three folds in the rocks of the foreshore. Imagine tracing a single bed of stone round a bend and back towards yourself. The layers buckled as ancient forces squeezed this part of Scotland during the building of mountains.",
+  "lat": 54.7754,
+  "lon": -4.36855,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://data.jncc.gov.uk/data/d95bc7bf-7b9b-4bd9-a18e-ab877058dd7b/gcr-v3-caledonian-structures-c2.pdf#page=17"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2306",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-418",
+  "name": "Kildrummie’s hills of meltwater",
+  "subject": "Geology",
+  "text": "The ice that once filled the Moray Firth left behind a curious landscape near Nairn. Streams running through the melting ice dropped loads of sand and gravel into hollows. When the last walls of ice melted away, the material inside them stood up in little hills called kames.",
+  "lat": 57.55238,
+  "lon": -3.95597,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/845/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 418",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.nature.scot/sites/default/files/2021-08/NatureScot%20LCA%20Review%20-%20MORAY%20AND%20NAIRN%20-%20Landscape%20Evolution%20and%20Influences%20-%20pdf%20-%20August%202021%20%28A3517970%29.pdf#page=8"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1066",
+  "name": "How Culbin’s dunes became a forest",
+  "subject": "Geology",
+  "text": "Before foresters could grow trees at Culbin, they had to stop the ground blowing away. They spread branches and small tree trunks across the moving dunes like thatch on a roof. The tangle held the sand in place long enough for young trees to take root.",
+  "lat": 57.63233,
+  "lon": -3.70903,
+  "source": {
+   "kind": "heritage",
+   "title": "Forestry Memories",
+   "url": "https://www.forestrymemories.org.uk/picture/number4319"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1066",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-408",
+  "name": "The nickel of Talnotry",
+  "subject": "Geology",
+  "text": "A clue to the old nickel mine at Talnotry lies in the meeting of two kinds of rock. Molten material pushed into beds of dark shale and sandstone, cooling underground to form a rock called diorite. The mine workings cluster where the southern tip of that intrusion meets the older beds.",
+  "lat": 55.00439,
+  "lon": -4.38047,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1517/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 408",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2226",
+  "name": "The flood at Randolph’s Leap",
+  "subject": "Geology",
+  "text": "In August 1829 the River Findhorn forced an extraordinary volume of water through the narrow gorge at Randolph’s Leap. A drawing of the flood marks the water fifty feet up. Even more striking are the great boulders at the entrance to the gorge that geologists think the flood moved.",
+  "lat": 57.52472,
+  "lon": -3.67833,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1330/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2226",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://en.wikipedia.org/wiki/Randolph%27s_Leap"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=18"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1442",
+  "name": "Whiteness Head keeps growing",
+  "subject": "Geology",
+  "text": "The long finger of shingle at Whiteness Head is a record of countless small journeys. Waves coming in at an angle push pebbles along the coast. Where the water loses the power to carry them, they pile up. Enough of those short trips can extend a whole headland.",
+  "lat": 57.60281,
+  "lon": -4.00555,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1442.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1442",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2744",
+  "name": "The missing river of Glen Valtos",
+  "subject": "Geology",
+  "text": "On the west side of Lewis, Glen Valtos cuts a channel two and a half kilometres long. To picture the water that carved it, imagine a landscape covered in melting ice. For a time, the ice itself supplied a torrent large enough to cut this passage through the hills.",
+  "lat": 58.20117,
+  "lon": -6.98841,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2744.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2744",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-233",
+  "name": "Where the wind stopped at Mangersta",
+  "subject": "Geology",
+  "text": "At Mangersta on Lewis, the wind has uncovered something usually hidden underground. Much of the dune has blown away, and the wind has scoured the sandy plain behind it right down to the water table. Damp grains stick together, making them much harder for the wind to lift.",
+  "lat": 58.16577,
+  "lon": -7.0873,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr28/gcr28_mangersta"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 233",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-877",
+  "name": "The shorelines above Ardersier",
+  "subject": "Geology",
+  "text": "The edge of the Moray Firth once ran across ground that’s dry today. At Ardersier, several old shorelines survive at different heights. As the great ice sheet melted, the sea rose and the land slowly sprang back from the weight of the ice. Each shoreline records a different balance between the two.",
+  "lat": 57.57978,
+  "lon": -4.04108,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-877.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 877",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2275",
+  "name": "Granite towers at Peninnis Head",
+  "subject": "Geology",
+  "text": "The granite at Peninnis Head on St Mary’s began as molten rock deep underground. As the rock cooled and pressure eased, cracks divided it into blocks. Weathering worked into those cracks and gradually removed the weaker material, leaving the stacks of solid granite known as tors.",
+  "lat": 49.90444,
+  "lon": -6.30289,
+  "source": {
+   "kind": "heritage",
+   "title": "Peninnis Head SSSI citation",
+   "url": "https://www.scilly.gov.uk/sites/default/files/planning-apps/planning-application-p/21/002/P-21-002%20Decision%20Notice%20and%20Stamped%20Approved%20Plan.pdf#page=184"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2275",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2282",
+  "name": "The broken rock of Porthloo",
+  "subject": "Geology",
+  "text": "Compare the rounded pebbles on a beach with the sharp corners of the broken stone at Porthloo. Geologists call this jumble of angular pieces a breccia. The corners are a clue. Unlike pebbles tumbled over and over in the surf, these fragments had little chance to rub each other smooth.",
+  "lat": 49.92575,
+  "lon": -6.31037,
+  "source": {
+   "kind": "heritage",
+   "title": "Porthloo SSSI citation",
+   "url": "https://www.scilly.gov.uk/sites/default/files/planning-apps/planning-application-p/21/002/P-21-002%2029.%20Ecological%20Assessment%20V5.pdf#page=100"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2282",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0277379105000491"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-269",
+  "name": "How frost roofed Collyweston",
+  "subject": "Geology",
+  "text": "Roofers around Collyweston once depended on a good hard winter. They left freshly mined limestone outside so frost could prise open its thin layers. The stone could then be split into roofing slates. Today the same trick can be performed in a commercial freezer.",
+  "lat": 52.61602,
+  "lon": -0.52368,
+  "source": {
+   "kind": "heritage",
+   "title": "Building Conservation",
+   "url": "https://www.buildingconservation.com/books/context/20/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 269",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.spab.org.uk/sites/default/files/SPAB_Vernacular_Slating_East_Midlands_Regional_advice_note.pdf#page=38"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1542",
+  "name": "Ketton’s tiny stone beads",
+  "subject": "Geology",
+  "text": "Look very closely at Ketton limestone and it resembles a mass of tiny beads. Each grain began with a speck rolling about in shallow seawater. Minerals collected around it in thin coats, a little like the layers of a pearl. Countless grains eventually became solid building stone.",
+  "lat": 52.63978,
+  "lon": -0.5554,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/page/2219.pdf#page=4"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1542",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.geokniga.org/bookfiles/geokniga-geomaterialsunderthemicroscope.pdf#page=38"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1314",
+  "name": "The lost landscape beneath Wing",
+  "subject": "Geology",
+  "text": "An ancient basin at Wing in Rutland caught pollen, seeds and other scraps of plants for thousands of years. Each new layer sealed in the one below. By comparing the remains at different depths, scientists could follow changes in the vegetation through a warm interval between ice ages.",
+  "lat": 52.61508,
+  "lon": -0.6729,
+  "source": {
+   "kind": "heritage",
+   "title": "Royal Society",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6104827/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1314",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1244",
+  "name": "Folkestone’s fossil sea",
+  "subject": "Geology",
+  "text": "At East Wear Bay, a soft clay known as the Gault preserves a whole cast of sea creatures. Coiled ammonites and the shells of sea urchins are among the common finds. Rarer remains include ichthyosaurs, air-breathing marine reptiles that swam above this muddy seabed.",
+  "lat": 51.08527,
+  "lon": 1.20201,
+  "source": {
+   "kind": "heritage",
+   "title": "Folkestone Museum",
+   "url": "https://www.folkestonemuseum.co.uk/our-collections/natural/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1244",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1255",
+  "name": "The dragon of Lavernock",
+  "subject": "Geology",
+  "text": "In 2014 the cliffs at Lavernock gave up part of a meat-eating dinosaur. Pieces of its skeleton were still arranged much as they had been in life. One block held parts of the hip and upper leg, another the left arm. The dinosaur was named Dracoraptor, the dragon thief.",
+  "lat": 51.40556,
+  "lon": -3.16944,
+  "source": {
+   "kind": "heritage",
+   "title": "Amgueddfa Cymru",
+   "url": "https://museum.wales/blog/2712/Welsh-Dinosaurs/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1255",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://www.britishplacenames.uk/lavernock-point-vale-of-glamorgan-st187680/maps"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-557",
+  "name": "Dan-yr-Ogof’s returning river",
+  "subject": "Geology",
+  "text": "By the time the River Llynfell emerges at Dan-yr-Ogof, it has already travelled more than six kilometres underground. The water follows openings in the limestone, slowly enlarging them as it dissolves the rock. In 1912 the Morgan brothers began exploring the cave behind the river’s return to daylight.",
+  "lat": 51.831,
+  "lon": -3.6868,
+  "source": {
+   "kind": "heritage",
+   "title": "National Showcaves Centre for Wales",
+   "url": "https://showcaves.co.uk/dan-yr-ogof.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 557",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://latitude.to/map/gb/united-kingdom/regions/galles/city-and-county-of-swansea/cities/clydach/articles/52917/dan-yr-ogof"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://coflein.gov.uk/en/sites/96556"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1779",
+  "name": "The arch at Three Cliffs Bay",
+  "subject": "Geology",
+  "text": "At Three Cliffs Bay on Gower, two very different forces have shaped the same limestone. Pressure deep in the Earth bent its layers into tight folds. Much later, waves attacked weak spots in the exposed rock and cut an arch through the foot of the cliffs.",
+  "lat": 51.56939,
+  "lon": -4.12315,
+  "source": {
+   "kind": "heritage",
+   "title": "Enjoy Gower",
+   "url": "https://enjoygower.com/three-cliffs-bay"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1779",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-128",
+  "name": "The quarry behind the Blue Lagoon",
+  "subject": "Geology",
+  "text": "The Blue Lagoon at Abereiddi began as a great hole dug for slate. The sea now fills the old quarry, but the remains of buildings and workers’ cottages still mark the industry that created it. The dark beach nearby offers another clue, with fragments of slate underfoot.",
+  "lat": 51.9378,
+  "lon": -5.20872,
+  "source": {
+   "kind": "heritage",
+   "title": "Pembrokeshire Coast National Park",
+   "url": "https://www.pembrokeshirecoast.wales/things-to-do/outdoor-activities/beaches/find-a-beach/abereiddi/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 128",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://www.findwildswimming.com/spots/blue-lagoon"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1988",
+  "name": "Oxwich’s two kinds of marsh",
+  "subject": "Geology",
+  "text": "How can a freshwater marsh survive so close to the sea? At Oxwich, dunes stand between the beach and low ground behind it. Rain can soak through the sand and collect in hollows. In the same small bay, tidewater reaches other patches of ground and supports a salt marsh.",
+  "lat": 51.5626,
+  "lon": -4.15025,
+  "source": {
+   "kind": "heritage",
+   "title": "Natural Resources Wales",
+   "url": "https://naturalresources.wales/days-out/places-to-visit/south-west-wales/oxwich-national-nature-reserve?lang=en"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1988",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://cdn.naturalresources.wales/50fdk0t1/sand-dunes-booklet-eng.pdf#page=10"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1460",
+  "name": "The drowned trees of Abermawr",
+  "subject": "Geology",
+  "text": "At very low tide the beach at Abermawr sometimes reveals tree stumps. They grew where the sea now washes over the shore. As the sea advanced, the woodland disappeared beneath wet sediment. Sand can hide the remains again, so the same beach can tell a different story on another visit.",
+  "lat": 51.96992,
+  "lon": -5.08262,
+  "source": {
+   "kind": "heritage",
+   "title": "Pembrokeshire Coast National Park",
+   "url": "https://www.pembrokeshirecoast.wales/things-to-do/outdoor-activities/beaches/find-a-beach/abermawr/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1460",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-magilligan-point",
+  "name": "Magilligan’s hidden rock",
+  "subject": "Geology",
+  "text": "Beneath the sand at Magilligan lies a hidden sheet of volcanic rock. Geologists call it a sill, formed when molten rock spread sideways between older layers and cooled. That buried foundation helped shape the great spit of sand that reaches towards Donegal at the entrance to Lough Foyle.",
+  "lat": 55.19413,
+  "lon": -6.96363,
+  "source": {
+   "kind": "heritage",
+   "title": "Landscape Character Review",
+   "url": "https://www.derrystrabane.com/getmedia/8b45a37c-f923-4da6-9269-97e858ce3ebe/26-DS-208-EVB-6b-Landscape-Character-Review.pdf#page=107"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-white-park",
+  "name": "The singing sand of White Park Bay",
+  "subject": "Geology",
+  "text": "White Park Bay has a beach with its own sound. When conditions are right, the fine sand can give off a low hum as the grains move against one another. The effect is known as singing sand, and the same stretch of beach can be silent on another day.",
+  "lat": 55.23377,
+  "lon": -6.39358,
+  "source": {
+   "kind": "heritage",
+   "title": "UK Fossils",
+   "url": "https://ukfossils.co.uk/white-park-bay/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.nationaltrust.org.uk/visit/northern-ireland/white-park-bay/things-to-see-and-do-at-white-park-bay"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-rostrevor-forest",
+  "name": "The travelling stone of Cloughmore",
+  "subject": "Geology",
+  "text": "High above Rostrevor, the Cloughmore Stone looks out over Carlingford Lough. The clue to how it got here is underneath it. The boulder is granite, while the hillside is made of a different rock. Ice carried the stone here and left it behind as the glacier melted.",
+  "lat": 54.0915,
+  "lon": -6.1782,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological field guide to the Mournes",
+   "url": "https://cdn.ringofgullion.org/sites/4/2025/09/A_Geological_Field_Guide_to_Cooley_Gullion_Mourne_Slieve_Croob_.pdf#page=66"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-portmuck",
+  "name": "Portmuck’s bridge of shingle",
+  "subject": "Geology",
+  "text": "Off Portmuck, a narrow bank of beach material joins the Isle of Muck to the coast. Waves bend around the island, leaving a sheltered patch where loose stones can settle. The bank that builds up in that shelter has a special name, a tombolo.",
+  "lat": 54.8493,
+  "lon": -5.7191,
+  "source": {
+   "kind": "heritage",
+   "title": "DAERA",
+   "url": "https://www.daera-ni.gov.uk/ga/protected-areas/portmuck-assi"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://www2.habitas.org.uk/escr/summary.php?item=1136"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-murlough-national",
+  "name": "Six thousand years of sand at Murlough",
+  "subject": "Geology",
+  "text": "Some of the dunes at Murlough have a history stretching back around six thousand years. A dune can start with a tuft of grass slowing the breeze just enough for sand to drop. As the plant grows through the accumulating grains, it traps still more sand and slowly builds a hill.",
+  "lat": 54.24569,
+  "lon": -5.83081,
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust",
+   "url": "https://www.nationaltrust.org.uk/visit/northern-ireland/murlough-national-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-orlock-point",
+  "name": "The fault that crosses the sea",
+  "subject": "Geology",
+  "text": "At Orlock Point a great fracture in the rocks reaches the coast. The trail picks up again on the Copeland Islands, about two kilometres offshore. By matching the rocks on either side of the water, geologists can follow the line of the Orlock Bridge Fault out to sea.",
+  "lat": 54.66942,
+  "lon": -5.57419,
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review",
+   "url": "https://www.habitas.org.uk/escr/site.asp?Item=652"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
  }
 ]
