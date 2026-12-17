@@ -430,5 +430,23 @@
   "license": "Public domain",
   "licenseUrl": "",
   "caption": "The Devonshire Dome in Buxton , Derbyshire, England. The dome began life as a superior stable! It became the Devonshire Royal Hospital and now serves as the Devonshire Campus of the University of Derby . Description at Images of England."
+ },
+ "geo-winnats-pass": {
+  "id": "File:Winnats Pass.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Winnats_Pass.jpg",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winnats_Pass.jpg",
+  "creator": "George Griffin",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "caption": "Winnats Pass"
+ },
+ "highland-her-12103": {
+  "id": "File:Ardvreck Castle.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Ardvreck_Castle.jpg",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardvreck_Castle.jpg",
+  "creator": "Richard Baker",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "caption": "Ardvreck Castle"
  }
 }
