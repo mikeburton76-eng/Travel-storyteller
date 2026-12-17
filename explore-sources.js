@@ -192,7 +192,7 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
    }
    terms.push(...regional.terms);
    const searchName=location.title.replace(/,.*$/,'');
-   const results=await Promise.allSettled(terms.map(terms=>api('wikipedia',{generator:'search',gsrsearch:`"${searchName.replace(/["\\]/g,'')}" ${terms}`,gsrnamespace:0,gsrlimit:12,prop:'coordinates|description|extracts|pageimages|pageprops',exintro:1,explaintext:1,exlimit:'max',piprop:'name'})));
+   const results=await Promise.allSettled(terms.map(terms=>api('wikipedia',{generator:'search',gsrsearch:`"${searchName.replace(/["\\]/g,'')}" ${terms}`,gsrnamespace:0,gsrlimit:12,prop:'coordinates|description|extracts|pageimages|pageprops',exintro:1,explaintext:1,exlimit:'max',piprop:'name',pilimit:'max'})));
    for(const result of results){if(result.status!=='fulfilled'){warnings.push('Some subject searches were unavailable.');continue}
     const found=pages(result.value).sort((a,b)=>(a.index||0)-(b.index||0));
     for(const [rank,p] of found.entries()){
@@ -244,7 +244,7 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
   const titles=[...new Set([...highlights.map(h=>h.title),...guideNames,...candidates.map(c=>c.wikipedia||(c.source?.kind==='wikipedia'?c.source.title:null)).filter(Boolean),...near.map(p=>p.title)])].slice(0,140);
   const articles=new Map();
   for(let start=0;start<titles.length;start+=20){try{
-   const d=await api('wikipedia',{titles:titles.slice(start,start+20).join('|'),redirects:1,prop:'extracts|coordinates|pageimages|pageprops|info|description',exintro:1,explaintext:1,exlimit:'max',inprop:'url',piprop:'name'});
+   const d=await api('wikipedia',{titles:titles.slice(start,start+20).join('|'),redirects:1,prop:'extracts|coordinates|pageimages|pageprops|info|description',exintro:1,explaintext:1,exlimit:'max',inprop:'url',piprop:'name',pilimit:'max'});
    const aliases=new Map([...(d.query?.normalized||[]),...(d.query?.redirects||[])].map(x=>[x.from,x.to]));
    for(const p of pages(d))if(p.missing===undefined&&p.pageprops?.disambiguation===undefined)articles.set(p.title,p);
    for(const [from,to]of aliases)if(articles.has(to))articles.set(from,articles.get(to));
@@ -347,19 +347,26 @@ function createSourceProvider({fetchImpl=fetch,timeoutMs=14000}={}) {
  }
  // Resolve only the exact Wikipedia record already attached to a local story.
  async function localStoryImages(items) {
-  const missing=items.filter(item=>!item.image && item.subject && !item.historyOnly && /^wiki-\d+$/.test(item.id));
-  const ids=[...new Set(missing.map(item=>item.id.slice(5)))].slice(0,36);
+  const missing=new Map();
+  for(const item of items){
+   if(item.image || !item.subject || item.historyOnly || !item.coord)continue;
+   const pageId=/^https:\/\/en\.wikipedia\.org\/\?curid=(\d+)$/.exec(item.source?.url)?.[1] || /^wiki-(\d+)$/.exec(item.id)?.[1];
+   if(!pageId)continue;
+   if(!missing.has(pageId))missing.set(pageId,[]);
+   missing.get(pageId).push(item);
+  }
+  const ids=[...missing.keys()].slice(0,36);
   const result=new Map();
   if(!ids.length)return result;
   try {
-   const data=await api('wikipedia',{pageids:ids.join('|'),prop:'pageimages|coordinates',pilicense:'free',piprop:'name',colimit:'max'});
+   const data=await api('wikipedia',{pageids:ids.join('|'),prop:'pageimages|coordinates',pilicense:'free',piprop:'name',pilimit:'max',colimit:'max'});
    const candidates=[];
    for(const page of pages(data)){
-    const id='wiki-'+page.pageid;
     const coord=page.coordinates?.[0];
-    const item=missing.find(row=>row.id===id);
-    if(item?.coord && coord && page.pageimage && P.distanceKm(item.coord,coord)<=1)
-     candidates.push({id,imageFile:page.pageimage});
+    if(!coord || !page.pageimage)continue;
+    for(const item of missing.get(String(page.pageid))||[]){
+     if(P.distanceKm(item.coord,coord)<=1)candidates.push({id:item.id,imageFile:page.pageimage});
+    }
    }
    const approved=await images(candidates);
    for(const candidate of candidates){
