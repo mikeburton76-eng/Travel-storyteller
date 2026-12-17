@@ -2690,5 +2690,565 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-360",
+  "name": "Sloagar’s fossil plants",
+  "subject": "Geology",
+  "text": "On Fair Isle, the cliffs at Sloagar preserve a landscape older than the first dinosaurs. Between the steeply tilted beds of rock are thin layers of shale containing fossil plants. One of them, called Svalbardia, grew here in the Devonian, when plants were still finding new ways to branch out on land.",
+  "lat": 59.53825,
+  "lon": -1.5995,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c4.pdf#page=47"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 360",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Additional site information",
+    "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c4.pdf#page=46"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1889",
+  "name": "Flamborough Head’s chalk caves",
+  "subject": "Geology",
+  "text": "The chalk at Flamborough Head began as a slow fall of tiny shells onto the seabed. Now the sea is picking that rock apart. Waves force water into cracks in the white cliffs, widening them a little at a time until there’s room for a whole sea cave.",
+  "lat": 54.11723,
+  "lon": -0.0761,
+  "source": {
+   "kind": "heritage",
+   "title": "Yorkshire Wolds Heritage",
+   "url": "https://www.yorkshirewoldsheritage.org.uk/places/flamborough-north-landing/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1889",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2881",
+  "name": "The pollen record at Old Mere",
+  "subject": "Geology",
+  "text": "How do you find a woodland that disappeared thousands of years ago? At Old Mere near Hornsea, scientists took long cores of sediment and examined the pollen trapped inside. Different plants produce distinctive grains. Reading the layers from the bottom up reveals which plants flourished here as the landscape changed.",
+  "lat": 53.90912,
+  "lon": -0.16181,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr25/gcr25_oldmere"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2881",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1932",
+  "name": "Sewerby’s buried sea cliff",
+  "subject": "Geology",
+  "text": "At Sewerby, one sea cliff cuts right across another. The older chalk cliff was buried under debris left by ice, and today’s waves have exposed it again. At its foot lies an ancient beach with a surprising clue to the climate before the ice arrived. Hippopotamuses lived here.",
+  "lat": 54.0971,
+  "lon": -0.1688,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/B01547.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1932",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2111",
+  "name": "The travelling sands of Spurn",
+  "subject": "Geology",
+  "text": "Some of the ground beneath Spurn once stood in cliffs farther north. As the sea eats into the Holderness coast, waves carry sand and gravel southwards. At the mouth of the Humber that material builds a long, narrow spit. A disappearing cliff helps create new land down the coast.",
+  "lat": 53.59478,
+  "lon": 0.14488,
+  "source": {
+   "kind": "heritage",
+   "title": "Yorkshire Wildlife Trust",
+   "url": "https://www.ywt.org.uk/history-spurn"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2111",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1819",
+  "name": "The Old Man of Hoy’s missing leg",
+  "subject": "Geology",
+  "text": "The Old Man of Hoy once had two legs. Early pictures show an arch at the base of the tower, giving it a remarkably human outline. Part of the arch eventually fell away. The remaining stack stands on a dark base of ancient lava, with layers of red sandstone rising above it.",
+  "lat": 58.8857,
+  "lon": -3.43299,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/adventurous/old-man-of-hoy/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1819",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://en.wikipedia.org/wiki/Old_Man_of_Hoy"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2491",
+  "name": "Inside the Eshaness volcano",
+  "subject": "Geology",
+  "text": "Most pictures of volcanoes show a cone from the outside. At Eshaness, the Atlantic has sliced through the side of one. The cliffs expose layer after layer of lava and volcanic ash. Each band records another episode in the life of a volcano that once stood on Shetland.",
+  "lat": 60.5098,
+  "lon": -1.60579,
+  "source": {
+   "kind": "heritage",
+   "title": "Shetland Geopark",
+   "url": "https://www.shetland.org/geopark/geology/earth-processes/shetlands-volcano"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2491",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2786",
+  "name": "Ocean crust on Unst",
+  "subject": "Geology",
+  "text": "The little headland called the Taing at Norwick Beach has made an extraordinary journey. Its rocks once formed part of the crust beneath an ocean. More than 420 million years ago, a collision pushed a slice of that ocean floor up onto the edge of an ancient continent.",
+  "lat": 60.81124,
+  "lon": -0.80621,
+  "source": {
+   "kind": "heritage",
+   "title": "Shetland.org",
+   "url": "https://www.shetland.org/visit/do/wildlife/beaches/norwick-beach"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2786",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-224",
+  "name": "Jura’s raised beaches",
+  "subject": "Geology",
+  "text": "On the wild west coast of Jura, some beaches sit well above the reach of the waves. During the Ice Age, the enormous weight of ice pressed the land down. Once that weight lifted, the ground slowly rose, carrying old shorelines up the hillside with it.",
+  "lat": 56.13968,
+  "lon": -5.72213,
+  "source": {
+   "kind": "heritage",
+   "title": "Scottish Natural Heritage",
+   "url": "https://www.nature.scot/sites/default/files/2017-07/Publication%202010%20-%20SNH%20Commissioned%20Report%20374%20-%20The%20Special%20Qualities%20of%20the%20National%20Scenic%20Areas.pdf#page=72"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 224",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-7",
+  "name": "An Sgùrr’s upside-down valley",
+  "subject": "Geology",
+  "text": "The highest ridge on Eigg follows the course of an old valley. Hot volcanic material filled the hollow and hardened into a glassy rock called pitchstone. Over millions of years the surrounding ground wore away more quickly. What was once the low point now towers above the island.",
+  "lat": 56.88414,
+  "lon": -6.16605,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr04/gcr04_sweigg"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 7",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://www.haroldstreet.org.uk/waypoints/download/?%2FAn+Sgurr=&hillnumber=1296"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-50",
+  "name": "Where two magmas met on Hirta",
+  "subject": "Geology",
+  "text": "On Hirta, the largest island in St Kilda, the west is made of dark, coarse rock called gabbro. To the east there’s pale granite. Between Glen Bay and Village Bay, the two kinds of molten rock met. Dark, irregular patches in the stone preserve the moment they began to mix.",
+  "lat": 57.81933,
+  "lon": -8.57181,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/adventurous/st-kilda/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 50",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2413",
+  "name": "Skomer’s volcanic foundations",
+  "subject": "Geology",
+  "text": "Long before the puffins arrived, volcanic activity laid the foundations of Skomer. Almost the entire island is made of volcanic rocks and related deposits. Among them are dark basalt and a very different rock called rhyolite, formed from molten material so rich in silica that it flowed much less freely.",
+  "lat": 51.73197,
+  "lon": -5.29959,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr17/gcr17_skomerisland"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2413",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Additional site information",
+    "url": "https://coflein.gov.uk/media/224/856/sip01_02.pdf#page=3"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2711",
+  "name": "The ice bowl of Cwm Cau",
+  "subject": "Geology",
+  "text": "The lake beneath Cadair Idris sits in a giant stone bowl. Snow once collected here year after year, packing down into ice. As the glacier moved, it tore rock from the back wall and scoured the floor. When it melted, water gathered in the hollow left behind.",
+  "lat": 52.69274,
+  "lon": -3.896,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr02/gcr02_cadairidris"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2711",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://downloads.bbc.co.uk/tv/weatherman-walking/walks/Cadair-Idris.pdf#page=5"
+   }
+  ]
+ },
+ {
+  "id": "geo-scrabo",
+  "name": "Scrabo’s stone ripples",
+  "subject": "Geology",
+  "text": "At Scrabo, the sandstone preserves two moments you might recognise from a muddy puddle. Water rippled across soft sediment, leaving tiny ridges. Elsewhere, wet ground dried and cracked into patches. Both patterns survived burial and hardened into stone, long before molten rock forced its way between the layers.",
+  "lat": 54.57699,
+  "lon": -5.71889,
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=1200"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-glenariff",
+  "name": "Glenariff’s lava staircase",
+  "subject": "Geology",
+  "text": "The waterfalls of Glenariff tumble over the remains of great floods of lava. As the lava spread across Antrim it cooled into hard, dark basalt. Much later, streams cut down through the plateau. Where tough ledges of basalt held their ground, water had to make the leap over the edge.",
+  "lat": 55.01766,
+  "lon": -6.10829,
+  "source": {
+   "kind": "heritage",
+   "title": "DAERA – Glenariff",
+   "url": "https://www.daera-ni.gov.uk/protected-areas/glenariff-assi"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   },
+   {
+    "kind": "heritage",
+    "title": "Earth Science Conservation Review",
+    "url": "https://www2.habitas.org.uk/escr/selected.php"
+   }
+  ]
+ },
+ {
+  "id": "geo-kinbane",
+  "name": "Kinbane’s volcanic vent",
+  "subject": "Geology",
+  "text": "The pale rock beneath Kinbane Castle began on a chalk seabed. The headland also preserves the site of an explosive volcanic vent. That puts two very different events side by side here, the slow accumulation of chalk under the sea and a violent eruption that broke through the rock.",
+  "lat": 55.22879,
+  "lon": -6.29161,
+  "source": {
+   "kind": "heritage",
+   "title": "National Museums NI – Kinbane Head",
+   "url": "https://www2.habitas.org.uk/marbiop-ni/site.php?item=2205"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   },
+   {
+    "kind": "heritage",
+    "title": "Earth Science Conservation Review",
+    "url": "https://www2.habitas.org.uk/escr/selected.php"
+   }
+  ]
+ },
+ {
+  "id": "geo-dunluce",
+  "name": "The rock beneath Dunluce Castle",
+  "subject": "Geology",
+  "text": "The builders of Dunluce Castle had a head start on their fortifications. Long before anyone laid a stone, repeated lava flows built up the dark cliff above the Atlantic. Nearby, a jumble of volcanic fragments marks an explosive vent, a very different way of building the same coastline.",
+  "lat": 55.21001,
+  "lon": -6.57834,
+  "source": {
+   "kind": "heritage",
+   "title": "Farnham Geological Society",
+   "url": "https://www.farnhamgeosoc.org.uk/newsletters/2023_2028/v28n2may2025.pdf#page=7"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-109",
+  "name": "Wirksworth’s tropical reef",
+  "subject": "Geology",
+  "text": "A walk through the old quarries at Wirksworth takes you across a tropical seabed some 330 million years old. The limestone changes from place to place. Fossils and the way the rock formed allow geologists to tell where a sheltered lagoon ended and the side of a reef began.",
+  "lat": 53.0928,
+  "lon": -1.57364,
+  "source": {
+   "kind": "heritage",
+   "title": "National Stone Centre",
+   "url": "https://www.nationalstonecentre.org.uk/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 109",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Additional site information",
+    "url": "https://www.anneclarkhandmade.co.uk/national-stone-centre/2/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-160",
+  "name": "Roseberry Topping’s changing summit",
+  "subject": "Geology",
+  "text": "A photograph of Roseberry Topping before 1912 might leave you wondering whether you had the right hill. Its distinctive broken outline owes something to the ironstone workings beneath it. A mining collapse, combined with a natural fault in the rock, helped give the summit its familiar shape.",
+  "lat": 54.50586,
+  "lon": -1.10658,
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust",
+   "url": "https://www.nationaltrust.org.uk/visit/yorkshire/roseberry-topping?view=map"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 160",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-261",
+  "name": "Whitby jet began as wood",
+  "subject": "Geology",
+  "text": "A polished piece of Whitby jet looks like black glass, but it began as wood. Fallen timber sank into stagnant water and slowly fossilised. Even after millions of years, a microscope can sometimes reveal the tree’s annual growth rings inside a piece of jet.",
+  "lat": 54.49128,
+  "lon": -0.60977,
+  "source": {
+   "kind": "heritage",
+   "title": "Whitby Museum",
+   "url": "https://whitbymuseum.org.uk/jet-faq/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 261",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1163",
+  "name": "The West Runton mammoth",
+  "subject": "Geology",
+  "text": "After a winter storm in December 1990, two walkers at West Runton spotted a bone sticking out of the cliff. It turned out to be part of a mammoth’s pelvis. Five years later, a full excavation revealed just how much of the animal was still there, almost the entire skeleton.",
+  "lat": 52.94223,
+  "lon": 1.2467,
+  "source": {
+   "kind": "heritage",
+   "title": "Be Norfolk",
+   "url": "https://benorfolk.co.uk/activities/deep-history/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1163",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2625",
+  "name": "Why Lulworth Cove is round",
+  "subject": "Geology",
+  "text": "The narrow entrance to Lulworth Cove is the clue to its shape. Waves broke through a tough band of limestone and reached much softer rocks behind it. Once inside, the sea could eat sideways as well as inland, opening out the rounded bay behind that little gap.",
+  "lat": 50.6183,
+  "lon": -2.2469,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/coastal/lulworth/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2625",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://en.wikipedia.org/wiki/Lulworth_Cove"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2627",
+  "name": "The arch at Durdle Door",
+  "subject": "Geology",
+  "text": "Durdle Door is a hole in a wall of Portland limestone. The same band of tough rock runs along this stretch of the Dorset coast. Here the sea found a weakness and wore a passage right through it, leaving a stone bridge suspended above the waves.",
+  "lat": 50.62114,
+  "lon": -2.27699,
+  "source": {
+   "kind": "heritage",
+   "title": "Lulworth Estate",
+   "url": "https://lulworth.com/visit/places-to-visit/durdle-door/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2627",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://en.wikipedia.org/wiki/Durdle_Door"
+   },
+   {
+    "kind": "heritage",
+    "title": "Additional site information",
+    "url": "https://geo-village.org/dorset_coast/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1014",
+  "name": "The backbone of Filey Brigg",
+  "subject": "Geology",
+  "text": "Why does Filey Brigg reach so far out into the sea? Its backbone is sandstone with a particularly strong cement. Calcium carbonate, the same mineral that makes up much of limestone, binds the sand grains together. The ridge survives as the sea wears back the softer ground alongside it.",
+  "lat": 54.2182,
+  "lon": -0.27387,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1014.pdf#page=4"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1014",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Additional site information",
+    "url": "https://www.filey.co.uk/the-brigg/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3271",
+  "name": "Dinosaur tracks at An Corran",
+  "subject": "Geology",
+  "text": "A thin strip of sandstone on the shore of Staffin Bay holds more than fifteen dinosaur footprints. The animals pressed their feet into soft sediment that later hardened into rock. The remarkable thing is that the prints are still in the very surface those dinosaurs walked across.",
+  "lat": 57.63684,
+  "lon": -6.20454,
+  "source": {
+   "kind": "heritage",
+   "title": "Scottish Geology Trust",
+   "url": "https://geosites.scottishgeologytrust.org/geosite/1015"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3271",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
  }
 ]
