@@ -2445,5 +2445,250 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-2653",
+  "name": "The folded coast of Collieston",
+  "subject": "Geology",
+  "text": "Between Collieston and Whinnyfold, the cliffs preserve a stack of underwater avalanches. Each rush of sediment spread across the seabed and settled into a layer. The real surprise is what happened afterwards. Pressure folded the whole stack so far over that one enormous fold lies on its side.",
+  "lat": 57.39409,
+  "lon": -1.86106,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/392/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2653",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2325",
+  "name": "Bullers of Buchan",
+  "subject": "Geology",
+  "text": "Imagine putting a roof back over the great hole in the cliffs at the Bullers of Buchan. You’d have a sea cave again. The roof collapsed, leaving a deep, open pot connected to the North Sea by a natural arch. Waves still surge through the old cave entrance.",
+  "lat": 57.43266,
+  "lon": -1.81762,
+  "source": {
+   "kind": "heritage",
+   "title": "State of the Coast",
+   "url": "https://www.stateofthecoast.scot/the-habitats/bullers-of-buchan/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2325",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-911",
+  "name": "Seashells in the Kippet Hills",
+  "subject": "Geology",
+  "text": "What are seashells doing inside a ridge of gravel near Collieston? The shells are a clue that much of the material came from offshore. Ice carried seabed debris inland, and streams of meltwater piled the gravel into a long ridge. Geologists call a ridge like this an esker.",
+  "lat": 57.3699,
+  "lon": -1.95094,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Kippet_Hills%2C_Slains_-_locality%2C_Cainozoic_of_north-east_Scotland"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 911",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1067",
+  "name": "The shifting Sands of Forvie",
+  "subject": "Geology",
+  "text": "At Forvie, the ruins of a twelfth-century church stand among dunes that keep changing shape. Wind lifts dry grains from the sand and drops them wherever it loses speed. Over the centuries, those wandering dunes have buried traces of life here and then uncovered them again.",
+  "lat": 57.33398,
+  "lon": -1.96759,
+  "source": {
+   "kind": "heritage",
+   "title": "VisitAberdeenshire",
+   "url": "https://visitabdn.com/businesses/forvie-national-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1067",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-936",
+  "name": "The flints of Moss of Cruden",
+  "subject": "Geology",
+  "text": "A piece of flint can outlast the rock it grew inside. The flints at Moss of Cruden originally formed in chalk. The much softer chalk has vanished from the local landscape, but its hard flints survive in thick gravel deposits, clues to a missing chapter of Scotland’s past.",
+  "lat": 57.45972,
+  "lon": -1.93415,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1197/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 936",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Soil Survey of Scotland",
+    "url": "https://www.hutton.ac.uk/sites/default/files/files/soils/142141013_THE_SOILS_ROUND_ABERDEEN_INVERURIE_AND_FRASERBURGH.PDF#page=186"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1069",
+  "name": "The lost harbour of Strathbeg",
+  "subject": "Geology",
+  "text": "Fishing boats once sheltered in what’s now the Loch of Strathbeg. A long bank of gravel and dunes protected the harbour from the open sea. Then, probably during a storm in the 1720s, windblown sand sealed the remaining entrance. The sheltered bay became a loch.",
+  "lat": 57.62585,
+  "lon": -1.87525,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr28/gcr28_strathbeg"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1069",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-373",
+  "name": "The vanished river of Windy Hills",
+  "subject": "Geology",
+  "text": "A river seems an unlikely thing to find on a hilltop. Yet near Fyvie, a bed of rounded quartzite pebbles may mark the course of a river that flowed millions of years ago. The landscape around it has changed so much that the old gravel now sits high in the Windy Hills.",
+  "lat": 57.44488,
+  "lon": -2.34902,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1642/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 373",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1958",
+  "name": "A buried wave in the Philorth Valley",
+  "subject": "Geology",
+  "text": "Near Fraserburgh, scientists brought up a curious stripe of grey sand in samples drilled from the valley floor. Thousands of years ago, a tsunami swept inland here. As the water slowed, it dropped its load of sand. Peat later grew over the evidence, sealing it underground.",
+  "lat": 57.66184,
+  "lon": -1.98239,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey",
+   "url": "https://geoguide.scottishgeologytrust.org/p/bgs_cain/bgs_cain_site_09"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1958",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2047",
+  "name": "Mammoths at College Lake",
+  "subject": "Geology",
+  "text": "Before College Lake became a nature reserve, it was a chalk quarry. In the 1980s, excavations here uncovered more than sixteen hundred mammal teeth and bones. Among them were some of the earliest traces of woolly mammoths in Britain, right here on the edge of the Chilterns.",
+  "lat": 51.82177,
+  "lon": -0.64555,
+  "source": {
+   "kind": "heritage",
+   "title": "Discover Bucks Museum",
+   "url": "https://www.discoverbucksmuseum.org/collections/geology/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2047",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1179",
+  "name": "Clacton’s buried river",
+  "subject": "Geology",
+  "text": "Beneath the seafront at Clacton lies the bed of an ancient river. In the deposits that filled its channel, researchers found stone tools and something much rarer, a wooden spear point. Wood usually rots away, so this little survivor tells us something that a collection of flints alone never could.",
+  "lat": 51.77314,
+  "lon": 1.10987,
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England",
+   "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/387806"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1179",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-178",
+  "name": "Grey and red layers at Nigg Bay",
+  "subject": "Geology",
+  "text": "At Nigg Bay, just south of Aberdeen harbour, geologists recorded grey glacial debris giving way to red above it. Moving ice picks up fragments of the rocks it crosses. A change of colour can help scientists work out where the ice came from and how different glaciers met.",
+  "lat": 57.13275,
+  "lon": -2.05863,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-178.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 178",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-398",
+  "name": "The buried soils of Kirkhill",
+  "subject": "Geology",
+  "text": "How many ground surfaces can one place have? At Kirkhill Quarry near Peterhead, geologists found evidence of soil forming at three different stages in the buried layers. Each marks a pause when the ground was exposed long enough for soil to develop before another layer covered it.",
+  "lat": 57.56393,
+  "lon": -1.98076,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-398.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 398",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
  }
 ]
