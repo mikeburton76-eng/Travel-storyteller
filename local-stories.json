@@ -3875,5 +3875,575 @@
     "url": "https://www.habitas.org.uk/escr/selected.asp"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-913",
+  "name": "The great lizard of Stonesfield",
+  "subject": "Geology",
+  "text": "A piece of lower jaw from Stonesfield had already been in an Oxford collection for more than twenty years when William Buckland described Megalosaurus in 1824. The name means great lizard. Even the word dinosaur was still years away when this Oxfordshire fossil made its scientific debut.",
+  "lat": 51.85247,
+  "lon": -1.43155,
+  "source": {
+   "kind": "heritage",
+   "title": "University of Oxford",
+   "url": "https://ora.ox.ac.uk/bookmarks/uuid%3Abcd5d427-311f-4ab4-8843-06097afc4c30"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 913",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.oumnh.ox.ac.uk/about-megalosaurus"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3272",
+  "name": "Ardley’s travelling dinosaur tracks",
+  "subject": "Geology",
+  "text": "A dinosaur that walked across Oxfordshire more than 160 million years ago left a trail that turned up in a quarry near Ardley in 1997. Copies of the footprints have since made a second journey. They’ve been laid out at Oxford’s Museum of Natural History so visitors can follow the dinosaur’s stride.",
+  "lat": 51.92673,
+  "lon": -1.21248,
+  "source": {
+   "kind": "heritage",
+   "title": "Oxford University Museum of Natural History",
+   "url": "https://www.oum.ox.ac.uk/about/press2.htm"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3272",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1668",
+  "name": "Long necks in a Skye lagoon",
+  "subject": "Geology",
+  "text": "South of Duntulm Castle, enormous long-necked dinosaurs called sauropods once walked across the bed of a shallow lagoon. The tracks at Cairidh Ghlumaig occur on several layers of rock. That’s the remarkable part. After one trail was buried, other dinosaurs walked across the fresh surface above it.",
+  "lat": 57.67788,
+  "lon": -6.34695,
+  "source": {
+   "kind": "heritage",
+   "title": "University of Edinburgh",
+   "url": "https://www.research.ed.ac.uk/files/23788207/23781334._Brusatte_Challands_et_al_Skye_Sauropod_Prints_SJG_Revision_002_.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1668",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/spp2.70116"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1203",
+  "name": "Yaverland’s unexpected dinosaur survey",
+  "subject": "Geology",
+  "text": "Engineers at Yaverland were investigating the ground for new sea defences when they found signs of some very early visitors to the Isle of Wight. Their work uncovered dinosaur footprints around 125 million years old. A survey about the future of this coastline had revealed a moment in its distant past.",
+  "lat": 50.6619,
+  "lon": -1.13336,
+  "source": {
+   "kind": "heritage",
+   "title": "Environment Agency",
+   "url": "https://www.gov.uk/government/news/yaver-dabba-do"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1203",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://geoguide.scottishgeologytrust.org/p/gcr10/gcr10_yaverland"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2357",
+  "name": "Hanover Point’s inside-out footprints",
+  "subject": "Geology",
+  "text": "Some dinosaur footprints at Hanover Point stick out of the rock. A dinosaur pressed a hollow into soft ground, then sand filled the depression and hardened into sandstone. When the material underneath wore away, the filling survived. It’s a natural cast of the underside of a dinosaur’s foot.",
+  "lat": 50.652413,
+  "lon": -1.46569,
+  "source": {
+   "kind": "heritage",
+   "title": "Biological Journal of the Linnean Society",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/bij.12349"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2357",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://gazetteer.org.uk/place/Hanover_Point%2C_Hampshire_278020"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-918",
+  "name": "The smallest steps at Hastings",
+  "subject": "Geology",
+  "text": "Some dinosaur footprints near Hastings measure less than two centimetres across. Others span more than sixty. Researchers recorded over eighty-five prints as coastal erosion exposed fresh surfaces. A few preserve such fine detail that you can pick out scales and the marks left by individual claws.",
+  "lat": 50.85646,
+  "lon": 0.60082,
+  "source": {
+   "kind": "heritage",
+   "title": "University of Cambridge",
+   "url": "https://www.cam.ac.uk/stories/dino-tracks"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 918",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3343",
+  "name": "The forest beneath Brymbo Steelworks",
+  "subject": "Geology",
+  "text": "When work began to reclaim the old steelworks at Brymbo, another landscape appeared underneath it. More than twenty stumps of giant clubmosses emerged from the rock. These tree-sized relatives of small plants alive today grew here in a forest about 314 million years ago.",
+  "lat": 53.07362,
+  "lon": -3.05299,
+  "source": {
+   "kind": "heritage",
+   "title": "Stori Brymbo",
+   "url": "https://storibrymbo.co.uk/fossil-forest"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3343",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.earthheritage.org.uk/wp/wp-content/uploads/2018/03/EH45f.pdf#page=7"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3325",
+  "name": "Rhynie’s stone hot springs",
+  "subject": "Geology",
+  "text": "Around 400 million years ago, hot springs bubbled up near Rhynie. The water carried dissolved silica, which settled around tiny plants and even inside their tissues. Over time the deposits became a hard rock called chert. Under a microscope, scientists can still make out individual plant cells.",
+  "lat": 57.33745,
+  "lon": -2.84138,
+  "source": {
+   "kind": "heritage",
+   "title": "Rhynie Chert",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1002/9780470015902.a0001624.pub3"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3325",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2196",
+  "name": "The ancient fronds of Bradgate Park",
+  "subject": "Geology",
+  "text": "At Memorial Crags in Bradgate Park, impressions in the rock resemble delicate, branching leaves. They belong to a world before the first land plants. These frond-shaped organisms lived in the sea, and their outlines survived in rocks older than the Cambrian explosion of animal life.",
+  "lat": 52.6946,
+  "lon": -1.22537,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://data.jncc.gov.uk/data/9c466e51-66be-454f-b253-bb9bef176de3/gcr-v20-precambrian-rocks-of-england-and-wales-c8.pdf#page=8"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2196",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1853",
+  "name": "A horse drawn on a horse",
+  "subject": "Geology",
+  "text": "In Robin Hood Cave at Creswell Crags, someone in the Ice Age chose an extraordinary surface for a drawing. They engraved the head of a horse onto a piece of a horse’s rib. The tiny picture survived alongside stone tools and animal bones in this limestone gorge.",
+  "lat": 53.26345,
+  "lon": -1.19864,
+  "source": {
+   "kind": "heritage",
+   "title": "Creswell Crags",
+   "url": "https://www.creswell-crags.org.uk/explore/the-caves"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1853",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1312",
+  "name": "The tooth marks in Kents Cavern",
+  "subject": "Geology",
+  "text": "The bones from Kents Cavern in Torquay include mammoths, cave bears and woolly rhinoceroses. But some of the most revealing evidence comes from what happened to the bones afterwards. Deep tooth marks on many of the larger pieces show that hyenas had been chewing on them.",
+  "lat": 50.46748,
+  "lon": -3.50128,
+  "source": {
+   "kind": "heritage",
+   "title": "Explore Devon",
+   "url": "https://www.exploredevon.info/activities/places/geology/kents-cavern/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1312",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2206",
+  "name": "Why Grey Mare’s Tail takes the plunge",
+  "subject": "Geology",
+  "text": "The stream from Loch Skeen reaches the edge of a valley and plunges about sixty metres. During the Ice Age, a great glacier carved the main valley much deeper than the smaller glacier feeding into it. The little valley was left hanging high above the floor of the larger one.",
+  "lat": 55.41983,
+  "lon": -3.29146,
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust for Scotland",
+   "url": "https://www.nts.org.uk/visit/places/grey-mares-tail"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2206",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://visitmoffat.scot/grey-mares-tail"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1178",
+  "name": "The dividing line at Dob’s Linn",
+  "subject": "Geology",
+  "text": "A burn in the Scottish Borders helps geologists around the world tell time. At Dob’s Linn, fossils of tiny sea creatures called graptolites occur in a distinctive sequence. Scientists chose a point in these rocks as the international reference for where the Ordovician Period ends and the Silurian begins.",
+  "lat": 55.42723,
+  "lon": -3.27116,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society of Glasgow",
+   "url": "https://geologyglasgow.org.uk/iconic-sites/dobs-linn/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1178",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1265",
+  "name": "The black teeth of Aust Cliff",
+  "subject": "Geology",
+  "text": "At Aust Cliff beside the Severn, shiny black teeth and bones lie packed into a thin band of rock. They came from fish and marine reptiles. This concentration of remains marks an extraordinary change in the landscape, when the sea spread across ground that had previously been dry land.",
+  "lat": 51.6058,
+  "lon": -2.6288,
+  "source": {
+   "kind": "heritage",
+   "title": "University of Bristol",
+   "url": "https://www.bristol.ac.uk/news/2018/july/aust-cliff-fossils-.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1265",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2597",
+  "name": "Ludlow’s bed of tiny bones",
+  "subject": "Geology",
+  "text": "The name Ludlow Bone Bed might conjure up great skeletons. Much of the treasure here is small enough to need a magnifying glass. Fish scales and tiny tooth-like pieces of armour from jawless fish are packed together in a layer first recognised at Ludford Corner in 1835.",
+  "lat": 52.36587,
+  "lon": -2.72619,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c6.pdf#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2597",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-951",
+  "name": "The fish inside Tynet Burn’s stones",
+  "subject": "Geology",
+  "text": "Some of the rounded stones at Tynet Burn in Moray have fish inside them. Minerals gathered around buried remains in soft sediment, forming hard lumps called nodules. Fossil fish were discovered here in 1838, and the layers containing them alternate with sand and gravel laid down by ancient rivers.",
+  "lat": 57.64504,
+  "lon": -3.03444,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr31/gcr31_tynetburn"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 951",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2242",
+  "name": "A railway through a Jurassic sea",
+  "subject": "Geology",
+  "text": "Cutting a route for the railway at Stony Furlong exposed a slice of the Jurassic seabed. Geologists can match its limestone layers with those in a quarry at nearby Foss Cross. Differences between the two sections reveal how conditions changed over a short distance in that ancient sea.",
+  "lat": 51.79447,
+  "lon": -1.90933,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=65"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2242",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://geoguide.scottishgeologytrust.org/p/gcr26/gcr26_fosscross"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1541",
+  "name": "The pink bands of Foss Cross",
+  "subject": "Geology",
+  "text": "Among the pale limestones of Foss Cross are rounded fossils striped pink and white. They’re called Solenopora. Their bands make one particular layer easy to recognise, but another fossil here helps put a date to the rock. The tightly coiled shells of ammonites place it in the Middle Jurassic.",
+  "lat": 51.78279,
+  "lon": -1.9195,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=63"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1541",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://geoguide.scottishgeologytrust.org/p/gcr26/gcr26_fosscross"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-171",
+  "name": "Cleeve Common’s reference quarry",
+  "subject": "Geology",
+  "text": "A small disused quarry on Cleeve Common gave its name to a whole layer of rock. Geologists call it the Rolling Bank Member. This is where they described the features that define it, so the old quarry doubles as a reference book for anyone studying the limestone beneath the Cotswolds.",
+  "lat": 51.93925,
+  "lon": -2.0196,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr26/gcr26_rollingbankquarry"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 171",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=69"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further geological information",
+    "url": "https://www.cotswolds-nl.org.uk/wp/wp-content/uploads/2024/11/Cleeve-Common-MWS-2024.pdf#page=1"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-869",
+  "name": "When the sea reached Brook",
+  "subject": "Geology",
+  "text": "The old brick pit near Brook in Surrey holds evidence of an approaching sea. Its clay contains the shells of many kinds of bivalves, relatives of modern clams and oysters. They help trace the moment in the Early Cretaceous when seawater began spreading across this part of southern England.",
+  "lat": 51.13236,
+  "lon": -0.6701,
+  "source": {
+   "kind": "heritage",
+   "title": "Brook Brick Pit",
+   "url": "https://en.wikipedia.org/wiki/Brook_Brick_Pit"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 869",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-ballintoy-harbour",
+  "name": "The baked chalk of Ballintoy",
+  "subject": "Geology",
+  "text": "Chalk and volcanic rock meet at Ballintoy Harbour. The chalk was already there when molten rock forced a passage upwards through it. Heat from that narrow volcanic feeder baked the chalk alongside it. The contact between the two rocks preserves a little of the heat of an ancient eruption.",
+  "lat": 55.24333,
+  "lon": -6.36961,
+  "source": {
+   "kind": "heritage",
+   "title": "Causeway Coast and Glens Heritage Trust",
+   "url": "https://ccght.org/wp-content/uploads/sites/13/2013/04/Geodiversity-Audit-and-Action-Plan-Final.pdf#page=41"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-tardree-forest",
+  "name": "Antrim’s different kind of lava",
+  "subject": "Geology",
+  "text": "The Antrim plateau is famous for dark basalt, but Tardree Forest has its own distinctive volcanic rock, known locally as Tardree Stone. It’s rhyolite, formed from much more silica-rich molten material. It appeared during a lull between two great episodes of basalt eruptions elsewhere in Antrim.",
+  "lat": 54.78738,
+  "lon": -6.1486,
+  "source": {
+   "kind": "heritage",
+   "title": "DAERA",
+   "url": "https://www.daera-ni.gov.uk/protected-areas/tardree-quarry-assi"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-killykeeghan-and",
+  "name": "The limestone pavement of Killykeeghan",
+  "subject": "Geology",
+  "text": "The stone paving at Killykeeghan formed without a single paving tool. The limestone began under a tropical sea. Much later, rainwater picked up carbon dioxide and became slightly acidic. As it trickled into joints in the rock, it dissolved the sides, separating the pavement into blocks with deep gaps between them.",
+  "lat": 54.2624,
+  "lon": -7.82811,
+  "source": {
+   "kind": "heritage",
+   "title": "Fermanagh Lakelands",
+   "url": "https://www.fermanaghlakelands.com/things-to-see-and-do/killykeeghan-nature-reserve-p757201"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-magho-cliffs",
+  "name": "The cliffs above Lower Lough Erne",
+  "subject": "Geology",
+  "text": "The long wall of rock at Magho faces north across Lower Lough Erne. Its limestone and sandstone tell of two different ways to build a cliff. Shelly material accumulated in the sea, while currents carried in grains of sand. Both became solid rock long before the lake below took shape.",
+  "lat": 54.46908,
+  "lon": -7.87659,
+  "source": {
+   "kind": "heritage",
+   "title": "DAERA",
+   "url": "https://www.daera-ni.gov.uk/protected-areas/cliffs-magho-assi"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-peatlands-park",
+  "name": "How Peatlands Park grew upwards",
+  "subject": "Geology",
+  "text": "South of Lough Neagh, the ground at Peatlands Park has grown upwards. In waterlogged soil, dead plants break down so slowly that each generation leaves a layer behind. As the peat builds, the middle of a bog can rise above the surrounding land and depend on rain for its water.",
+  "lat": 54.4846,
+  "lon": -6.61906,
+  "source": {
+   "kind": "heritage",
+   "title": "DAERA",
+   "url": "https://www.daera-ni.gov.uk/protected-areas/peatland-park-sac"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-glenoe",
+  "name": "The two landscapes of Glenoe",
+  "subject": "Geology",
+  "text": "The rocks around Glenoe waterfall bring together a quiet sea and a volcanic landscape. First, the remains of microscopic sea creatures settled into the white chalk of the Cretaceous. Millions of years later, lava spread across the area and hardened into the dark basalt of the Antrim plateau.",
+  "lat": 54.80011,
+  "lon": -5.83231,
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust",
+   "url": "https://www.nationaltrust.org.uk/visit/northern-ireland/glenoe"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
  }
 ]
