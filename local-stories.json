@@ -2165,5 +2165,85 @@
     "url": "https://www.habitas.org.uk/escr/selected.asp"
    }
   ]
+ },
+ {
+  "id": "geo-alport-castles",
+  "name": "Alport Castles",
+  "subject": "Geology",
+  "text": "The tower above Alport Dale looks like the last piece of a ruined fortress. In a way, it is a ruin. A huge stretch of the hillside slipped down towards the valley floor, leaving great blocks of gritstone behind. From across the dale, those broken rocks look like castle walls.",
+  "lat": 53.41966,
+  "lon": -1.78705,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/page/2793.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 802",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-dumbarton-rock",
+  "name": "Dumbarton Rock",
+  "subject": "Geology",
+  "text": "The castle on Dumbarton Rock stands on what used to be the inside of a volcano. Around 330 million years ago, molten rock cooled and hardened in the vent. The mountain around it has worn away, leaving a plug of tough basalt rising above the Clyde.",
+  "lat": 55.93731,
+  "lon": -4.5623,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society of Glasgow",
+   "url": "https://geologyglasgow.org.uk/sites/dumbarton-rock/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2075",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-cheddar-gorge",
+  "name": "Cheddar Gorge",
+  "subject": "Geology",
+  "text": "Where’s the river that carved Cheddar Gorge? In bitterly cold periods, ice and frozen mud blocked the caves beneath the Mendips. Meltwater had to flow over the surface, cutting deep into the limestone. Once the ground thawed, the water could slip underground again, leaving a dry valley for the road.",
+  "lat": 51.28581,
+  "lon": -2.76064,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey",
+   "url": "https://www2.bgs.ac.uk/mendips/localities/cheddar.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1058",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-falls-of-clyde",
+  "name": "Falls of Clyde",
+  "subject": "Geology",
+  "text": "The Clyde once took a different route past Lanark. Glaciers left so much debris in the old river channel that the water had to find another way downhill. It began cutting a fresh gorge through solid rock. The waterfalls here are a legacy of that Ice Age diversion.",
+  "lat": 55.64657,
+  "lon": -3.77246,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review",
+   "url": "https://geoguide.scottishgeologytrust.org/p/gcr06/gcr06_fallsofclyde"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3053",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
  }
 ]
