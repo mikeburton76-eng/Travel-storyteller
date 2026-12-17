@@ -2245,5 +2245,205 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
    }
   ]
+ },
+ {
+  "id": "geo-portrush",
+  "name": "Portrush’s baked fossils",
+  "subject": "Geology",
+  "text": "How did the spiral shells of ammonites end up in rock that looks like cooled lava? At Portrush, the shells were buried in soft sea mud long before molten rock forced its way underneath. The heat baked the muddy layers hard, with the fossils still inside.",
+  "lat": 55.20999,
+  "lon": -6.65532,
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review",
+   "url": "https://www.habitas.org.uk/escr/site.asp?Item=1205"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-binevenagh",
+  "name": "Binevenagh’s broken edge",
+  "subject": "Geology",
+  "text": "The cliff at Binevenagh marks the edge of a great spread of lava that once flowed across Antrim. It cooled into dark basalt. The broken ground below the cliff tells the next part of the story. Huge sections of the hillside have slipped downhill, taking pieces of that lava with them.",
+  "lat": 55.12105,
+  "lon": -6.92634,
+  "source": {
+   "kind": "heritage",
+   "title": "Earth Science Conservation Review",
+   "url": "https://www.habitas.org.uk/escr/site.asp?Item=1187"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "NI ESCR",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-llanddwyn",
+  "name": "Llanddwyn’s lava pillows",
+  "subject": "Geology",
+  "text": "Some of the rocks on the beach at Llanddwyn look like a pile of cushions. Each rounded lump began as hot lava meeting cold seawater. A skin formed almost instantly. More lava squeezed through and formed another pillow, building up a little piece of the ocean floor now exposed on Anglesey.",
+  "lat": 53.14022,
+  "lon": -4.40767,
+  "source": {
+   "kind": "heritage",
+   "title": "Access Anglesey field study",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/164444/1/adgeo-53-183-2020.pdf#page=5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 754",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-great-orme",
+  "name": "The Great Orme’s tropical sea",
+  "subject": "Geology",
+  "text": "High above Llandudno, the limestone of the Great Orme still holds the remains of sea creatures. More than 300 million years ago, a warm, shallow sea covered much of North Wales. Layer by layer, the seabed became the pale rock that now rises so dramatically above the town.",
+  "lat": 53.33268,
+  "lon": -3.85078,
+  "source": {
+   "kind": "heritage",
+   "title": "Conwy County Borough Council",
+   "url": "https://www.conwy.gov.uk/en/Resident/Leisure-sport-and-health/Coast-and-Countryside/Assets/documents/Discover-the-Great-Orme.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 960",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-achanarras",
+  "name": "Achanarras fossil fish",
+  "subject": "Geology",
+  "text": "A stone quarry in Caithness might seem an unlikely place to find a shoal of fish. But about 380 million years ago, a vast lake covered this part of Scotland. Fine sediment settled over dead fish on the lake bed. When the rock splits along those layers, the outlines of fish can appear again.",
+  "lat": 58.46999,
+  "lon": -3.45804,
+  "source": {
+   "kind": "heritage",
+   "title": "NatureScot",
+   "url": "https://www.nature.scot/enjoying-outdoors/visit-our-nature-reserves/achanarras-quarry-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3323",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-glen-coe",
+  "name": "Glen Coe’s volcanic past",
+  "subject": "Geology",
+  "text": "Imagine Glen Coe before the mountains, when this patch of Scotland lay beneath a tropical ocean. Around 400 million years ago, colliding plates brought violent volcanic activity here. The glaciers came much later, carving into those ancient rocks to give the glen its familiar shape.",
+  "lat": 56.67322,
+  "lon": -5.01206,
+  "source": {
+   "kind": "heritage",
+   "title": "National Trust for Scotland",
+   "url": "https://www.nts.org.uk/schools/places-for-school-visits/glencoe-teacher-information"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2324",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-happisburgh",
+  "name": "Happisburgh’s ancient footprints",
+  "subject": "Geology",
+  "text": "In 2013, a storm uncovered a trail of hollows on Happisburgh beach. Photographs turned into a three-dimensional model revealed human footprints. Adults and children had crossed a muddy flat here more than 850,000 years ago. The sea soon washed the prints away, but the photographs survived.",
+  "lat": 52.828,
+  "lon": 1.53069,
+  "source": {
+   "kind": "heritage",
+   "title": "Natural History Museum",
+   "url": "https://www.nhm.ac.uk/discover/the-oldest-human-footprints-in-europe.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 613",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-stiperstones",
+  "name": "The shattered Stiperstones",
+  "subject": "Geology",
+  "text": "Why does the Stiperstones ridge look as though someone has taken a hammer to it? The quartzite here resisted erosion long after softer rocks nearby wore down. Then the bitter cold of the last Ice Age shattered the rock, leaving jagged towers above a great scatter of broken stone.",
+  "lat": 52.58107,
+  "lon": -2.93488,
+  "source": {
+   "kind": "heritage",
+   "title": "Stiperstones National Nature Reserve visitor guide",
+   "url": "https://www.shropshiresgreatoutdoors.co.uk/wp-content/uploads/2016/03/Stiperstones-visitor-leaflet.pdf#page=6"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1888",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-haytor",
+  "name": "Haytor’s granite rails",
+  "subject": "Geology",
+  "text": "At Haytor, the quarrymen faced a problem. How could they move heavy granite down off Dartmoor? In 1820 they put the stone itself to work. Horses pulled wagons along two lines of granite blocks, each with a raised edge to guide the wheels towards the Stover Canal.",
+  "lat": 50.58085,
+  "lon": -3.75489,
+  "source": {
+   "kind": "heritage",
+   "title": "Dartmoor National Park Authority",
+   "url": "https://www.dartmoor.gov.uk/enjoy-dartmoor/planning-your-visit/places/haytor/haytors-wildlife-and-heritage"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2137",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-wookey-hole",
+  "name": "The River Axe at Wookey Hole",
+  "subject": "Geology",
+  "text": "The River Axe already has quite a journey behind it when it emerges at Wookey Hole. Underground, it carved out the show cave through an unusual rock. It’s called conglomerate. Imagine a mass of loose stones cemented together so firmly that a river can hollow out chambers inside it.",
+  "lat": 51.23422,
+  "lon": -2.66812,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey",
+   "url": "https://www2.bgs.ac.uk/mendips/localities/wookey.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 565",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
  }
 ]
