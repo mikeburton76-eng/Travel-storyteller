@@ -13225,5 +13225,290 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
    }
   ]
+ },
+ {
+  "id": "geo-ni-murrins-forest-nature-reserve",
+  "name": "The ice that stayed behind at Murrins",
+  "subject": "Geology",
+  "text": "Why are there little lakes among the ridges at Murrins? When the ice sheet retreated, detached blocks of ice stayed behind, buried in debris. As they slowly melted, the ground above sank into hollows. The water filling those hollows makes them kettle lakes.",
+  "lat": 54.65013,
+  "lon": -7.1247,
+  "source": {
+   "kind": "heritage",
+   "title": "www.daera-ni.gov.uk — Murrins Forest Nature Reserve",
+   "url": "https://www.daera-ni.gov.uk/articles/murrins-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Murrins Forest Nature Reserve",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-boorin-nature-reserve",
+  "name": "The pointed hill at Boorin",
+  "subject": "Geology",
+  "text": "Just outside Gortin, the heather at Boorin hides a hill made of loose sand and gravel. Meltwater once carried sediment into a lake beside the ice. The lake and the ice have gone, but a small pointed hill of their debris remains.",
+  "lat": 54.70745,
+  "lon": -7.23206,
+  "source": {
+   "kind": "heritage",
+   "title": "www.daera-ni.gov.uk — Boorin Nature Reserve",
+   "url": "https://www.daera-ni.gov.uk/articles/boorin-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Boorin Nature Reserve",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-craig-na-shoke",
+  "name": "The fraying blanket of Craig-na-Shoke",
+  "subject": "Geology",
+  "text": "A blanket bog can spread right over the contours of a hill. At Craig-na-Shoke that blanket is coming apart. Once water gets into a break in the vegetation, it can wash away the exposed peat and cut channels into centuries of accumulated plant remains.",
+  "lat": 54.84716,
+  "lon": -6.83867,
+  "source": {
+   "kind": "heritage",
+   "title": "www.epa.ie — Craig-na-Shoke",
+   "url": "https://www.epa.ie/licences/lic_eDMS/090151b2802bb432.pdf#page=62"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Craig-na-Shoke",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-banagher-glen-nature-reserve",
+  "name": "The old quarry at Banagher Glen",
+  "subject": "Geology",
+  "text": "An abandoned quarry in Banagher Glen gives its limestone a place in a much bigger picture. Geologists group it with rocks called the Dungiven Formation. Layers originally deposited in water were caught up in the upheavals that helped shape the mountains of Ireland and Scotland.",
+  "lat": 54.88413,
+  "lon": -6.95291,
+  "source": {
+   "kind": "heritage",
+   "title": "www.habitas.org.uk — Banagher Glen Nature Reserve",
+   "url": "https://www.habitas.org.uk/escr/site.asp?Item=143"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Banagher Glen Nature Reserve",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-straidkilly-nature-reserve",
+  "name": "The tilting coast of Straidkilly",
+  "subject": "Geology",
+  "text": "Picture a slice of hillside tipping backwards as it slips towards the sea. Along the Antrim coast around Straidkilly and Garron Point, entire blocks of land have rotated through angles of up to seventy degrees. The tilted rocks record the movement of the slope itself.",
+  "lat": 54.97581,
+  "lon": -5.965,
+  "source": {
+   "kind": "heritage",
+   "title": "pureadmin.qub.ac.uk — Straidkilly Nature Reserve",
+   "url": "https://pureadmin.qub.ac.uk/ws/files/132588100/geosciences_07_00051.pdf#page=20"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Straidkilly Nature Reserve",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-slieveanorra-national-nature-reserve",
+  "name": "Four ages of a bog at Slieveanorra",
+  "subject": "Geology",
+  "text": "High on Slieveanorra, four patches of bog tell different parts of the same story. In one place mosses build up the peat, while elsewhere erosion is taking it away. Comparing the plots lets you follow the life of a bog without waiting centuries.",
+  "lat": 55.07511,
+  "lon": -6.22458,
+  "source": {
+   "kind": "heritage",
+   "title": "www.daera-ni.gov.uk — Slieveanorra National Nature Reserve",
+   "url": "https://www.daera-ni.gov.uk/articles/slieveanorra-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Slieveanorra National Nature Reserve",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-carricknagower",
+  "name": "The cliff in miniature at Carricknagower",
+  "subject": "Geology",
+  "text": "At Carricknagower in Fermanagh, a great boulder and nearby cliff faces share a humble beginning. Both are sandstone. Imagine taking the rock apart until you reached the individual grains of sand that settled here in the Carboniferous period, over three hundred million years ago.",
+  "lat": 54.43859,
+  "lon": -7.98148,
+  "source": {
+   "kind": "heritage",
+   "title": "www2.habitas.org.uk — Carricknagower",
+   "url": "https://www2.habitas.org.uk/escr/selected.php"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Carricknagower",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-dohatty-glebe",
+  "name": "The rubble below Benaughlin",
+  "subject": "Geology",
+  "text": "Below Benaughlin Mountain at Dohatty Glebe, the slope of loose stones has a source just above it. Fragments break from the limestone cliffs and tumble down to join the scree. As the cliff slowly retreats, it builds a sloping apron from its own rubble.",
+  "lat": 54.22806,
+  "lon": -7.72399,
+  "source": {
+   "kind": "heritage",
+   "title": "Botanical Society of Britain and Ireland — Fermanagh gazetteer, Dohatty Glebe",
+   "url": "https://fermanagh.bsbi.org/format/gazetteer"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Dohatty Glebe",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   },
+   {
+    "kind": "heritage",
+    "title": "habitas.org — Dohatty Glebe",
+    "url": "https://habitas.org/escr/selected.php"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-kearney-point",
+  "name": "The folded seabed at Kearney Point",
+  "subject": "Geology",
+  "text": "A cloud of mud racing down an underwater slope can leave a neat layer of sediment as it slows. At Kearney Point, repeated flows built up beds of silt on an ancient seabed. Later pressure folded the layers into the curves visible on the shore.",
+  "lat": 54.38765,
+  "lon": -5.46151,
+  "source": {
+   "kind": "heritage",
+   "title": "www2.habitas.org.uk — Kearney Point",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=655"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Kearney Point",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-crawfordsburn-country-park-grey-point",
+  "name": "Lava cushions at Grey Point",
+  "subject": "Geology",
+  "text": "The rocks along the shore near Grey Point include curious rounded shapes called lava pillows. They formed as lava erupted underwater. Each new surge pushed through a chilled skin and swelled into another cushion, a volcanic eruption preserved on the edge of Belfast Lough.",
+  "lat": 54.67625,
+  "lon": -5.74124,
+  "source": {
+   "kind": "heritage",
+   "title": "www.habitas.org.uk — Crawfordsburn Country Park (Grey Point)",
+   "url": "https://www.habitas.org.uk/escr/site.asp?Item=1351"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Crawfordsburn Country Park (Grey Point)",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-crawfordsburn-country-park-geology-garden",
+  "name": "A pocket tour of Northern Ireland at Crawfordsburn",
+  "subject": "Geology",
+  "text": "How far would you travel to compare the rocks of Northern Ireland? At Crawfordsburn someone has shortened the journey. The geology garden brings rocks from different places together along a trail. Their neighbours here were chosen by people, so a few steps can cross millions of years.",
+  "lat": 54.67625,
+  "lon": -5.74124,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nidirect.gov.uk — Crawfordsburn Country Park – geology garden",
+   "url": "https://www.nidirect.gov.uk/articles/crawfordsburn-country-park-helens-bay"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Crawfordsburn Country Park – geology garden",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-aghatirourke",
+  "name": "The widening cracks at Aghatirourke",
+  "subject": "Geology",
+  "text": "The limestone pavement at Aghatirourke looks as if someone has laid paving slabs and forgotten to fill the gaps. Rainwater picks up carbon dioxide and dissolves a little limestone as it drains away. Every shower can widen the joints between the blocks a fraction more.",
+  "lat": 54.23262,
+  "lon": -7.75309,
+  "source": {
+   "kind": "heritage",
+   "title": "www2.habitas.org.uk — Aghatirourke",
+   "url": "https://www2.habitas.org.uk/escr/summary.php?item=194"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Aghatirourke",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-ballymaclary-nature-reserve",
+  "name": "The winter pools of Ballymaclary",
+  "subject": "Geology",
+  "text": "A hollow between sand dunes can change character twice a year. At Ballymaclary some of these hollows flood in winter as groundwater rises. In summer the damp ground supports masses of marsh helleborines, an orchid that’s scarce elsewhere in Northern Ireland.",
+  "lat": 55.17113,
+  "lon": -6.90145,
+  "source": {
+   "kind": "heritage",
+   "title": "www.daera-ni.gov.uk — Ballymaclary Nature Reserve",
+   "url": "https://www.daera-ni.gov.uk/articles/ballymaclary-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Ballymaclary Nature Reserve",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
+ },
+ {
+  "id": "geo-ni-correl-glen-nature-reserve",
+  "name": "The river’s tools at Correl Glen",
+  "subject": "Geology",
+  "text": "In Correl Glen, the river runs over sandstone made from grains carried by water hundreds of millions of years ago. Today the river carries fresh grit. Swept across the rock by the current, those loose grains help wear away the very stone that earlier water built.",
+  "lat": 54.43853,
+  "lon": -7.87668,
+  "source": {
+   "kind": "heritage",
+   "title": "www.daera-ni.gov.uk — Correl Glen Nature Reserve",
+   "url": "https://www.daera-ni.gov.uk/articles/correl-glen-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Northern Ireland Earth Science Conservation Review — Correl Glen Nature Reserve",
+    "url": "https://www.habitas.org.uk/escr/selected.asp"
+   }
+  ]
  }
 ]
