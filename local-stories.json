@@ -7005,5 +7005,2165 @@
     "url": "https://www.creswell-crags.org.uk/virtual-tour"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-306",
+  "name": "Sand above the Naver",
+  "subject": "Geology",
+  "text": "At Invernaver, beach sand has climbed well beyond the beach. Wind carried grains inland across a low rocky headland and onto ground shaped by ice. The further the sand spread, the more it changed the soil beneath the plants growing here.",
+  "lat": 58.52642,
+  "lon": -4.27272,
+  "source": {
+   "kind": "heritage",
+   "title": "nature.scot — Torrisdale Bay and Invernaver",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/815/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 306",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-306.pdf#page=1"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-232",
+  "name": "The working grasslands of North Uist",
+  "subject": "Geology",
+  "text": "The flat green ground behind the dunes at Newton is called machair. Its soil owes much to sand blown in from the shore. Generations of islanders have helped shape it too. Differences in how people cultivated these fields still distinguish them from the machair of South Uist.",
+  "lat": 57.68737,
+  "lon": -7.21311,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Machairs Robach and Newton",
+   "url": "https://data.jncc.gov.uk/data/5d20b480-9cc1-490f-9599-da6003928434/JNCC-Report-270-scan-web.pdf#page=91"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 232",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2030",
+  "name": "A coastline that turns inland",
+  "subject": "Geology",
+  "text": "Around Lochmaddy, it can be hard to tell on a map where the sea ends and the lochs begin. Ice scoured hollows in the ancient rock. Seawater now fills the lower ones, reaching far inland between rocky ridges that survive as narrow headlands and islands.",
+  "lat": 57.6431,
+  "lon": -7.12956,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Loch Maddy - Sound of Harris Coastline",
+   "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c3.pdf#page=42"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2030",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1842",
+  "name": "A second floor at Joss Bay",
+  "subject": "Geology",
+  "text": "The sand at Joss Bay hides part of a much harder beach. A broad shelf of chalk runs out from the foot of the cliffs. Waves have worn the cliff face back over time, leaving the platform behind like the floor of a room whose wall keeps moving.",
+  "lat": 51.39379,
+  "lon": 1.42481,
+  "source": {
+   "kind": "heritage",
+   "title": "thanet.gov.uk — Foreness Point (Joss Bay)",
+   "url": "https://www.thanet.gov.uk/wp-content/uploads/2019/01/Thanet-LCA-Final-Report-09.081.5-with-plans-1.pdf#page=91"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1842",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1845",
+  "name": "The narrow gardens of Whitsand Bay",
+  "subject": "Geology",
+  "text": "The cliffs of Whitsand Bay rise in two stages. Steep walls of Devonian grit and slate give way to gentler slopes above. Cracks and ledges catch splashes of fresh water and little pockets of soil, creating a home for rare plants such as shore dock.",
+  "lat": 50.36169,
+  "lon": -4.30499,
+  "source": {
+   "kind": "heritage",
+   "title": "environment.data.gov.uk — Whitsand Bay",
+   "url": "https://environment.data.gov.uk/shoreline-planning/documents/SMP16%2FAppendix_E_Issues_And_Objectives_Evaluation.pdf#page=74"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1845",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.visitcornwall.com/destinations/whitsand-bay"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1127",
+  "name": "A valley without a river at Millington",
+  "subject": "Geology",
+  "text": "The winding valleys of Millington Pastures look ready to carry streams. Today rain usually slips through the chalk. During colder periods, frozen ground kept water near the surface. Thawing soil crept down the slopes and meltwater helped cut the valleys into the Yorkshire Wolds.",
+  "lat": 53.98451,
+  "lon": -0.70448,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Millington Pastures",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c7.pdf#page=5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1127",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-821",
+  "name": "When clay moves at Warden Point",
+  "subject": "Geology",
+  "text": "On the Isle of Sheppey, the cliffs at Warden Point sometimes move in great slices. Water seeps into cracks in the London Clay while the sea removes support at the foot. A section can slide and rotate, tipping the old ground surface backwards towards the land.",
+  "lat": 51.4279,
+  "lon": 0.82018,
+  "source": {
+   "kind": "heritage",
+   "title": "nora.nerc.ac.uk — Warden Point",
+   "url": "https://nora.nerc.ac.uk/id/eprint/18694/1/IR06058.pdf#page=20"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 821",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3259",
+  "name": "How the beach climbs Balnakeil",
+  "subject": "Geology",
+  "text": "Behind Balnakeil Bay, the beach seems to climb the headland. Wind lifts dry grains and carries them inland in short hops. Wherever grass slows the breeze, grains drop and build a ridge. The scale of the dunes shows what a succession of windy days can achieve.",
+  "lat": 58.58852,
+  "lon": -4.77062,
+  "source": {
+   "kind": "heritage",
+   "title": "durness.scot — Balnakeil",
+   "url": "https://durness.scot/uploads/1/2/3/9/123928012/durnesswalkingnetwork.pdf#page=5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3259",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3265",
+  "name": "A moving block on the Cobbler",
+  "subject": "Geology",
+  "text": "On the Cobbler’s north peak, deep cracks have divided the rock into great blocks. One has slipped a few metres from the rim but stayed on the mountain. The gap behind it gives geologists a rare chance to examine a rock slope partway through coming apart.",
+  "lat": 56.21236,
+  "lon": -4.80966,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — The Cobbler (Beinn Artair)",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c2.pdf#page=67"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3265",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.graupel.org.uk/hill_details.php?searchHill=79"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-231",
+  "name": "The two arms of Luskentyre",
+  "subject": "Geology",
+  "text": "At low tide on Harris, a great expanse of pale sand appears between Luskentyre and Seilebost. Two sandy peninsulas reach towards one another across the bay. Each tide covers and uncovers the banks between them, redrawing the outline of the coast twice a day.",
+  "lat": 57.86745,
+  "lon": -6.96398,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Luskentyre to Corran Seilebost",
+   "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c9.pdf#page=29"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 231",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2042",
+  "name": "Walney’s sheltering strip",
+  "subject": "Geology",
+  "text": "Long, narrow Walney Island takes the force of the Irish Sea off Barrow. At either end, waves have sorted loose beach material into curving extensions of the island. Behind this barrier the water is quieter, allowing fine mud to settle where open waves would sweep it away.",
+  "lat": 54.14655,
+  "lon": -3.27141,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Walney Island",
+   "url": "https://data.jncc.gov.uk/data/ba0b1061-d943-474d-9c58-7b2c7e3ef29d/jncc-marine-geoscience-sites-2003.pdf#page=36"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2042",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1068",
+  "name": "The dunes at the head of Luce Bay",
+  "subject": "Geology",
+  "text": "The dunes of Torrs Warren extend across almost the entire head of Luce Bay. Their raw material lies out on the broad sandy shore. When the tide retreats and the surface dries, the wind takes over the work of moving sand from sea to land.",
+  "lat": 54.86045,
+  "lon": -4.88313,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Luce Sands",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1068.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1068",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3268",
+  "name": "The great fall on Beinn Alligin",
+  "subject": "Geology",
+  "text": "Below Beinn Alligin in Torridon, a mass of shattered rock spreads far beyond the foot of the mountain. A huge section broke away and rushed downhill as a rock avalanche. The debris travelled so far that the end of the fall looks surprisingly distant from its beginning.",
+  "lat": 57.58773,
+  "lon": -5.58108,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Beinn Alligin",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-714.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3268",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1443",
+  "name": "Barra’s youngest dunes",
+  "subject": "Geology",
+  "text": "At Eoligarry on Barra, some of the youngest dunes are little more than bumps at the back of the beach. Each begins where something catches a few windblown grains. Behind them lies a much larger triangle of dunes and grassland built by the same process over generations.",
+  "lat": 57.0271,
+  "lon": -7.44022,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Eoligarry",
+   "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c9.pdf#page=14"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1443",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1851",
+  "name": "The winter the sea came back to Pagham",
+  "subject": "Geology",
+  "text": "In late 1910 the sea broke through the shingle at Pagham. Water returned to ground that people had reclaimed and drained. The breach changed far more than the beach. It reopened a route for the tides, turning former farmland into part of the harbour again.",
+  "lat": 50.75738,
+  "lon": -0.75306,
+  "source": {
+   "kind": "heritage",
+   "title": "se-coastalgroup.org.uk — Pagham Harbour",
+   "url": "https://se-coastalgroup.org.uk/media/2019/02/Selsey-Bill-to-Brighton-Marina-Shingle-Sediment-Budget.pdf#page=64"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1851",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2604",
+  "name": "Hidden hollows at Braunton Burrows",
+  "subject": "Geology",
+  "text": "The most important difference between two patches of ground at Braunton Burrows can be a metre or two of height. Rain drains quickly through the high dunes. In the hollows, known as slacks, the surface meets groundwater and plants find themselves in a very different world.",
+  "lat": 51.0935,
+  "lon": -4.22838,
+  "source": {
+   "kind": "heritage",
+   "title": "northdevon-aonb.org.uk — Braunton Burrows",
+   "url": "https://www.northdevon-aonb.org.uk/sites/default/files/resources/BrauntonBurrowsguidePDF.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2604",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3213",
+  "name": "The gap in Porlock’s pebble bank",
+  "subject": "Geology",
+  "text": "A ridge of pebbles once held the sea back from the land at Porlock. When waves opened a gap, the bank never fully closed again. Tides carried fine mud through the breach, laying down a new floor on which saltmarsh plants could take root.",
+  "lat": 51.22379,
+  "lon": -3.63603,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Porlock Gravel Barrier",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-3213.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3213",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1836",
+  "name": "The missing beach at Hallsands",
+  "subject": "Geology",
+  "text": "The fishing village of Hallsands once had a broad shingle beach between its houses and the sea. Dredging removed much of that natural defence. In 1917 a storm reached the buildings with devastating force. The surviving walls show how much protection a beach can give.",
+  "lat": 50.2358,
+  "lon": -3.6594,
+  "source": {
+   "kind": "heritage",
+   "title": "heritagegateway.org.uk — Hallsands",
+   "url": "https://www.heritagegateway.org.uk/gateway/Results_Single.aspx?resourceID=104&uid=MDV45491"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1836",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://gazetteer.org.uk/place/Hallsands%2C_Devon_19792"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c6.pdf#page=22"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2110",
+  "name": "The rumbling ridge at Westward Ho!",
+  "subject": "Geology",
+  "text": "The ridge guarding Northam Burrows is made of stones so large that the local word pebbles hardly seems to fit. Powerful waves can still roll them up the bank. When the surf draws back, the cobbles knock together, giving this beach its own deep rumble.",
+  "lat": 51.05756,
+  "lon": -4.22665,
+  "source": {
+   "kind": "heritage",
+   "title": "torridge.gov.uk — Westward Ho! Cobble Ridge",
+   "url": "https://torridge.gov.uk/article/19881/Pebble-Ridge"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2110",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2960",
+  "name": "The ridges of Morrich More",
+  "subject": "Geology",
+  "text": "Across Morrich More, long ridges of sand enclose low hollows where water gathers. Some dunes curve back on themselves like hairpins. Plants hold the trailing arms in place while wind moves the centre onward, stretching each curve farther across the plain.",
+  "lat": 57.83066,
+  "lon": -3.97103,
+  "source": {
+   "kind": "heritage",
+   "title": "research.st-andrews.ac.uk — Morrich More",
+   "url": "https://research.st-andrews.ac.uk/coastal-image-archive/static/pdf/smith_mather_1973_BS_eastsuthross.pdf#page=117"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2960",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1840",
+  "name": "A freshwater lake beside the sea",
+  "subject": "Geology",
+  "text": "At Slapton Sands, a narrow bank of shingle has the English Channel on one side and a freshwater lake on the other. Streams feed Slapton Ley from inland. Between the two waters, countless loose stones do the work of a dam without a drop of mortar.",
+  "lat": 50.26398,
+  "lon": -3.65202,
+  "source": {
+   "kind": "heritage",
+   "title": "exploredevon.info — Slapton Sands",
+   "url": "https://www.exploredevon.info/activities/places/geology/slapton-ley/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1840",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c6.pdf#page=18"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2105",
+  "name": "Dynamite in the dunes at Upton Towans",
+  "subject": "Geology",
+  "text": "Cornwall’s word for sand dunes is towans. At Upton Towans, the folds of the landscape once served an unusual purpose. The National Explosives Works made dynamite here, and banks of sand separated buildings so that an accident in one was less likely to spread to the next.",
+  "lat": 50.21606,
+  "lon": -5.39987,
+  "source": {
+   "kind": "heritage",
+   "title": "iwalkcornwall.co.uk — Upton and Gwithian Towans",
+   "url": "https://www.iwalkcornwall.co.uk/walk/gwithian_and_upton_towans"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2105",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.cornwallwildlifetrust.org.uk/nature-reserves/upton-towans"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-229",
+  "name": "Sandwood’s two shores",
+  "subject": "Geology",
+  "text": "At Sandwood Bay in the far north-west of Scotland, dunes separate the Atlantic from Sandwood Loch. The beach supplies the sand and the wind carries it inland. Behind the ridge, fresh water collects close enough to the ocean for both shores to fit into a single view.",
+  "lat": 58.53745,
+  "lon": -5.07937,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Sandwood Bay",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-229.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 229",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1989",
+  "name": "The stone teeth of Duncansby",
+  "subject": "Geology",
+  "text": "The stacks of Duncansby began as part of the mainland. Waves worked into fractures in the sandstone, cutting narrow inlets that reached behind the projecting rock. Once those channels joined, the towers were left offshore. The horizontal stripes still match beds in the cliffs behind them.",
+  "lat": 58.631,
+  "lon": -3.0341,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Duncansby to Skirza Head",
+   "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c3.pdf#page=34"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1989",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://gazetteer.org.uk/place/Stacks_of_Duncansby%2C_Caithness_255106"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1849",
+  "name": "A narrow neck at East Head",
+  "subject": "Geology",
+  "text": "At the entrance to Chichester Harbour, a narrow neck of sand joins East Head to the mainland. Its outer end spreads into a broad sweep of dunes. Waves and tidal currents can shift the loose sediment around that neck, changing the angle at which the whole spit points.",
+  "lat": 50.78154,
+  "lon": -0.92122,
+  "source": {
+   "kind": "heritage",
+   "title": "nt.global.ssl.fastly.net — East Head (Chichester Harbour)",
+   "url": "https://nt.global.ssl.fastly.net/binaries/content/assets/website/national/regions/sussex/places/east-head/pdf/2024-east-head-access-statement.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1849",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1115",
+  "name": "The narrow beginning of the Eden",
+  "subject": "Geology",
+  "text": "Before the River Eden crosses the broad valley that bears its name, its headwaters pass through a slot in the hills. At Hell Gill, water has cut down faster than the sides have worn back. The result is a deep, narrow ravine at the start of a remarkably spacious river valley.",
+  "lat": 54.36672,
+  "lon": -2.32856,
+  "source": {
+   "kind": "heritage",
+   "title": "edenriverstrust.org.uk — Hell Gill",
+   "url": "https://edenriverstrust.org.uk/library/hell-gill-force/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1115",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.geograph.org.uk/photo/2599403"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2590",
+  "name": "The hollow islands of Papa Stour",
+  "subject": "Geology",
+  "text": "The outline of Papa Stour on a map leaves out a surprising amount of its coast. The Atlantic has tunnelled into layers of volcanic ash and lava, carving sea caves beneath the land. In places the roof has opened to the sky, giving the waves a blowhole.",
+  "lat": 60.34573,
+  "lon": -1.69654,
+  "source": {
+   "kind": "heritage",
+   "title": "papastourhcg.org — Papa Stour",
+   "url": "https://papastourhcg.org/geology/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2590",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1890",
+  "name": "From mud to dunes at Gibraltar Point",
+  "subject": "Geology",
+  "text": "On the Lincolnshire coast at Gibraltar Point, the sea sorts the landscape by grain size. Waves leave sand on the exposed shore, ready for the wind to build into dunes. In sheltered water, much finer particles settle and give saltmarsh plants a place to start.",
+  "lat": 53.08044,
+  "lon": 0.34021,
+  "source": {
+   "kind": "heritage",
+   "title": "lincstrust.org.uk — Gibraltar Point",
+   "url": "https://www.lincstrust.org.uk/nature-reserves/gibraltar-point-national-nature-reserve"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1890",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2301",
+  "name": "The volcano beside Dunbar Harbour",
+  "subject": "Geology",
+  "text": "The rocks beside Dunbar’s harbour preserve part of a volcanic vent. Long ago, molten rock and fragments of older stone rose through a passage here. The upper slopes of the volcano have worn away. What remains gives a view into the plumbing beneath it.",
+  "lat": 56.0061,
+  "lon": -2.517,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Dunbar",
+   "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=CASR"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2301",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://en.wikipedia.org/wiki/Dunbar_Castle"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.eastlothian.gov.uk/download/downloads/id/27788/technical_note_11_annex_2_part_a.pdf#page=48"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-805",
+  "name": "The moving hillside at Hallaig",
+  "subject": "Geology",
+  "text": "On the east side of Raasay, a great section of hillside broke away below Dun Caan. The Hallaig landslip stretches for nearly two kilometres along the island. Its uneven ground is the broken surface of a slope that once reached much higher up the cliff.",
+  "lat": 57.37864,
+  "lon": -6.01507,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Hallaig",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c6.pdf#page=19"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 805",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2104",
+  "name": "Why heath grows on Winterton’s dunes",
+  "subject": "Geology",
+  "text": "At Winterton, some of Norfolk’s sand dunes carry plants more familiar from open heathland. The clue is in the soil. Rain washes soluble minerals down through the older sand. As the surface becomes more acidic, a different community of plants can move in behind the beach.",
+  "lat": 52.73512,
+  "lon": 1.68617,
+  "source": {
+   "kind": "heritage",
+   "title": "broads-authority.gov.uk — Winterton Ness",
+   "url": "https://www.broads-authority.gov.uk/__data/assets/pdf_file/0025/132667/Broads-Local-Plan-Review-Preliminary-HRA-Scoping-Report.pdf#page=66"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2104",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1843",
+  "name": "The chalk wall of Ballard Down",
+  "subject": "Geology",
+  "text": "At the end of Ballard Down, the ridge of chalk runs straight out to sea in a line of white towers. Old Harry Rocks are the surviving pieces. The narrow channels between them show where waves worked along fractures and gradually separated the chalk from the headland.",
+  "lat": 50.64262,
+  "lon": -1.94267,
+  "source": {
+   "kind": "heritage",
+   "title": "bgs.ac.uk — Ballard Down",
+   "url": "https://www.bgs.ac.uk/discovering-geology/maps-and-resources/office-geology/ballard-down/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1843",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1844",
+  "name": "Lakes in the sand at Studland",
+  "subject": "Geology",
+  "text": "A line of shallow lakes lies among the dunes on the Studland side of Poole Harbour. Sand drains so readily that the water seems out of place. But where the land dips low enough to meet the water table, a hollow between dunes can become a pond.",
+  "lat": 50.66331,
+  "lon": -1.95396,
+  "source": {
+   "kind": "heritage",
+   "title": "dorsetcouncil.gov.uk — South Haven Peninsula",
+   "url": "https://www.dorsetcouncil.gov.uk/documents/35024/285154/Habitats%2BRegulations%2BAssessment%2B-%2BCore%2BStrategy%2B-%2BProposed%2BChanges%2Bto%2Bthe%2BPre-Submission%2B-%2B2011.pdf/744f07d4-9812-6804-4ade-9a6186878259#page=110"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1844",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2737",
+  "name": "The fine mud of Dengie",
+  "subject": "Geology",
+  "text": "The wide flats off the Dengie Peninsula are built from particles so small that moving water can keep them floating for hours. As the tide slows, the finest mud settles. Higher up, marsh plants catch the next delivery, building land a paper-thin layer at a time.",
+  "lat": 51.68893,
+  "lon": 0.95793,
+  "source": {
+   "kind": "heritage",
+   "title": "braintree.gov.uk — Dengie",
+   "url": "https://www.braintree.gov.uk/downloads/file/4381/rebr002-braintree-local-plan-hra-report-reg18-march-2026#page=115"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2737",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1441",
+  "name": "The gravel at the mouth of the Spey",
+  "subject": "Geology",
+  "text": "The River Spey delivers stones to the Moray Firth, but the journey doesn’t end at the river mouth. Waves pick them up and spread them along the coast. The broad spreads of shingle at Spey Bay are the joint work of a Highland river and the North Sea.",
+  "lat": 57.70341,
+  "lon": -3.23579,
+  "source": {
+   "kind": "heritage",
+   "title": "nature.scot — Spey Bay",
+   "url": "https://www.nature.scot/sites/default/files/2017-07/Publication%202015%20-%20SNH%20Commissioned%20Report%20732%20-%20Investigation%20of%20Standing%20Water%20and%20Wetland%20SSSIs%20thought%20to%20be%20under%20Diffuse%20Pollution%20Pressure%20Spey%20Bay.pdf#page=6"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1441",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2772",
+  "name": "Walking across old beaches at Rye",
+  "subject": "Geology",
+  "text": "Each ridge of shingle at Rye Harbour was once close to the water’s edge. Some of the older shorelines here date back to medieval times. A walk across the ridges towards the sea crosses centuries of beaches, with low, damp hollows marking the spaces between them.",
+  "lat": 50.92942,
+  "lon": 0.75291,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Rye Harbour",
+   "url": "https://data.jncc.gov.uk/data/267893c3-5b11-429f-a37c-e405f83f7816/ncc-contract-survey-report-85-1990.pdf#page=23"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2772",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2107",
+  "name": "The blue-grey cliffs of Porth Neigwl",
+  "subject": "Geology",
+  "text": "Much of the cliff at Porth Neigwl is a jumble of clay and stones left by ice moving through the Irish Sea. The glacier carried everything together, from fine mud to large rocks. Today waves are undoing that mixture, washing the fine grains away and leaving the stones behind.",
+  "lat": 52.81677,
+  "lon": -4.56784,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Porth Neigwl",
+   "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c4.pdf#page=66"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2107",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-497",
+  "name": "The underground River Nidd",
+  "subject": "Geology",
+  "text": "In Upper Nidderdale the River Nidd has a second course, hidden beneath the valley floor. Water enters openings in the limestone, including Manchester Hole and Goyden Pot. It travels through a network of passages before returning to the surface about three kilometres downstream.",
+  "lat": 54.16216,
+  "lon": -1.84452,
+  "source": {
+   "kind": "heritage",
+   "title": "uppernidderdale.org.uk — Upper Nidderdale",
+   "url": "https://uppernidderdale.org.uk/historic-nidderdale/geology/geological-sssi/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 497",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2106",
+  "name": "The staircase at Nash Point",
+  "subject": "Geology",
+  "text": "Low tide at Nash Point reveals a broad platform at the foot of the cliffs. Its little steps reflect the different strengths of the rock layers. Some beds wear back quickly, leaving the tougher ones projecting like the edges of paving slabs laid out towards the sea.",
+  "lat": 51.40118,
+  "lon": -3.55322,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Nash Point",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2106.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2106",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2739",
+  "name": "Why cockles like the Burry Inlet",
+  "subject": "Geology",
+  "text": "At low tide the Burry Inlet opens into great expanses of sand and mud. Where the currents leave fine sand, cockles can bury themselves just below the surface. The distribution of the shellfish is a living map of where the tides drop different sizes of grain.",
+  "lat": 51.62823,
+  "lon": -4.24727,
+  "source": {
+   "kind": "heritage",
+   "title": "cbeems.org — Burry Inlet, Camarthen Bay",
+   "url": "https://cbeems.org/mudflats-and-sandflats-not-covered-by-seawater-at-low-tide/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2739",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2589",
+  "name": "The hidden divide at St Abb’s Head",
+  "subject": "Geology",
+  "text": "A fracture runs for much of the length of St Abb’s Head, just inland from the outer cliffs. Rocks on opposite sides of this fault once moved past one another. Its line runs almost parallel to the coast, dividing a headland that looks like one solid piece of land.",
+  "lat": 55.91444,
+  "lon": -2.15756,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — St Abb's Head",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2589.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2589",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1847",
+  "name": "The freshwater side of Loe Bar",
+  "subject": "Geology",
+  "text": "Only a narrow barrier of sand and shingle separates the open Atlantic from Cornwall’s largest natural freshwater lake. At Loe Bar, waves have built a bank right across the valley mouth. Behind it, the water arriving from inland has spread out to form the lake called the Loe.",
+  "lat": 50.0817,
+  "lon": -5.31764,
+  "source": {
+   "kind": "heritage",
+   "title": "visitcornwall.com — Loe Bar",
+   "url": "https://www.visitcornwall.com/things-to-do/beaches/loe-bar-beach"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1847",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1867",
+  "name": "The folded beds at Hartland Quay",
+  "subject": "Geology",
+  "text": "The great zigzags at Hartland Quay began as layers of sediment on a deep seabed. Underwater flows spread sand across the bottom, then finer mud settled above it. Much later, pressure squeezed the hardened layers into tight folds, tipping some of the old seabed almost upright.",
+  "lat": 50.99738,
+  "lon": -4.53163,
+  "source": {
+   "kind": "heritage",
+   "title": "northdevoncoast-nl.org.uk — Hartland Quay",
+   "url": "https://www.northdevoncoast-nl.org.uk/sites/default/files/users/common/low%20res%20North%20Devon%20AONB%20RIGS%20Phase%201.pdf#page=19"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1867",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-820",
+  "name": "The rippled hillside at Canyards Hills",
+  "subject": "Geology",
+  "text": "Above the Ewden Valley near Sheffield, the ground rises and falls in a series of long, uneven ridges. Higher up is a steep scar about ten metres high. The two belong together. Material pulled away from the scar and piled into ridges as the hillside slipped.",
+  "lat": 53.45072,
+  "lon": -1.62277,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Canyards Hills",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c5.pdf#page=22"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 820",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c5.pdf#page=20"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1130",
+  "name": "The broken paving of Hutton Roof",
+  "subject": "Geology",
+  "text": "Seen from above, Hutton Roof looks like a patchwork of stone paths. Rainwater has widened the natural joints in the limestone, dividing a continuous bed into separate blocks. The pattern of the gaps still follows the directions in which the rock first cracked.",
+  "lat": 54.19627,
+  "lon": -2.6828,
+  "source": {
+   "kind": "heritage",
+   "title": "osmaps.com — Hutton Roof",
+   "url": "https://osmaps.com/discover/adventures/hutton-roof-crags/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1130",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1070",
+  "name": "The growing edge of Tentsmuir",
+  "subject": "Geology",
+  "text": "The front edge of Tentsmuir Forest marks only one stage in the growth of this corner of Fife. Beyond the trees, fresh sand gathers near the shore. Grasses trap it, young dunes form and the beach moves outwards, leaving older dunes stranded farther inland.",
+  "lat": 56.43748,
+  "lon": -2.81165,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Tentsmuir",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1070.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1070",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://forestryandland.gov.scot/living-and-working/communities/long-term-plans/active-plans/tentsmuir-land-management-plan"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1319",
+  "name": "The ice bowl of Llyn y Fan Fach",
+  "subject": "Geology",
+  "text": "The steep wall behind Llyn y Fan Fach and the low ridge beside the lake tell opposite halves of one story. A glacier quarried rock from the mountainside, then left a ridge of debris near its edge. The lake occupies the hollow between them.",
+  "lat": 51.87959,
+  "lon": -3.74255,
+  "source": {
+   "kind": "heritage",
+   "title": "fforestfawrgeopark.org.uk — Llyn y Fan Fach",
+   "url": "https://www.fforestfawrgeopark.org.uk/enjoying/places-to-go/land-of-legends/llyn-y-fan-fach/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1319",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2890",
+  "name": "The salt pans of Keyhaven",
+  "subject": "Geology",
+  "text": "The shallow pools behind Hurst Spit once helped people make salt. The shelter of the shingle bank made it possible to hold seawater in ponds while the sun and wind concentrated it. Former saltworks now sit among lagoons and marshes used by wintering birds.",
+  "lat": 50.71825,
+  "lon": -1.56154,
+  "source": {
+   "kind": "heritage",
+   "title": "eprints.soton.ac.uk — Keyhaven Marsh, Hurst Castle",
+   "url": "https://eprints.soton.ac.uk/465223/1/932434.pdf#page=67"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2890",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.hants.gov.uk/thingstodo/countryside/finder/lymingtonkeyhaven"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1042",
+  "name": "The two halves of Farleton’s pavement",
+  "subject": "Geology",
+  "text": "On Farleton Knott, the blocks of limestone are called clints and the slots between them are grikes. Look at the edges of neighbouring blocks and you can often see how they once fitted together. Rainwater has slowly removed the missing strip of stone.",
+  "lat": 54.20966,
+  "lon": -2.69836,
+  "source": {
+   "kind": "heritage",
+   "title": "morecambebaynature.org.uk — Farleton Knott",
+   "url": "https://www.morecambebaynature.org.uk/node/271"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1042",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1880",
+  "name": "A journey through the dunes at Aberffraw",
+  "subject": "Geology",
+  "text": "The walk across Tywyn Aberffraw to the sea passes through a series of natural zones. Inland, roots bind older dunes and a thin soil has developed. Nearer the waves the sand moves more freely, and only plants that cope with repeated burial can hold their ground.",
+  "lat": 53.18876,
+  "lon": -4.45231,
+  "source": {
+   "kind": "heritage",
+   "title": "angleseynature.co.uk — Tywyn Aberffraw",
+   "url": "https://angleseynature.co.uk/webmaps/tywynaberffraw.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1880",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1848",
+  "name": "The hook at the end of Hurst Spit",
+  "subject": "Geology",
+  "text": "Hurst Castle stands at the far end of a narrow bank of shingle. Waves approaching at an angle move stones along the beach in a series of sideways steps. At the tip, shifting currents bend the accumulating shingle into a hook that partly shelters the marshes behind it.",
+  "lat": 50.70926,
+  "lon": -1.56162,
+  "source": {
+   "kind": "heritage",
+   "title": "educationdestination.co.uk — Hurst Castle Spit",
+   "url": "https://educationdestination.co.uk/PDF/107/GEO-FWIV-IWCT-107603.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1848",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1114",
+  "name": "The limestone floor of Little Asby Scar",
+  "subject": "Geology",
+  "text": "At Little Asby Scar, the countryside opens out into sheets of bare limestone. Much of this natural paving belongs to a particular bed called the Knipe Scar Limestone. The broad, nearly level surfaces follow the planes along which one ancient layer of seabed settled on another.",
+  "lat": 54.47595,
+  "lon": -2.45598,
+  "source": {
+   "kind": "heritage",
+   "title": "dalesrocks.org.uk — Little Asby Scar and Potts Valley",
+   "url": "https://dalesrocks.org.uk/westmorland-dales/limestone-country/paved-with-stone/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1114",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-500",
+  "name": "The stream inside Yordas Cave",
+  "subject": "Geology",
+  "text": "At the head of Kingsdale, a stream tumbles into a chamber inside Yordas Cave. Other passages run far beneath the valley. The difference in height is a clue to how cave systems grow as water finds deeper routes through the limestone and leaves older passages above.",
+  "lat": 54.20775,
+  "lon": -2.4525,
+  "source": {
+   "kind": "heritage",
+   "title": "yorkshiredales.org.uk — Kingsdale caves",
+   "url": "https://www.yorkshiredales.org.uk/things-to-do/get-outdoors/adventure-activities/caving/yordas-cave/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 500",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://en.wikipedia.org/wiki/Yordas_Cave"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-818",
+  "name": "The broken edge of the Quiraing",
+  "subject": "Geology",
+  "text": "The strange pinnacles of the Quiraing were once part of a much more continuous ridge on Skye. Great blocks slipped away from the edge, opening narrow passages between them. Some of the grassy shelves among the towers are pieces of the old hillside carried down with the slide.",
+  "lat": 57.61623,
+  "lon": -6.28259,
+  "source": {
+   "kind": "heritage",
+   "title": "rgs.org — Quirang",
+   "url": "https://www.rgs.org/schools/resources-for-schools/adventure-landscapes/a-walk-around-the-quiraing"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 818",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2109",
+  "name": "The rust on Golden Cap",
+  "subject": "Geology",
+  "text": "The highest part of Golden Cap takes its colour from iron. The rock belongs to a formation called the Upper Greensand, yet the cliff top shines orange in sunlight. Iron minerals in the sand reacted with oxygen, staining the stone much as rust colours a piece of steel.",
+  "lat": 50.73105,
+  "lon": -2.87914,
+  "source": {
+   "kind": "heritage",
+   "title": "lovelymeregis.co.uk — Goldencap - Lyme Regis",
+   "url": "https://lovelymeregis.co.uk/landmark/goldencap"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2109",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.lymeregismuseum.co.uk/lrm/wp-content/uploads/2021/08/5_stone_industry_lyme.pdf#page=12"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1838",
+  "name": "The spit guarding the Exe",
+  "subject": "Geology",
+  "text": "Dawlish Warren reaches across the mouth of the Exe from the Devon coast. Waves have gathered sand here into a long spit, and the wind has raised dunes along its back. Behind that narrow strip, much quieter water allows mud and fine sand to settle in the estuary.",
+  "lat": 50.60682,
+  "lon": -3.43505,
+  "source": {
+   "kind": "heritage",
+   "title": "assets.publishing.service.gov.uk — Dawlish Warren",
+   "url": "https://assets.publishing.service.gov.uk/media/602d33a7d3bf7f721e8d72ca/Understanding_barrier_beaches_-_Technical_Report_.pdf#page=223"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1838",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1053",
+  "name": "The strangers on Scales Moor",
+  "subject": "Geology",
+  "text": "A few blocks on the limestone pavement of Scales Moor are made of sandstone. Their different colour and texture give them away. Ice carried them here from another outcrop, then melted and left them perched on a floor made from a completely different rock.",
+  "lat": 54.17941,
+  "lon": -2.44505,
+  "source": {
+   "kind": "heritage",
+   "title": "storiesinstone.org.uk — Scales Moor",
+   "url": "https://www.storiesinstone.org.uk/Portals/0/adam/Image%20Link/2RMll49x-0KnmK-FYrHAjw/Link/Placed%20Stones.final%20report%20%28final%20edit%20080720%29.pdf#page=45"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1053",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-227",
+  "name": "The sand wall at Dunnet Bay",
+  "subject": "Geology",
+  "text": "Behind the great curve of Dunnet Bay stands a surprisingly high ridge of sand. The ridge shelters a much gentler plain on its inland side. Wherever the wind breaks through the crest, it can carry a fresh tongue of beach sand out across the older grassland.",
+  "lat": 58.62025,
+  "lon": -3.35237,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Dunnet Bay",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-227.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 227",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-561",
+  "name": "The hidden drainage of Priddy",
+  "subject": "Geology",
+  "text": "Around Priddy on the Mendip plateau, streams can end abruptly in a field. Openings in the limestone lead into cave systems such as Swildon’s Hole. Water that would form a network of little valleys on less permeable rock has carved much of its drainage system underground.",
+  "lat": 51.26109,
+  "lon": -2.68714,
+  "source": {
+   "kind": "heritage",
+   "title": "bgs.ac.uk — Priddy Caves",
+   "url": "https://www2.bgs.ac.uk/mendips/localities/priddy.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 561",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1961",
+  "name": "The wet spots in Ainsdale’s sand",
+  "subject": "Geology",
+  "text": "The dunes at Ainsdale hide low valleys called slacks. In winter the water table can rise through the sand to form shallow pools. By summer the same hollow can be dry. Plants living here have to cope with both flooding and a shortage of water in a single year.",
+  "lat": 53.58664,
+  "lon": -3.08081,
+  "source": {
+   "kind": "heritage",
+   "title": "sefton.gov.uk — Ainsdale",
+   "url": "https://sefton.gov.uk/around-sefton/coast-countryside/ainsdale-and-birkdale-sandhills-local-nature-reserve/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1961",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-492",
+  "name": "The zinc caverns of Pikedaw",
+  "subject": "Geology",
+  "text": "On Malham Moor, miners went underground in search of a mineral they called calamine. Much of it was smithsonite, a natural zinc carbonate. The workings at Pikedaw preserve a meeting between two kinds of excavation, passages dissolved by water and others cut by people following the ore.",
+  "lat": 54.07223,
+  "lon": -2.19175,
+  "source": {
+   "kind": "heritage",
+   "title": "nmrs.org.uk — Pikedaw Calamine Caverns",
+   "url": "https://nmrs.org.uk/mines-map/metal/mid-pennine-mines/fsouth/malham-moor/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 492",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1278",
+  "name": "The flat floor of the Lost Valley",
+  "subject": "Geology",
+  "text": "At the mouth of Coire Gabhail in Glen Coe, a great fall of boulders blocked the valley. Water slowed behind the obstruction and dropped its load of sand and pebbles. The result is an extraordinary contrast, a level floor tucked between some of the steepest slopes in the glen.",
+  "lat": 56.65664,
+  "lon": -4.99115,
+  "source": {
+   "kind": "heritage",
+   "title": "Scottish Geology Trust — Coire Gabhail",
+   "url": "https://www.scottishgeologytrust.org/downloads/LandscapeFashionedbyGeology-bennevisandglencoe.pdf#page=17"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1278",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.walkhighlands.co.uk/fortwilliam/lostvalley.shtml"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1281",
+  "name": "How Lud’s Church opened",
+  "subject": "Geology",
+  "text": "The dark passage at Lud’s Church began when a great mass of gritstone slipped away from the hillside. The opening between the two sides is deep enough to keep much of the sunlight out. That cool, damp shelter explains the thick green covering of moss on the walls.",
+  "lat": 53.18794,
+  "lon": -2.02016,
+  "source": {
+   "kind": "heritage",
+   "title": "search.staffspasttrack.org.uk — Lud`s Church",
+   "url": "https://www.search.staffspasttrack.org.uk/Details.aspx?PageIndex=5&ResourceID=48789&SearchType=2&ThemeID=111"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1281",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-801",
+  "name": "The railway on a landslide",
+  "subject": "Geology",
+  "text": "The railway at Folkestone Warren crosses a landslide large enough to carry whole sections of hillside with it. The movement reaches deep beneath the surface. Keeping the line open has meant paying attention to water and ground movement across a far wider area than the tracks themselves.",
+  "lat": 51.10096,
+  "lon": 1.22024,
+  "source": {
+   "kind": "heritage",
+   "title": "bgs.ac.uk — Folkestone Warren",
+   "url": "https://www.bgs.ac.uk/case-studies/folkestone-warren-kent-landslide-case-study/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 801",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-800",
+  "name": "The island made on Christmas Eve",
+  "subject": "Geology",
+  "text": "On Christmas Eve in 1839, a great slice of the Devon coast began sliding towards the sea near Bindon. A deep chasm opened behind it. The detached piece of farmland became known as Goat Island, although the gap separating it from the mainland was a great crack in the earth.",
+  "lat": 50.70413,
+  "lon": -3.08539,
+  "source": {
+   "kind": "heritage",
+   "title": "seaton.gov.uk — Axemouth to Lyme Regis",
+   "url": "https://seaton.gov.uk/wp-content/uploads/2021/07/Axmouth-to-Lyme-Regis-Undercliffs-Leaflet.pdf#page=8"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 800",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1878",
+  "name": "The forest on moving sand at Newborough",
+  "subject": "Geology",
+  "text": "The pines of Newborough Warren grow on a landscape built by wind. Loose sand once travelled inland from the shore. Planting trees helped slow that movement. Beneath the forest floor the old dune ridges still survive, so the woodland rises and falls like a frozen sea.",
+  "lat": 53.14082,
+  "lon": -4.3778,
+  "source": {
+   "kind": "heritage",
+   "title": "woodlandtrust.org.uk — Newborough Warren",
+   "url": "https://www.woodlandtrust.org.uk/visiting-woods/woods/newborough/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1878",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1057",
+  "name": "The path behind the waterfall",
+  "subject": "Geology",
+  "text": "At Sgwd yr Eira, the River Hepste falls over a hard ledge of gritstone. The softer rock below has worn away faster, leaving a recess behind the falling water. That difference in the strength of two neighbouring beds explains the extraordinary space between the curtain of water and the cliff.",
+  "lat": 51.77822,
+  "lon": -3.55377,
+  "source": {
+   "kind": "heritage",
+   "title": "geograph.org.uk — Hepste–Mellte Valleys",
+   "url": "https://www.geograph.org.uk/photo/3952428"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1057",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://www.shothotspot.com/hotspot/swansea/sgwd-yr-eira"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.fforestfawrgeopark.org.uk/enjoying/places-to-go/waterfall-country-falls-ferns-and-faults/waterfalls-walks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1321",
+  "name": "The moving fossil bed of Black Ven",
+  "subject": "Geology",
+  "text": "At Black Ven near Lyme Regis, water turns parts of the hillside into slow-moving mud. As the slope shifts, it carries fragments of Jurassic seabed towards the shore. Among the debris are coiled ammonites and the pointed remains of belemnites, ancient relatives of squid.",
+  "lat": 50.73069,
+  "lon": -2.92589,
+  "source": {
+   "kind": "heritage",
+   "title": "lovelymeregis.co.uk — Black Ven",
+   "url": "https://lovelymeregis.co.uk/fossils/black_ven"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1321",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-556",
+  "name": "The river beneath the Little Neath",
+  "subject": "Geology",
+  "text": "In the valley of the Nedd Fechan, the Little Neath River Cave carries water through the limestone beneath the landscape. It returns to the riverbed about two kilometres farther south near Pwll Du. The valley has two channels, one in daylight and one hidden inside the rock.",
+  "lat": 51.81003,
+  "lon": -3.57449,
+  "source": {
+   "kind": "heritage",
+   "title": "ubss.org.uk — Little Neath River Cave",
+   "url": "https://www.ubss.org.uk/publications/proceedings/v12/s3/p303-325/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 556",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-499",
+  "name": "Two entrances to one underground world",
+  "subject": "Geology",
+  "text": "Ingleborough Cave near Clapham has welcomed visitors since 1837. Its passages continue far beyond the part people usually see. Underground explorers eventually traced a connection to Gaping Gill, the huge open shaft high on the moor. Two very different landmarks belong to the same cave system.",
+  "lat": 54.13645,
+  "lon": -2.378,
+  "source": {
+   "kind": "heritage",
+   "title": "yorkshiredales.org.uk — Ingleborough Caves",
+   "url": "https://www.yorkshiredales.org.uk/things-to-do/get-outdoors/adventure-activities/caving/ingleborough-cave/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 499",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://www.yorkshiredales.org.uk/points-of-interest/ingleborough-cave"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3102",
+  "name": "The silver in the Ochils",
+  "subject": "Geology",
+  "text": "A glen above Alva takes its name from a discovery inside the hill. Silver-bearing minerals had collected in fractures in the rock, concentrating a rare metal into narrow veins. The old mine in Silver Glen followed those fractures into the Ochils, leaving its name on the landscape.",
+  "lat": 56.15949,
+  "lon": -3.78636,
+  "source": {
+   "kind": "heritage",
+   "title": "registry.gsg.org.uk — Alva Mine, Alva",
+   "url": "https://registry.gsg.org.uk/sr/sitedetails.php?id=253"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3102",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2210",
+  "name": "The tongue of land in Loch Lubnaig",
+  "subject": "Geology",
+  "text": "Where the River Balvag enters Loch Lubnaig, a long narrow tongue of land reaches into the water. The river can carry gravel along its channel, but loses speed as it enters the loch. Each delivery of sediment helps the tip of the delta grow a little farther out.",
+  "lat": 56.30864,
+  "lon": -4.32843,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — River Balvag Delta",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=36"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2210",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2870",
+  "name": "The stones that reached Lynmouth",
+  "subject": "Geology",
+  "text": "On the night of 15 August 1952, torrential rain sent water down the steep valleys above Lynmouth. The flood carried boulders as well as water. At the coast, where the torrent spread out and lost speed, it left a great fan of stones reaching into the Bristol Channel.",
+  "lat": 51.18271,
+  "lon": -3.85779,
+  "source": {
+   "kind": "heritage",
+   "title": "hopecovedevon.com — River Lyn",
+   "url": "https://www.hopecovedevon.com/resources/Nature/geology-in-devon-2013.pdf#page=38"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2870",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.lynmouthflood.co.uk/the-flood"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-707",
+  "name": "The village on the periodic table",
+  "subject": "Geology",
+  "text": "A mineral found in the lead mines at Strontian puzzled scientists because it resembled familiar minerals but behaved differently in experiments. It became known as strontianite. The new element identified through that research was named strontium, giving a small Highland village a place on the periodic table.",
+  "lat": 56.73516,
+  "lon": -5.56003,
+  "source": {
+   "kind": "heritage",
+   "title": "nms.ac.uk — Strontian Mines",
+   "url": "https://www.nms.ac.uk/discover-catalogue/the-discovery-of-mineral-strontianite"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 707",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-672",
+  "name": "The colours inside Botallack’s ore",
+  "subject": "Geology",
+  "text": "A miner at Botallack could encounter several copper minerals in a single district. Chalcopyrite has a brassy shine, while bornite can tarnish in brilliant blues and purples. Tin came from a different mineral, cassiterite. The colours were clues to what the stone might yield.",
+  "lat": 50.13677,
+  "lon": -5.69798,
+  "source": {
+   "kind": "heritage",
+   "title": "discovery.ucl.ac.uk — Botallack Mine to Wheal Owles",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/1417864/2/H_Orange_2012_PublicPerceptionsofCornishMiningLandscape_UCLPhDThesis%5BRedacted%5D.pdf#page=127"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 672",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.nationaltrust.org.uk/visit/cornwall/botallack/the-history-of-botallack"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2424",
+  "name": "The rubies of Elie Ness",
+  "subject": "Geology",
+  "text": "The little red stones nicknamed Elie rubies are actually garnets. Waves wash them free from volcanic rock and mix them with the beach sand. Garnet is denser than most grains on the shore, so the moving water can sort the red specks into little concentrations.",
+  "lat": 56.18413,
+  "lon": -2.80952,
+  "source": {
+   "kind": "heritage",
+   "title": "eigconferences.squarespace.com — Elie Ness",
+   "url": "https://eigconferences.squarespace.com/s/pp9-11-Smith-CG-et-al-Gemstone-prospecting-in-Scotland.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2424",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.eliehistory.com/history-walks/village-tour-1-elie-central/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-665",
+  "name": "Two fortunes at Devon Great Consols",
+  "subject": "Geology",
+  "text": "The mines beside the Tamar supplied two very different commodities. Copper was the great prize at Devon Great Consols, but the ore also contained arsenic. Material that complicated the business of getting copper out of the ground became a valuable product in its own right.",
+  "lat": 50.54063,
+  "lon": -4.21491,
+  "source": {
+   "kind": "heritage",
+   "title": "replay.bfi.org.uk — Devon Great Consols",
+   "url": "https://replay.bfi.org.uk/video/b20618f4-f66f-57c4-a7a0-bf8f3db84a7a"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 665",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3098",
+  "name": "The golden thread at Cononish",
+  "subject": "Geology",
+  "text": "In the hills above Tyndrum, a pale vein of quartz carries both gold and silver. Hot fluids once moved through fractures in the rock and left minerals behind as they cooled. The vein marks the old route of the fluids, but only parts of it are rich in gold.",
+  "lat": 56.41906,
+  "lon": -4.77137,
+  "source": {
+   "kind": "heritage",
+   "title": "cambridge.org — Cononish Mine",
+   "url": "https://www.cambridge.org/core/journals/geological-magazine/article/abs/structural-controls-and-origin-of-goldsilver-mineralization-in-the-grampian-terrane-of-scotland-and-ireland/7DC9F28F594807364DC9275E3D6128C5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3098",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://registry.gsg.org.uk/sr/sitedetails.php?id=359"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1138",
+  "name": "The two ores of Carrock Mine",
+  "subject": "Geology",
+  "text": "At Carrock Mine in the Lake District, two very different minerals supplied the same metal. Wolframite is usually dark and heavy. Scheelite can look pale and rather ordinary, yet under shortwave ultraviolet light it can glow bright blue. Both contain tungsten.",
+  "lat": 54.69242,
+  "lon": -3.05105,
+  "source": {
+   "kind": "heritage",
+   "title": "nora.nerc.ac.uk — Carrock Mine - Brandy Gill",
+   "url": "https://nora.nerc.ac.uk/id/eprint/511069/1/OR15033.pdf#page=8"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1138",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3007",
+  "name": "The job of the engine at Wheal Coates",
+  "subject": "Geology",
+  "text": "The engine house above the Atlantic at Wheal Coates had a job that became harder the deeper the miners went. Water seeped into the workings through broken rock. The pumping engine kept it moving upwards so that people could follow the tin ore down.",
+  "lat": 50.30448,
+  "lon": -5.2334,
+  "source": {
+   "kind": "heritage",
+   "title": "nmrs.org.uk — Wheal Coates",
+   "url": "https://nmrs.org.uk/mines-map/metal/cornwall-devon-mines/st-agnes-area/wheal-coates/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3007",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2427",
+  "name": "Different metals at the Lecht",
+  "subject": "Geology",
+  "text": "The old workings near the Well of Lecht tell the story of two metals in one deposit. Iron and manganese both drew miners to these hills. The ore was worth carrying out of a remote glen because manganese, added in small amounts, can change the properties of other metals.",
+  "lat": 57.22882,
+  "lon": -3.26294,
+  "source": {
+   "kind": "heritage",
+   "title": "her.aberdeenshire.gov.uk — Lecht Mine",
+   "url": "https://her.aberdeenshire.gov.uk/Monument/MAB5525/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2427",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://registry.gsg.org.uk/sr/sitedetails.php?id=4482"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2467",
+  "name": "When limestone turned to ironstone",
+  "subject": "Geology",
+  "text": "At West Rigg in Weardale, iron-rich fluids moved out from a mineral vein into the surrounding limestone. As limestone dissolved, iron minerals took its place. By the nineteenth century enough of the hillside had changed composition for quarry workers to dig out the altered rock as iron ore.",
+  "lat": 54.74723,
+  "lon": -2.139,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — West Rigg Opencut",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c3.pdf#page=7"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2467",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2212",
+  "name": "The broken staircase at Killin",
+  "subject": "Geology",
+  "text": "At the Falls of Dochart, the river has space to spread out. Instead of dropping over a single lip, it divides around islands of bare rock and tumbles across a whole series of ledges. As the water level changes, different channels take the lead.",
+  "lat": 56.46247,
+  "lon": -4.31998,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Falls of Dochart",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=20"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2212",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2876",
+  "name": "The stone drill at Lydford Gorge",
+  "subject": "Geology",
+  "text": "At the Devil’s Cauldron, the River Lyd swirls inside a great hollow in the rock. Stones caught in the spinning water become grinding tools. They scrape round and round the same patch of riverbed, gradually deepening and widening the pothole that keeps them turning.",
+  "lat": 50.63963,
+  "lon": -4.1149,
+  "source": {
+   "kind": "heritage",
+   "title": "lydford.co.uk — Lydford Gorge",
+   "url": "https://www.lydford.co.uk/sites/lydford-gorge/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2876",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-431",
+  "name": "Gold above Leadhills",
+  "subject": "Geology",
+  "text": "The village name tells only half the story. Centuries ago people also searched these hills for gold. As mineral veins weathered away, streams carried the fragments downhill. Dense grains of gold could settle in sheltered pockets while lighter sand continued on its way.",
+  "lat": 55.42375,
+  "lon": -3.76879,
+  "source": {
+   "kind": "heritage",
+   "title": "wosas.net — Leadhills - Wanlockhead",
+   "url": "https://www.wosas.net/wosas_site.php?id=10044"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 431",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-670",
+  "name": "The striped granite of Cligga Head",
+  "subject": "Geology",
+  "text": "At Cligga Head, a set of roughly parallel mineral veins cuts across a small body of granite. Hot fluids changed the granite on either side of each crack as well as filling the gap. Miners followed the stripes in search of ores of tin and tungsten.",
+  "lat": 50.33925,
+  "lon": -5.17954,
+  "source": {
+   "kind": "heritage",
+   "title": "cornwallgeologist.co.uk — Cligga Head Mine",
+   "url": "https://www.cornwallgeologist.co.uk/news/cligga-rocks"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 670",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2858",
+  "name": "Why Aysgarth has several falls",
+  "subject": "Geology",
+  "text": "At Aysgarth, the River Ure flows across alternating beds of hard limestone and softer shale. Water works away the shale, leaving a ledge of limestone above it. The pattern repeats along the river, turning a single descent through Wensleydale into a series of broad waterfalls.",
+  "lat": 54.2945,
+  "lon": -1.9834,
+  "source": {
+   "kind": "heritage",
+   "title": "yorkshiredales.org.uk — Aysgarth",
+   "url": "https://www.yorkshiredales.org.uk/park-authority/looking-after/places-to-see-wildlife/aysgarth-falls/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2858",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://www.parksandgardens.org/places/aysgarth-falls"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2779",
+  "name": "The red ore of Florence Mine",
+  "subject": "Geology",
+  "text": "The iron ore beneath Egremont has a telltale colour. Haematite can look dark and metallic in a solid lump, yet its powder leaves a red streak. The same mineral that supplied iron from Florence Mine has also given people a red pigment for thousands of years.",
+  "lat": 54.47898,
+  "lon": -3.51631,
+  "source": {
+   "kind": "heritage",
+   "title": "dmm.org.uk — Florence Mine",
+   "url": "https://dmm.org.uk/colliery/f902.htm"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2779",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3200",
+  "name": "The two metals of Nantymwyn",
+  "subject": "Geology",
+  "text": "In the hills above Rhandirmwyn, veins cut across ancient beds of shale and gritty rock. The silvery mineral galena made these veins valuable for lead. Beside it lies sphalerite, an ore of zinc. Two metals followed the same underground route and crystallised into quite different minerals.",
+  "lat": 52.08474,
+  "lon": -3.76651,
+  "source": {
+   "kind": "heritage",
+   "title": "cronfa.swan.ac.uk — Nantymwyn Mine",
+   "url": "https://cronfa.swan.ac.uk/Record/cronfa71057/Download/71057__35732__ef47d3fe8b024a0d95485398dbd1fc3c.pdf#page=62"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3200",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3292",
+  "name": "The cutting power of a melting glacier",
+  "subject": "Geology",
+  "text": "Corrieshalloch Gorge was carved by water carrying the remains of a glacier’s work. As the ice melted, torrents rushed through the narrow channel loaded with stones and grit. The debris acted like coarse sandpaper, helping the water cut deep into the rock beneath the Falls of Measach.",
+  "lat": 57.7552,
+  "lon": -5.0204,
+  "source": {
+   "kind": "heritage",
+   "title": "Scottish Geology Trust — Corrieshalloch Gorge",
+   "url": "https://www.scottishgeologytrust.org/geology/51-best-places/corrieshalloch-gorge/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3292",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://en.wikipedia.org/wiki/Corrieshalloch_Gorge"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1478",
+  "name": "The Roman wheel beneath Dolaucothi",
+  "subject": "Geology",
+  "text": "In the 1930s, miners at Dolaucothi found pieces of a much older machine underground. Roman gold miners had used a wooden wheel to lift water out of the workings. The discovery tells us how far they were prepared to follow gold below the level where water could drain away naturally.",
+  "lat": 52.04449,
+  "lon": -3.95019,
+  "source": {
+   "kind": "heritage",
+   "title": "oxrep.classics.ox.ac.uk — Dolaucothi Gold Mines",
+   "url": "https://oxrep.classics.ox.ac.uk/popup.php?ste=16"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1478",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.nationaltrust.org.uk/visit/wales/dolaucothi/history-of-dolaucothi"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2993",
+  "name": "The white lines of St Michael’s Mount",
+  "subject": "Geology",
+  "text": "Pale quartz veins cut through the granite at St Michael’s Mount. Along the edges of the veins, hot fluids changed the granite itself into a different mixture of minerals called greisen. The altered margins show that the fluids could react with solid rock as they passed through it.",
+  "lat": 50.11662,
+  "lon": -5.47676,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — St Michael`s Mount",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=55"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2993",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://historicengland.org.uk/images-books/publications/building-stones-england-cornwall-isles-of-scilly/bse-cornwall-isles-of-scilly/#page=23"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2217",
+  "name": "The many channels of Glen Feshie",
+  "subject": "Geology",
+  "text": "From above, the River Feshie looks like a plait coming undone. Streams split around gravel bars and join again a little farther down the glen. A flood can shift an entire bar, turning yesterday’s main channel into a dry bed of stones and sending the river down another branch.",
+  "lat": 56.99976,
+  "lon": -3.90053,
+  "source": {
+   "kind": "heritage",
+   "title": "en.wikipedia.org — Glen Feshie",
+   "url": "https://en.wikipedia.org/wiki/River_Feshie"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2217",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://www.crew.ac.uk/sites/www.crew.ac.uk/files/publication/scottish%20rivers%20handbook%20web.pdf#page=24"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2520",
+  "name": "The coal search that made Woodhall Spa",
+  "subject": "Geology",
+  "text": "In 1821 a trial shaft at Woodhall was sunk in search of coal. What turned up instead was water unusually rich in iodine and bromine. The discovery gave rise to baths and a spa town. A failed search for fuel ended up giving the place its name.",
+  "lat": 53.15594,
+  "lon": -0.2131,
+  "source": {
+   "kind": "heritage",
+   "title": "emgs.org.uk — Woodhall Spa",
+   "url": "https://www.emgs.org.uk/uploads/1/4/9/1/149143154/mg15_2_2001_complete.pdf#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2520",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location reference",
+    "url": "https://hbsmrweb-lincolnshire.esdm.co.uk/Monument/MLI88552"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-247",
+  "name": "The thin pages of Metheringham",
+  "subject": "Geology",
+  "text": "A quarry at Metheringham revealed pale limestone divided by thin seams of muddy clay. Each change marks a shift in what was settling on the Jurassic seabed. For a while lime mud dominated, then a little more clay arrived, drawing a line across the growing bed of stone.",
+  "lat": 53.14068,
+  "lon": -0.42502,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Metheringham",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c4.pdf#page=67"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 247",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1599",
+  "name": "From Chilmark to Salisbury",
+  "subject": "Geology",
+  "text": "The fine limestone quarried around Chilmark travelled far beyond the village. Builders used it at Salisbury Cathedral, where stone had to carry weight and still take delicate carving. The pale masonry gives a second view of the local geology, this time cut into arches and mouldings.",
+  "lat": 51.08057,
+  "lon": -2.03635,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — Chilmark",
+   "url": "https://historicengland.org.uk/images-books/publications/building-stones-england-wiltshire/bse-wiltshire/#page=17"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1599",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://apps.wiltshire.gov.uk/communityhistory/Question/Details/283"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1892",
+  "name": "The windblown hills of Risby Warren",
+  "subject": "Geology",
+  "text": "Near Scunthorpe, a blanket of sand lies over much older rocks. Towards the end of the Ice Age, wind swept loose grains across exposed ground and built dunes inland. The sandy soils of Risby Warren still support a different landscape from the heavier ground around them.",
+  "lat": 53.61034,
+  "lon": -0.6026,
+  "source": {
+   "kind": "heritage",
+   "title": "publications.naturalengland.org.uk — Risby Warren",
+   "url": "https://publications.naturalengland.org.uk/publication/4635967306596352"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1892",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1906",
+  "name": "The unusual handaxes of Waverley Wood",
+  "subject": "Geology",
+  "text": "At Waverley Wood near Bubbenhall, quarry workers uncovered bones and teeth of straight-tusked elephants and four ancient handaxes. Three of the tools were made from a volcanic rock called andesite. The choice of stone is a clue to the materials available to early toolmakers in Warwickshire.",
+  "lat": 52.33992,
+  "lon": -1.46496,
+  "source": {
+   "kind": "heritage",
+   "title": "assets.publishing.service.gov.uk — Waverley Wood Pit",
+   "url": "https://assets.publishing.service.gov.uk/media/5a7f1c5740f0b62305b85239/Cultural_Heritage__CH-001-023__CH-002-023__CH-003-009_.pdf#page=11"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1906",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1686",
+  "name": "The lava in Kingsand’s walls",
+  "subject": "Geology",
+  "text": "Some of the older houses in Kingsand and Cawsand display a deep reddish-brown stone. It’s rhyolite, a fine-grained volcanic rock found along this coast. Local builders took advantage of a material laid down by ancient eruptions, carrying a little of the headland into the village streets.",
+  "lat": 50.33685,
+  "lon": -4.19417,
+  "source": {
+   "kind": "heritage",
+   "title": "archaeologydataservice.ac.uk — Kingsand, Cawsand Beach",
+   "url": "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-4637-1%2Fdissemination%2Fpdf%2Fnmr1-516301_212096.pdf#page=18"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1686",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1011",
+  "name": "Two seas in the Leny limestone",
+  "subject": "Geology",
+  "text": "The dark limestone at Leny Quarry holds trilobites from two different habitats. Some belonged to groups associated with the open ocean, others to groups that lived over the continental shelf. Finding both in the same beds helps geologists match the ages of rocks formed in very different parts of the Cambrian sea.",
+  "lat": 56.2609,
+  "lon": -4.23672,
+  "source": {
+   "kind": "heritage",
+   "title": "cambridge.org — Leny Quarry",
+   "url": "https://www.cambridge.org/core/journals/earth-and-environmental-science-transactions-of-royal-society-of-edinburgh/article/abs/cambrian-fauna-of-the-leny-limestone-perthshire-scotland/2C03BB669F64C353B017D2EA75CA85B9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1011",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
  }
 ]
