@@ -15920,5 +15920,1045 @@
     "url": "https://britishlistedbuildings.co.uk/101258242-chapel-of-st-mary-on-east-side-of-wakefield-bridge-wakefield-east-ward/maps"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-1025",
+  "name": "The swirls in Brora Gorge",
+  "subject": "Geology",
+  "text": "Imagine trying to straighten out the stripes in the rocks of Brora Gorge. Unfold one great bend and you’d still be left with little curls inside it. Heat and pressure deep in the Scottish Highlands let solid rock slowly change shape on several scales at once.",
+  "lat": 58.06689,
+  "lon": -4.19427,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Brora Gorge",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c6.pdf#page=101"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1025",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1498",
+  "name": "Two red worlds at Gruinard Bay",
+  "subject": "Geology",
+  "text": "At Gruinard Bay one red sandstone rests on another. The resemblance hides an enormous gap in time. The lower rock belongs to the ancient Torridonian landscape. By the time the younger red beds accumulated, Earth had reached the age of the first dinosaurs.",
+  "lat": 57.8889,
+  "lon": -5.54856,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Gruinard Bay",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c3.pdf#page=15"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1498",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Gruinard Bay",
+    "url": "https://webapps.bgs.ac.uk/memoirs/docs/B07312.html"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2015",
+  "name": "The upstairs beach at Shippersea Bay",
+  "subject": "Geology",
+  "text": "There’s a beach on the Durham coast that the tide can no longer reach. The old shore at Shippersea Bay dates from a warm interval between glaciations. It’s the furthest north in England that researchers have identified a surviving beach deposit of this kind.",
+  "lat": 54.80107,
+  "lon": -1.31164,
+  "source": {
+   "kind": "heritage",
+   "title": "www.sciencedirect.com — Shippersea Bay, Easington",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0016787809000388"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2015",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1258",
+  "name": "The Severn’s journey into the Jurassic",
+  "subject": "Geology",
+  "text": "Follow the beds of Wainlode Cliff upwards from the River Severn and you cross a boundary in Earth’s history. The lower mudstones belong to the Triassic period. At the top of the cliff, the rocks take you into the opening chapter of the Jurassic.",
+  "lat": 51.93005,
+  "lon": -2.2261,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Wainlode Cliff",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c4.pdf#page=19"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1258",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Wainlode Cliff",
+    "url": "https://ukfossils.co.uk/wainlode-cliff/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1260",
+  "name": "The extinction signal at St Audries Bay",
+  "subject": "Geology",
+  "text": "A change in the carbon locked inside the rocks at St Audries Bay gave researchers a way to compare this Somerset shore with places thousands of miles away. The same chemical shift turns up around the time a mass extinction brought the Triassic period to a close.",
+  "lat": 51.1825,
+  "lon": -3.27667,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nature.com — St Audries Bay, near Watchet",
+   "url": "https://www.nature.com/articles/srep19808"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1260",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "St Audries Bay, near Watchet",
+    "url": "https://www.britishplacenames.uk/st-audries-bay-somerset-st108433"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1788",
+  "name": "The great squeeze at Combe Martin",
+  "subject": "Geology",
+  "text": "The cliffs around Combe Martin carry the ripples of a collision between continents. As the land was squeezed, beds of rock buckled into great folds. The sea has cut across those bends, giving us a sideways view through the roots of an ancient mountain belt.",
+  "lat": 51.20917,
+  "lon": -4.0507,
+  "source": {
+   "kind": "heritage",
+   "title": "www.northdevon-aonb.org.uk — Combe Martin Beach",
+   "url": "https://www.northdevon-aonb.org.uk/sites/default/files/users/ndaonb2/geo-hele-samsons-and-combe-martin-bays.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1788",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-588",
+  "name": "Four iron lines at Hengistbury Head",
+  "subject": "Geology",
+  "text": "Iron has picked out four levels in the sandy rocks of Hengistbury Head. Minerals gathered around particular spots in the sediment, binding grains into hard lumps called nodules. The softer sand wears away more easily, leaving the ironstone to stand out.",
+  "lat": 50.71614,
+  "lon": -1.76411,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Hengistbury Head",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c6.pdf#page=21"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 588",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-929",
+  "name": "Shetland’s late arrivals at Sumburgh Head",
+  "subject": "Geology",
+  "text": "The fish preserved at Sumburgh Head belong to one of the youngest collections known from Shetland’s Middle Old Red Sandstone. Compare them with fish from lower beds and you can begin to follow changes in the inhabitants of an ancient northern lake.",
+  "lat": 59.85384,
+  "lon": -1.27443,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Sumburgh Head",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-929.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 929",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-761",
+  "name": "The ash counter at Wrabness",
+  "subject": "Geology",
+  "text": "How many times did volcanic ash settle on this part of Essex? The cliffs beside the River Stour at Wrabness preserve around thirty-four separate bands. Between the falls of ash, ordinary sediment continued to gather, keeping one episode apart from the next.",
+  "lat": 51.9472,
+  "lon": 1.15974,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Wrabness",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c3.pdf#page=41"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 761",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1588",
+  "name": "The fossil fruits of Highcliffe",
+  "subject": "Geology",
+  "text": "You can learn a surprising amount about a vanished forest without finding a single tree trunk. At Highcliffe, researchers have studied fossil fruits and seeds. Their shapes help distinguish the plants that grew near the water before the cliffs of Christchurch Bay existed.",
+  "lat": 50.73404,
+  "lon": -1.72434,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Highcliffe",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c9.pdf#page=8"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1588",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1259",
+  "name": "From Blue Anchor to the churchyard",
+  "subject": "Geology",
+  "text": "A mineral in the cliffs at Blue Anchor Point once supplied the local trade in alabaster for church monuments. It’s a form of gypsum, left behind as water evaporated. Later movements in the Earth bent some of the mineral seams that filled cracks in the rock.",
+  "lat": 51.18298,
+  "lon": -3.38419,
+  "source": {
+   "kind": "heritage",
+   "title": "hamhillgeology.github.io — Blue Anchor Point",
+   "url": "https://hamhillgeology.github.io/publications/prudden2004somerset.pdf#page=6"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1259",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-518",
+  "name": "The shell census at Barton",
+  "subject": "Geology",
+  "text": "A handful of Barton Clay can contain the remains of many animals. Among the complete shells are masses of broken pieces. Count only the perfect specimens and you’ll miss much of the life that once occupied this stretch of ancient seabed.",
+  "lat": 50.73672,
+  "lon": -1.71724,
+  "source": {
+   "kind": "heritage",
+   "title": "ukfossils.co.uk — Barton Cliffs",
+   "url": "https://ukfossils.co.uk/wp-content/uploads/2025/03/Barton-on-Sea.pdf#page=6"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 518",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-237",
+  "name": "The underwater past of Humphrey Head",
+  "subject": "Geology",
+  "text": "The limestone headland reaching out into Morecambe Bay began beneath a much older sea. At Humphrey Head two successive groups of rocks are rich in fossils. Following the layers from one to the next lets geologists compare the marine communities that lived here at different times.",
+  "lat": 54.15867,
+  "lon": -2.93026,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Humphrey Head",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c4.pdf#page=25"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 237",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Humphrey Head",
+    "url": "https://www.cumbriawildlifetrust.org.uk/nature-reserves/humphrey-head"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-51",
+  "name": "The striped cliffs of Burton Bradstock",
+  "subject": "Geology",
+  "text": "The golden cliff at Burton Bradstock seems to have shelves built into it. Some layers of sand became more firmly cemented than others. As the weaker sandstone crumbles away, the harder bands stick out, drawing horizontal lines across the cliff face.",
+  "lat": 50.69617,
+  "lon": -2.71991,
+  "source": {
+   "kind": "heritage",
+   "title": "finhampark2.co.uk — Burton Cliff and Cliff Hill Road Section",
+   "url": "https://finhampark2.co.uk/wp-content/uploads/2025/04/GCSE-Textbook.pdf#page=138"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 51",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1479",
+  "name": "The unlikely company in King Arthur’s Cave",
+  "subject": "Geology",
+  "text": "What are the chances of a woolly rhinoceros meeting a domestic sheep in the Wye Valley? Bones from both turned up at King Arthur’s Cave. Their unlikely company warns researchers that remains from very different times have become mixed together underground.",
+  "lat": 51.8376,
+  "lon": -2.6596,
+  "source": {
+   "kind": "heritage",
+   "title": "ubss.org.uk — King Arthur's Cave",
+   "url": "https://ubss.org.uk/publications/proceedings/v29/s2/p121-135/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1479",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1492",
+  "name": "The spinning clue in Merlin’s Cave",
+  "subject": "Geology",
+  "text": "Among animal bones and other finds in Merlin’s Cave near Symonds Yat was a small piece of fired clay. It was a spindle whorl, a weight that keeps a spindle turning as fibres become thread. The cave deposits preserved a clue to an everyday craft.",
+  "lat": 51.83499,
+  "lon": -2.64505,
+  "source": {
+   "kind": "heritage",
+   "title": "htt.herefordshire.gov.uk — Merlin's Cave",
+   "url": "https://htt.herefordshire.gov.uk/media/1170/har351_merlins_cave_2014.pdf#page=5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1492",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1790",
+  "name": "The pages of Barricane Beach",
+  "subject": "Geology",
+  "text": "The rocks framing Barricane Beach include a dark stone called Morte Slate. It can part into thin sheets. Where waves have broken pieces away, fossils sometimes emerge from the layers, traces of life in the Devonian sea that covered north Devon.",
+  "lat": 51.17744,
+  "lon": -4.2124,
+  "source": {
+   "kind": "heritage",
+   "title": "www.coastwisenorthdevon.org.uk — Barricane Beach",
+   "url": "https://www.coastwisenorthdevon.org.uk/wp-content/uploads/2009/01/Barracane-PDF.pdf#page=4"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1790",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1735",
+  "name": "The first little stems at Freshwater East",
+  "subject": "Geology",
+  "text": "Before there were forests there were tiny plants with forked stems and no leaves. Sandstone on the north side of Freshwater East Bay preserved some of these pioneers. The Welsh specimens helped scientists describe Cooksonia, one of the earliest plants with internal plumbing for water.",
+  "lat": 51.64724,
+  "lon": -4.86115,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Freshwater East to Skrinkle Haven (Tenby Cliffs)",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c3.pdf#page=23"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1735",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-526",
+  "name": "The green past of Bournemouth",
+  "subject": "Geology",
+  "text": "A cliff can preserve a landscape that grew somewhere else. At Bournemouth, plant remains washed into accumulating sediment and survived as fossils. They give us a botanical collection from long before the town existed, tucked into the cliffs behind its famous beach.",
+  "lat": 50.71899,
+  "lon": -1.859,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Bournemouth Cliffs (East)",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c6.pdf#page=17"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 526",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1186",
+  "name": "The hyenas of Tornewton",
+  "subject": "Geology",
+  "text": "An excavation at Tornewton Cave in Devon produced a remarkable number of hyena remains. A cave used repeatedly by carnivores can gather bones from generations of residents. The result is a much fuller record of those animals than an open hillside usually keeps.",
+  "lat": 50.49578,
+  "lon": -3.66855,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Tornewton Cave",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c5.pdf#page=12"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1186",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-623",
+  "name": "The colours beside St Non’s Bay",
+  "subject": "Geology",
+  "text": "Near St Davids the coast cuts through thick beds of green and purple sandstone. One ingredient that can give sand such different colours is iron. A change in the oxygen available to iron minerals can change the colour that survives in the finished rock.",
+  "lat": 51.87142,
+  "lon": -5.26621,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — St Non`s Bay and Caerfai Bay",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c4.pdf#page=7"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 623",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1001",
+  "name": "The quarries that faced the sea at Winspit",
+  "subject": "Geology",
+  "text": "In the sixteen seventies, stone workers at Winspit opened a quarry directly in the sea cliffs. Other workings followed along the coast towards Seacombe. The straight edges cut by quarrymen give this stretch of Dorset a shape quite different from one carved by waves alone.",
+  "lat": 50.58328,
+  "lon": -2.03455,
+  "source": {
+   "kind": "heritage",
+   "title": "www.dorsetdswa.org.uk — Winspit - Seacombe",
+   "url": "https://www.dorsetdswa.org.uk/wp-content/uploads/2020/05/DSWA-Dorset-News-May-2020.pdf#page=3"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1001",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-656",
+  "name": "The waterfall they tried to stop at Shanklin",
+  "subject": "Geology",
+  "text": "A waterfall can travel backwards as it wears away the lip over which it falls. At Shanklin Chine the stream cut deeply into soft sandstone. In the nineteenth century people laid stones at the top of the falls to slow the retreat.",
+  "lat": 50.59842,
+  "lon": -1.18398,
+  "source": {
+   "kind": "heritage",
+   "title": "shanklinchine.co.uk — Shanklin Chine to Monks Bay",
+   "url": "https://shanklinchine.co.uk/heritage/origins/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 656",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Shanklin Chine to Monks Bay",
+    "url": "https://historicengland.org.uk/images-books/publications/building-stones-england-isle-of-wight/bse-isle-of-wight/#page=12"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1899",
+  "name": "The two rivers that made Corfe Castle’s hill",
+  "subject": "Geology",
+  "text": "The builders of Corfe Castle had help from two streams. The River Corfe and the Byle Brook each cut a gap through the same chalk ridge. Between those gaps they left an isolated hill, almost tailor-made for a fortress.",
+  "lat": 50.64083,
+  "lon": -2.05864,
+  "source": {
+   "kind": "heritage",
+   "title": "dorsetrigs.org — Corfe Castle",
+   "url": "https://dorsetrigs.org/southeastrigs/corfecastle/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1899",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-285",
+  "name": "The underground furnace of St David’s Head",
+  "subject": "Geology",
+  "text": "The dark rock at St David’s Head tells us what happened to molten material that never reached the surface. It cooled slowly underground into a coarse rock called gabbro. Erosion stripped away its roof and left the old intrusion facing the Atlantic.",
+  "lat": 51.90505,
+  "lon": -5.2861,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — St David`s Head",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-285.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 285",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-573",
+  "name": "Thirty million years back at Bouldnor",
+  "subject": "Geology",
+  "text": "The cliffs at Bouldnor and Hamstead on the Isle of Wight have something collectors of old books would envy. A remarkably complete run of layers from the Oligocene survives here. Together they let geologists follow changes in the landscape around thirty million years ago.",
+  "lat": 50.70978,
+  "lon": -1.46956,
+  "source": {
+   "kind": "heritage",
+   "title": "www.forestryengland.uk — Bouldnor Cliff and Hamstead Cliffs and foreshore",
+   "url": "https://www.forestryengland.uk/sites/default/files/documents/Isle%20of%20Wight%20Forest%20Plan%20Statistics%20and%20Approval.pdf#page=4"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 573",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1304",
+  "name": "The time capsule on High Wheeldon",
+  "subject": "Geology",
+  "text": "Just below the summit of High Wheeldon, Fox Hole Cave has sheltered an extraordinary assortment of objects. Tiny flint tools, a stone axe, Bronze Age pottery and finds from Roman Britain all turned up here. People kept returning to this high Derbyshire hillside for thousands of years.",
+  "lat": 53.19414,
+  "lon": -1.85103,
+  "source": {
+   "kind": "heritage",
+   "title": "caveburial.ubss.org.uk — Fox Hole Cave",
+   "url": "https://caveburial.ubss.org.uk/midlands/foxholecave.htm/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1304",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Fox Hole Cave",
+    "url": "https://her.derbyshire.gov.uk/Monument/MDR119"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2245",
+  "name": "The spiral clock of Speeton",
+  "subject": "Geology",
+  "text": "Two pieces of grey clay from Speeton might look exactly alike until you see the ammonites inside. The coiled shells changed shape as species came and went. Geologists use those changes to divide the clay into a sequence of much shorter stretches of time.",
+  "lat": 54.16467,
+  "lon": -0.23934,
+  "source": {
+   "kind": "heritage",
+   "title": "www.geokniga.org — Speeton Sands",
+   "url": "https://www.geokniga.org/bookfiles/geokniga-clay-materials-used-construction.pdf#page=211"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2245",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1789",
+  "name": "A headland in the walls of north Devon",
+  "subject": "Geology",
+  "text": "Baggy Point gives its name to a sandstone with a second life inland. The rock crops out across quite a narrow strip of north Devon, yet builders used it widely. The same stone turns up in buildings from Barnstaple to Woolacombe.",
+  "lat": 51.1458,
+  "lon": -4.22089,
+  "source": {
+   "kind": "heritage",
+   "title": "www.devonbuildingsgroup.org.uk — Baggy Point",
+   "url": "https://www.devonbuildingsgroup.org.uk/uploads/Devon_Building_Stone_Atlas.pdf#page=8"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1789",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Baggy Point",
+    "url": "https://www.exmoor-nationalpark.gov.uk/__data/assets/pdf_file/0032/148784/Seascape_Character_Area_Report_FINAL.compressed.pdf#page=110"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2330",
+  "name": "The giant who dug the Avon Gorge",
+  "subject": "Geology",
+  "text": "A Bristol story gives a giant called Vincent credit for digging the Avon Gorge. The river did the job with rather smaller tools. Sand and stones carried along by the current helped it wear a path down through the thick limestone beneath the suspension bridge.",
+  "lat": 51.4664,
+  "lon": -2.63408,
+  "source": {
+   "kind": "heritage",
+   "title": "avongorge.org.uk — Avon Gorge",
+   "url": "https://avongorge.org.uk/wildlife-and-geology/geology/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2330",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-265",
+  "name": "The two names of Gristhorpe’s plant beds",
+  "subject": "Geology",
+  "text": "In an old account of the Yorkshire coast you might find the fossil plants of Red Cliff listed under Cayton Bay. Geologists also know them as the Gristhorpe plant beds. Both names lead back to the same remarkable collection of Jurassic vegetation.",
+  "lat": 54.24167,
+  "lon": -0.34502,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Gristhorpe Bay",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c3.pdf#page=53"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 265",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2924",
+  "name": "The folded corner of Hartland Point",
+  "subject": "Geology",
+  "text": "Try following a single stripe of rock around a tight bend at Hartland Point. The bed that runs down one side turns and climbs the other. These folds formed as an ancient ocean closed and the rocks of south-west England were squeezed together.",
+  "lat": 51.01148,
+  "lon": -4.46111,
+  "source": {
+   "kind": "heritage",
+   "title": "www.geograph.org.uk — Hartland Point",
+   "url": "https://www.geograph.org.uk/photo/969183"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2924",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Hartland Point",
+    "url": "https://www.northdevoncoast-nl.org.uk/explore/point/hartland-quay-and-warren-beach"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1660",
+  "name": "Two kinds of rock at Marloes Sands",
+  "subject": "Geology",
+  "text": "Imagine the difference between sand settling quietly in water and the violence of a volcanic eruption. Both helped build the coast at Marloes. Sandstone and volcanic rock were later folded and broken together, giving the beach its jagged backdrop.",
+  "lat": 51.72227,
+  "lon": -5.22793,
+  "source": {
+   "kind": "heritage",
+   "title": "nops.org.uk — Marloes Sands to Albion Sands",
+   "url": "https://nops.org.uk/wp-content/uploads/2021/07/KitKatGuide_2015_Interactive.pdf#page=22"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1660",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-252",
+  "name": "The coiled shells of Seatown",
+  "subject": "Geology",
+  "text": "A layer of mudstone on the Dorset coast carries the unusual name Green Ammonite Member. Its coiled fossils once belonged to animals that could move through the water. When their shells settled into the soft seabed, the mud took impressions of their intricate ribs.",
+  "lat": 50.7207,
+  "lon": -2.81803,
+  "source": {
+   "kind": "heritage",
+   "title": "ukfossils.co.uk — Seatown to Watton Cliff",
+   "url": "https://ukfossils.co.uk/wp-content/uploads/2025/03/Seatown.pdf#page=3"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 252",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1639",
+  "name": "The bent rock of Boscastle",
+  "subject": "Geology",
+  "text": "A crease in a sheet of paper takes a moment to make. The folds in the cliffs at Boscastle took far longer. Under sustained pressure deep underground, layers of rock gradually bent together. Erosion has brought those buried curves into daylight on the Cornish coast.",
+  "lat": 50.69234,
+  "lon": -4.69783,
+  "source": {
+   "kind": "heritage",
+   "title": "southwestcoastphotos.com — Boscastle",
+   "url": "https://southwestcoastphotos.com/photo_14245129.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1639",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1680",
+  "name": "The missing roof at Trevone",
+  "subject": "Geology",
+  "text": "The great round hole above Trevone Bay began its life underneath the clifftop. Waves worked into the rock and hollowed out a sea cave. Eventually the roof gave way, opening a window from the grassy headland into the space the sea had carved below.",
+  "lat": 50.54873,
+  "lon": -4.98044,
+  "source": {
+   "kind": "heritage",
+   "title": "www.visitcornwall.com — Trevone Bay",
+   "url": "https://www.visitcornwall.com/things-to-do/beaches/trevone-bay-beach"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1680",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-634",
+  "name": "The submarine wall of Worbarrow Bay",
+  "subject": "Geology",
+  "text": "Some of the most dramatic scenery at Worbarrow Bay lies beneath the waves. A reef of Portland Stone rises as much as nine metres above the seabed. On the side facing the land it forms an almost vertical wall, a submerged counterpart to the cliffs ashore.",
+  "lat": 50.62269,
+  "lon": -2.19715,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Worbarrow Bay",
+   "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c11.pdf#page=71"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 634",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-196",
+  "name": "When the chalk at Compton was grey",
+  "subject": "Geology",
+  "text": "The white cliffs of the Isle of Wight have a greyer beginning. At Compton Bay the lower chalk contains more clay, giving it a darker colour. Follow the sequence upwards and you reach the change into the much paler chalk familiar from the island’s headlands.",
+  "lat": 50.66857,
+  "lon": -1.5054,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Compton Bay",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-196.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 196",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2605",
+  "name": "The missing time at Barry Island",
+  "subject": "Geology",
+  "text": "At Friars Point a jumble of stone fragments cemented together rests on much older limestone. The limestone formed in a Carboniferous sea. By the time the broken stones gathered here in the Triassic, more than fifty million years had slipped by.",
+  "lat": 51.39005,
+  "lon": -3.28408,
+  "source": {
+   "kind": "heritage",
+   "title": "swga.org.uk — Barry Island",
+   "url": "https://swga.org.uk/geological-walk-at-barry-island-friars-point"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2605",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3285",
+  "name": "Two directions of movement at Sango Bay",
+  "subject": "Geology",
+  "text": "The rocks at Sango Bay have been pushed together and pulled apart. First, huge sheets of rock slid over one another as mountains grew. Much later, steep fractures cut through those sheets as the crust stretched, leaving two different movements recorded in one cliff.",
+  "lat": 58.57038,
+  "lon": -4.7365,
+  "source": {
+   "kind": "heritage",
+   "title": "etheses.whiterose.ac.uk — Sango Bay",
+   "url": "https://etheses.whiterose.ac.uk/id/eprint/516/1/uk_bl_ethos_329203.pdf#page=3"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3285",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2714",
+  "name": "The little folds at Godrevy Point",
+  "subject": "Geology",
+  "text": "A tiny wrinkle in the slate at Godrevy Point can tell you about a fold much too big to see from the shore. Small folds develop on the sides of larger ones. The way they lean can point geologists towards the bigger bend.",
+  "lat": 50.2405,
+  "lon": -5.39459,
+  "source": {
+   "kind": "heritage",
+   "title": "nora.nerc.ac.uk — Godrevy Point",
+   "url": "https://nora.nerc.ac.uk/id/eprint/6762/1/OR07018.pdf#page=20"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2714",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-572",
+  "name": "The upright sands of Whitecliff Bay",
+  "subject": "Geology",
+  "text": "Sand and clay usually settle in layers close to horizontal. At Whitecliff Bay some of those beds now stand almost on end. With the layers tipped upright, a journey along the shore takes you through deposits that once lay one above another.",
+  "lat": 50.66883,
+  "lon": -1.09786,
+  "source": {
+   "kind": "heritage",
+   "title": "cdn.dal.ca — Whitecliff Bay–Bembridge",
+   "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/faculty/science/earth-environmental-sciences/basinReservoirLab/Excursion_Wessex_Basin_2010.pdf#page=63"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 572",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1775",
+  "name": "The stone beneath Tenby’s streets",
+  "subject": "Geology",
+  "text": "Tenby owes the shape of its headland partly to the meeting of two very different rocks. Limestone built up in a Carboniferous sea. Later, great quantities of sand arrived and hardened into gritstone. The cliffs below the town expose parts of both landscapes.",
+  "lat": 51.6718,
+  "lon": -4.6978,
+  "source": {
+   "kind": "heritage",
+   "title": "www.coastalandgeotechnicalservices.com — Tenby Cliffs",
+   "url": "https://www.coastalandgeotechnicalservices.com/assets/docs/SOBC-Case_Study_7-Wales.19185703.pdf#page=13"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1775",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1556",
+  "name": "From coral to roots at Barns Ness",
+  "subject": "Geology",
+  "text": "The coast at Barns Ness preserves two clues that seem to contradict one another. Fossil corals tell of a sea, while roots mark soil where plants grew on land. Both belonged here, at different times as the shoreline moved across East Lothian.",
+  "lat": 55.99624,
+  "lon": -2.48655,
+  "source": {
+   "kind": "heritage",
+   "title": "www.scottishgeologytrust.org — Barns Ness Coast",
+   "url": "https://www.scottishgeologytrust.org/geology/51-best-places/barns-ness-dunbar-east-lothian/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1556",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1496",
+  "name": "The colour change at Oddicombe",
+  "subject": "Geology",
+  "text": "At Oddicombe Beach the cliffs change colour across a great fracture. On one side lie limestone and shale from the Devonian period. On the other are red rocks from the Permian. Movement along the fault brought rocks of very different ages side by side.",
+  "lat": 50.48442,
+  "lon": -3.51309,
+  "source": {
+   "kind": "heritage",
+   "title": "www.wessexcoastgeology.soton.ac.uk — Oddicombe Beach",
+   "url": "https://www.wessexcoastgeology.soton.ac.uk/Torquay.htm"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1496",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2794",
+  "name": "The oysters of Staffin Bay",
+  "subject": "Geology",
+  "text": "The dinosaurs of Skye shared their island’s history with a quieter cast of characters. Beds at Staffin Bay contain the curved shells of Jurassic oysters. Other layers are rich in the pointed internal skeletons of belemnites, distant relatives of the squid.",
+  "lat": 57.63762,
+  "lon": -6.23481,
+  "source": {
+   "kind": "heritage",
+   "title": "files01.core.ac.uk — Staffin Bay, Isle of Skye",
+   "url": "https://files01.core.ac.uk/download/18591642.pdf#page=12"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2794",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1241",
+  "name": "The unexpected guests at Joint Mitnor",
+  "subject": "Geology",
+  "text": "Imagine a Devon landscape with elephants, bison and hippos. Remains of all three have been found inside Joint Mitnor Cave at Buckfastleigh. The limestone sheltered a collection of bones that helps bring back the animals of a warm interval between glaciations.",
+  "lat": 50.48527,
+  "lon": -3.77109,
+  "source": {
+   "kind": "heritage",
+   "title": "pengellytrust.org — Joint Mitnor Cave",
+   "url": "https://pengellytrust.org/wp-content/uploads/2025/04/NL-136-2022.pdf#page=26"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1241",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-204",
+  "name": "The day the ground moved at Hooken",
+  "subject": "Geology",
+  "text": "In 1790 a great section of the Devon coast slipped towards the sea at Hooken. The fall left a jumble of chalk pinnacles and hollows below the main cliff. Dense vegetation has since grown among the broken blocks, turning the wreckage into a sheltered habitat.",
+  "lat": 50.68761,
+  "lon": -3.1204,
+  "source": {
+   "kind": "heritage",
+   "title": "www.southwestcoastpath.org.uk — Hooken Cliff",
+   "url": "https://www.southwestcoastpath.org.uk/walksdb/12/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 204",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-29",
+  "name": "The repeating seabed at Lavernock",
+  "subject": "Geology",
+  "text": "The cliffs at Lavernock Point have a rhythm. Fine mud settled in quiet water, then coarser silt or sand arrived as conditions changed. In places erosion sliced off the top of a layer before the next cycle began, leaving gaps in the record.",
+  "lat": 51.40185,
+  "lon": -3.18809,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Lavernock to St Mary`s Well Bay",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c4.pdf#page=14"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 29",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-574",
+  "name": "The long study of Alum Bay",
+  "subject": "Geology",
+  "text": "The coloured sands made Alum Bay famous, but geologists have been reading the layers here since the early nineteenth century. The sequence extends from loose sand into beds of limestone. Each change in material marks a change in the conditions that shaped this end of the Isle of Wight.",
+  "lat": 50.66523,
+  "lon": -1.57052,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Alum Bay (and Totland Bay)",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c5.pdf#page=26"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 574",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
  }
 ]
