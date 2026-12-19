@@ -13510,5 +13510,2025 @@
     "url": "https://www.habitas.org.uk/escr/selected.asp"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-1941",
+  "name": "The flints that stood out at Dunbridge",
+  "subject": "Geology",
+  "text": "Among the countless stones dug from the gravels of the River Test, some bear the marks of careful workmanship. Dunbridge has yielded a remarkable collection of handaxes. Their makers shaped the edges by striking off one flake of flint after another.",
+  "lat": 51.03025,
+  "lon": -1.55004,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — Dunbridge Pit",
+   "url": "https://historicengland.org.uk/research/results/reports/6040/DunbridgeHampshire_OpticalStimulatedLuminescenceDatingofPleiistoceneFluvialSandandGravelDeposits#page=6"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1941",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1508",
+  "name": "The desert at Locharbriggs",
+  "subject": "Geology",
+  "text": "Imagine a handful of sand in which almost every grain is the same size. Wind is an excellent sorting machine. It built dunes near what’s now Dumfries, and the closely matched grains survive in the red sandstone at Locharbriggs.",
+  "lat": 55.11353,
+  "lon": -3.58415,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Locharbriggs North Quarry",
+   "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=LCH"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1508",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2523",
+  "name": "A two-kilometre window into Horbling Fen",
+  "subject": "Geology",
+  "text": "Cleaning out a drain gave researchers an unusual opportunity at Horbling Fen. They recorded the exposed ground along two kilometres of ditch. Following the buried layers sideways let them see how the fen changed from place to place, something a single hole could easily miss.",
+  "lat": 52.9032,
+  "lon": -0.28496,
+  "source": {
+   "kind": "heritage",
+   "title": "prehistoriclincs.org — Horbling Fen",
+   "url": "https://prehistoriclincs.org/surveys/dyke-survey/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2523",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1539",
+  "name": "The Jurassic cutting at Corsham",
+  "subject": "Geology",
+  "text": "A railway engineer and a geologist see rather different journeys here. The cutting at Corsham takes the line through beds of Jurassic limestone, including a local stone called Corsham Down Stone. The excavation revealed exactly where it sits among its neighbours.",
+  "lat": 51.42389,
+  "lon": -2.19771,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Corsham Railway Cutting",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=18"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1539",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-198",
+  "name": "The motorway through a vanished sea at Aston Rowant",
+  "subject": "Geology",
+  "text": "It takes only seconds to pass through the great chalk cutting on the M40 at Aston Rowant. Its walls span an extraordinary stretch of time. The white rock accumulated on a seabed, much of it from the microscopic plates of marine plankton.",
+  "lat": 51.66302,
+  "lon": -0.94813,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Aston Rowant Cutting",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-198.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 198",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-862",
+  "name": "The wartime search for Knoydart mica",
+  "subject": "Geology",
+  "text": "During the Second World War geologists assessed this remote part of Knoydart for a mineral that comes in books. A book of mica is a stack of crystals that splits into thin sheets. Some found here were remarkably clear.",
+  "lat": 57.0038,
+  "lon": -5.62852,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Knoydart Mica Mine",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c8.pdf#page=39"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 862",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1916",
+  "name": "The schoolboy and the elephants of Welton le Wold",
+  "subject": "Geology",
+  "text": "Christopher Alabaster was still at school when he and Professor Alan Straw collected an extraordinary mixture of finds at Welton le Wold. Along with three stone handaxes they recovered remains of elephant, horse and red deer from this Lincolnshire gravel pit.",
+  "lat": 53.3773,
+  "lon": -0.07053,
+  "source": {
+   "kind": "heritage",
+   "title": "www.archaeologydataservice.ac.uk — Welton le Wold",
+   "url": "https://www.archaeologydataservice.ac.uk/archives/view/weltonlewold_eh_2011/index.cfm"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1916",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-453",
+  "name": "The Thames that missed Henley",
+  "subject": "Geology",
+  "text": "The gravel at Highlands Farm lies some way from the modern Thames. Yet the river helped put it there. It follows an abandoned route through the hills, a stretch of the Thames that would look decidedly unfamiliar on a boat trip today.",
+  "lat": 51.52617,
+  "lon": -0.92823,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Highlands Farm Pit",
+   "url": "https://data.jncc.gov.uk/data/9a0272b3-e7c2-4157-90a3-6fadeda5ea64/gcr-v7-quaternary-of-the-thames-c3.pdf#page=65"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 453",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-262",
+  "name": "The travelling stone of Ham Hill",
+  "subject": "Geology",
+  "text": "In medieval Somerset a block of golden Hamstone could make a journey by land and water. Horse and cart took stone from Ham Hill towards the River Parrett. Boats carried it onwards to Taunton, spreading the colour of this hill through distant streets.",
+  "lat": 50.94604,
+  "lon": -2.73942,
+  "source": {
+   "kind": "heritage",
+   "title": "www.bgs.ac.uk — Ham Hill",
+   "url": "https://www.bgs.ac.uk/discovering-geology/maps-and-resources/office-geology/ham-hill-somerset/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 262",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1397",
+  "name": "The sea beneath Woodchester Park",
+  "subject": "Geology",
+  "text": "Long before the lakes of Woodchester Park, a sea covered this corner of the Cotswolds. The limestone exposed around the farm holds a varied collection of marine life. The creatures buried in that fine sediment lived in the middle of the Jurassic period.",
+  "lat": 51.70696,
+  "lon": -2.27564,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Woodchester Park Farm",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=37"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1397",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2091",
+  "name": "The flower bed of Salthill",
+  "subject": "Geology",
+  "text": "A sea lily sounds like a plant. It’s actually an animal related to starfish. At Salthill near Clitheroe, fragments of these creatures make up much of the limestone. Their stalks broke apart into little discs that once fitted together like a string of beads.",
+  "lat": 53.87948,
+  "lon": -2.36732,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Salthill and Bellman Park Quarries",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c6.pdf#page=17"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2091",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3289",
+  "name": "The rocks behind Ardbeg’s water",
+  "subject": "Geology",
+  "text": "On Islay even neighbouring whisky makers can start with quite different water. At Ardbeg the supply flows over quartz-rich rock and stays soft. Elsewhere on the island, springs rising through dolomite pick up dissolved minerals that make the water hard.",
+  "lat": 55.64098,
+  "lon": -6.10552,
+  "source": {
+   "kind": "heritage",
+   "title": "www.geolsoc.org.uk — Ardbeg, Islay",
+   "url": "https://www.geolsoc.org.uk/~/media/shared/documents/geoscientist/2019/July%202019/Feature%201_JULY2019.pdf?la=en#page=4"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3289",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1914",
+  "name": "Two landscapes beneath Tadcaster",
+  "subject": "Geology",
+  "text": "The ground at Tadcaster tells of water in two very different climates. Limestone rich in magnesium lies beneath this part of Yorkshire. Above the ancient bedrock are much younger deposits, including sediment that settled in lakes when ice occupied the Vale of York.",
+  "lat": 53.88124,
+  "lon": -1.24012,
+  "source": {
+   "kind": "heritage",
+   "title": "nora.nerc.ac.uk — Tadcaster",
+   "url": "https://nora.nerc.ac.uk/509513/1/CR06256N.pdf#page=10"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1914",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-199",
+  "name": "The missing pages at Chinnor",
+  "subject": "Geology",
+  "text": "How do you recognise a layer of chalk that’s hidden from view? At Chinnor geologists used fossils and comparisons with other chalk pits to fill gaps in the sequence. The same creatures turning up elsewhere help put apparently identical white rocks in order.",
+  "lat": 51.68875,
+  "lon": -0.90993,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Chinnor Chalk Pit",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-199.pdf#page=5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 199",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-780",
+  "name": "The empty valley of Rake Bottom",
+  "subject": "Geology",
+  "text": "At Butser Hill a deep valley has a curious omission. Where’s the river? Water usually disappears into the chalk. One explanation for valleys like Rake Bottom takes us back to frozen ground, when meltwater could rush over the surface instead.",
+  "lat": 50.98178,
+  "lon": -0.98924,
+  "source": {
+   "kind": "heritage",
+   "title": "www.hantsfieldclub.org.uk — Rake Bottom",
+   "url": "https://www.hantsfieldclub.org.uk/publications/hampshirestudies/digital/1950s/vol21/Small.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 780",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2296",
+  "name": "The glacier’s load at Bawsey",
+  "subject": "Geology",
+  "text": "In parts of Bawsey a layer of debris left by ice reaches five metres thick. Inside that jumble are stones the glacier picked up along the way. Identifying where those stones began helps trace the direction ice travelled across west Norfolk.",
+  "lat": 52.74654,
+  "lon": 0.48823,
+  "source": {
+   "kind": "heritage",
+   "title": "www.west-norfolk.gov.uk — Bawsey",
+   "url": "https://www.west-norfolk.gov.uk/download/downloads/id/8960/f124_-_gtts_hra_report_october_2024.pdf#page=25"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2296",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1715",
+  "name": "The Avon above the railway at Hampton Rocks",
+  "subject": "Geology",
+  "text": "When the railway cut into Hampton Rocks it exposed gravel belonging to an older River Avon. The gravel sits on a terrace left behind as the river cut downwards. The railway cutting became one of the region’s earliest recorded Ice Age sites.",
+  "lat": 51.39845,
+  "lon": -2.31834,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Hampton Rocks Cutting",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c10.pdf#page=29"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1715",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2228",
+  "name": "The travelling bends of Strathglass",
+  "subject": "Geology",
+  "text": "The River Glass takes a leisurely route across the valley floor. Each bend has a faster outer edge where the current cuts into the bank. Gravel collects on the inside, and little by little the whole bend can shift across the grass.",
+  "lat": 57.38614,
+  "lon": -4.68756,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Strathglass",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=26"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2228",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1835",
+  "name": "The broken shells of Kelsey Hill",
+  "subject": "Geology",
+  "text": "Among the gravel at Kelsey Hill are fragments of shells with surprisingly sharp edges. That detail matters. A long journey rolling around with stones tends to round off corners. Even a broken shell can help test ideas about how these gravels arrived.",
+  "lat": 53.72154,
+  "lon": -0.12301,
+  "source": {
+   "kind": "heritage",
+   "title": "www.e-rara.ch — Kelsey Hill",
+   "url": "https://www.e-rara.ch/download/pdf/29110069.pdf#page=51"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1835",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1698",
+  "name": "The island of Greylake",
+  "subject": "Geology",
+  "text": "A slight rise in the Somerset Levels gave people in the Middle Stone Age somewhere to stand above the wet ground. At Greylake their traces turn up on an island of older sand and gravel. There’s a local word for such a rise, a burtle.",
+  "lat": 51.09884,
+  "lon": -2.88039,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — Greylake",
+   "url": "https://historicengland.org.uk/research/results/reports/8582/TheMesolithicofthewetlandanddrylandedgeintheSomersetLevels#page=52"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1698",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2218",
+  "name": "Two rivers in one at Allt Dubhaig",
+  "subject": "Geology",
+  "text": "In one stretch of the Allt Dubhaig, gravel bars almost divide the stream into a braid of channels. Elsewhere the water swings across the valley in wide bends. Both patterns belong to the same river, adjusting to changes in slope and the stones it carries.",
+  "lat": 56.83781,
+  "lon": -4.23823,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Allt Dubhaig",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=49"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2218",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3266",
+  "name": "The shifting flank of Ben Hee",
+  "subject": "Geology",
+  "text": "Maps give Ben Hee a summit height of eight hundred and seventy-three metres. Harder to capture on a map is the way part of the mountain has given way. A whole section of its rocky flank has shifted under its own weight.",
+  "lat": 58.26598,
+  "lon": -4.68399,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Ben Hee",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c2.pdf#page=74"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3266",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2322",
+  "name": "The trees beneath Hartlepool’s tides",
+  "subject": "Geology",
+  "text": "At low water on the Hartlepool shore, traces of an old forest sometimes emerge. Trees once had time to take root on ground the tide now covers. Imagine moving the coastline far enough out into Tees Bay to leave that woodland inland.",
+  "lat": 54.67633,
+  "lon": -1.19434,
+  "source": {
+   "kind": "heritage",
+   "title": "northeastfc.uk — Hartlepool",
+   "url": "https://northeastfc.uk/Teesworks/Planning/R-2021-0405-FFM/R-2021-0405-FFM-210512%2C%20EcIA%20for%20South%20Bank%20Site%20Remediation_INCA_RevA%20Final.PDF#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2322",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2321",
+  "name": "The pollen count at Roos",
+  "subject": "Geology",
+  "text": "A pollen count usually tells you what’s in the air today. At the Bog near Roos in Holderness, researchers counted grains at different depths in the buried sediment. Each sample gave them a pollen count from a different moment in the past.",
+  "lat": 53.74136,
+  "lon": -0.06905,
+  "source": {
+   "kind": "heritage",
+   "title": "doi.pangaea.de — The Bog, Roos",
+   "url": "https://doi.pangaea.de/10.1594/PANGAEA.741196"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2321",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2492",
+  "name": "The sheets beside Turnberry lighthouse",
+  "subject": "Geology",
+  "text": "Between Turnberry lighthouse and Port Murray, geologists have counted as many as thirty sheets of a volcanic rock called andesite. Some are just two metres thick. Others reach twenty-five metres, enough to dwarf a row of houses.",
+  "lat": 55.32614,
+  "lon": -4.84433,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nature.scot — Turnberry Lighthouse to Port Murray",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1572/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2492",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1378",
+  "name": "The middle of the Lugar Sill",
+  "subject": "Geology",
+  "text": "A sill forms when molten rock forces its way sideways between older beds. Where the Glenmuir Water has cut into the Lugar Sill, the cliffs expose its middle. There’s a concentration here of unusually heavy rock packed with crystals of olivine.",
+  "lat": 55.4677,
+  "lon": -4.2153,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Lugar",
+   "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c5.pdf#page=25"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1378",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1708",
+  "name": "Mammoths on the line at Newton St Loe",
+  "subject": "Geology",
+  "text": "A thin band of gravel beside a railway can hold a surprisingly large animal. In 1870 a report from Newton St Loe recorded bones of mammoth and horse in old river deposits. Both once roamed the country just outside Bath.",
+  "lat": 51.39007,
+  "lon": -2.41026,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Newton St Loe",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c10.pdf#page=27"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1708",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3232",
+  "name": "The rebuilding of Bolton Fell Moss",
+  "subject": "Geology",
+  "text": "People once harvested peat commercially at Bolton Fell Moss. Restoring a bog starts with the water. Keeping the surface wet gives mosses a chance to grow again and slows the decay of their remains, the first step towards making fresh peat.",
+  "lat": 54.99285,
+  "lon": -2.77598,
+  "source": {
+   "kind": "heritage",
+   "title": "www.gov.uk — Bolton Fell Moss and Walton Moss",
+   "url": "https://www.gov.uk/government/publications/cumbrias-national-nature-reserves/cumbrias-national-nature-reserves"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3232",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2010",
+  "name": "The ice junction at Warren House Gill",
+  "subject": "Geology",
+  "text": "The Durham coast was a meeting place for ice arriving from several directions. At Warren House Gill the deposits have fuelled arguments about how far some of it travelled. A stone with a distinctive birthplace can redraw the route of an entire glacier.",
+  "lat": 54.77687,
+  "lon": -1.32293,
+  "source": {
+   "kind": "heritage",
+   "title": "nora.nerc.ac.uk — Warren House Gill",
+   "url": "https://nora.nerc.ac.uk/503564/1/Davies%20et%20al%202012%20%20QSR%20%20WHG.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2010",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1993",
+  "name": "The uneasy slopes above Gormire",
+  "subject": "Geology",
+  "text": "On a geological map of Gormire Lake, patches around the shore mark land that has slipped downhill. Imagine the slopes before those blocks shifted. The shape of the ground holding the lake today owes something to the movement of the hills around it.",
+  "lat": 54.24335,
+  "lon": -1.22581,
+  "source": {
+   "kind": "heritage",
+   "title": "era.ed.ac.uk — Gormire",
+   "url": "https://era.ed.ac.uk/server/api/core/bitstreams/19695f8e-373d-482a-b780-75340e6f0f06/content#page=68"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1993",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1219",
+  "name": "The granite lookalike at Loch Loyal",
+  "subject": "Geology",
+  "text": "The mountains near Loch Loyal contain a rock that could easily pass for granite. It’s called syenite. Both grew large crystals as molten rock cooled underground, but syenite has very little of the quartz that usually glitters among the crystals in granite.",
+  "lat": 58.40181,
+  "lon": -4.45296,
+  "source": {
+   "kind": "heritage",
+   "title": "link.springer.com — Loch Loyal Syenite Complex",
+   "url": "https://link.springer.com/article/10.1007/s00410-013-0916-z"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1219",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3206",
+  "name": "The iron beneath Mwyndy",
+  "subject": "Geology",
+  "text": "South Wales is famous for coal. At Mwyndy another ingredient of the iron industry lay in the ground. Miners worked iron ore here, bringing up the material that furnaces could turn into metal using fuel from the surrounding coalfield.",
+  "lat": 51.52584,
+  "lon": -3.36285,
+  "source": {
+   "kind": "heritage",
+   "title": "www.carneysweeney.co.uk — Mwyndy Mine",
+   "url": "https://www.carneysweeney.co.uk/cmsUploads/consultations/files/Site_Investigation_Rpt_Part4.pdf#page=29"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3206",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2892",
+  "name": "Dating a change in the woods at Scaleby Moss",
+  "subject": "Geology",
+  "text": "In 1957 researchers reported radiocarbon dates for two samples from Scaleby Moss near Carlisle. They were trying to date a change in the pollen buried in the peat. Suddenly a shift in the local vegetation had a place on a calendar.",
+  "lat": 54.96331,
+  "lon": -2.89099,
+  "source": {
+   "kind": "heritage",
+   "title": "era.ed.ac.uk — Scaleby Moss",
+   "url": "https://era.ed.ac.uk/server/api/core/bitstreams/7ee9f062-07af-4aee-b3ca-47c7b86169c4/content#page=46"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2892",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-381",
+  "name": "The abandoned beach at Rhu Point",
+  "subject": "Geology",
+  "text": "The shore at Rhu Point has an older companion above it. Waves once laid down beach material at a higher level against the land. As Scotland recovered from the weight of glacier ice, the balance between land and sea shifted.",
+  "lat": 56.01875,
+  "lon": -4.78594,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Rhu Point",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-381.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 381",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1891",
+  "name": "The drains of a disappearing ice sheet at Struie",
+  "subject": "Geology",
+  "text": "The channels at Struie carried water away from a melting ice sheet. Imagine trying to draw their catchment on a modern map. One of the barriers that helped steer the streams was made of ice, and that part of the landscape has vanished.",
+  "lat": 57.78048,
+  "lon": -4.23405,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Struie Channels",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1891.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1891",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2026",
+  "name": "The hills behind Budle Bay",
+  "subject": "Geology",
+  "text": "A line of gravel hills runs inland from Budle Bay towards Preston in Northumberland. The Bradford Kames preserve sediment washed into gaps around wasting glacier ice. As the ice disappeared, the loose material settled into the hummocks we see today.",
+  "lat": 55.58183,
+  "lon": -1.74379,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Bradford Kames",
+   "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c5.pdf#page=75"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2026",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-449",
+  "name": "The compass in Westmill gravel",
+  "subject": "Geology",
+  "text": "At Westmill near Ware, a jumble of stones left by ice has a preferred direction. Measure how lots of the longer pieces lie and a pattern emerges. The glacier that arranged them appears to have come across Hertfordshire from the north-east.",
+  "lat": 51.8251,
+  "lon": -0.0505,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Westmill Quarry",
+   "url": "https://data.jncc.gov.uk/data/9a0272b3-e7c2-4157-90a3-6fadeda5ea64/gcr-v7-quaternary-of-the-thames-c3.pdf#page=44"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 449",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1386",
+  "name": "Inside the Heads of Ayr",
+  "subject": "Geology",
+  "text": "Imagine the Heads of Ayr with the missing rock put back. High above the present cliffs would have been the surface of a volcano. Erosion has cut so far down that the coast now runs through the vent that fed it.",
+  "lat": 55.42875,
+  "lon": -4.72051,
+  "source": {
+   "kind": "heritage",
+   "title": "geologyglasgow.org.uk — Heads of Ayr",
+   "url": "https://geologyglasgow.org.uk/sites/heads-of-ayr/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1386",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2490",
+  "name": "The widening vein at Fallowfield",
+  "subject": "Geology",
+  "text": "The miners at Fallowfield followed a vein about as wide as a two-lane road. In places it opened out to twice that width. Most of the filling was a heavy mineral called witherite, with smaller amounts of lead ore tucked among it.",
+  "lat": 55.00158,
+  "lon": -2.1008,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Fallowfield Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c3.pdf#page=37"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2490",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2595",
+  "name": "The pink stone that fell apart at Croft",
+  "subject": "Geology",
+  "text": "At Croft Quarry in Leicestershire, changes to the minerals inside the rock gave it a distinctive pink colour. Where the process went furthest, the solid rock actually crumbled. The quarry workers had a name for the resulting loose material. They called it rammel.",
+  "lat": 52.56349,
+  "lon": -1.24833,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Croft Quarry",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c5.pdf#page=7"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2595",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1147",
+  "name": "The line of volcanoes in the Campsies",
+  "subject": "Geology",
+  "text": "On the north side of the Campsie Fells, volcanic vents line up one after another. Imagine molten rock finding a weakness in the crust and breaking through at several points along it. The row of ancient openings traces that weakness across the hills.",
+  "lat": 56.01343,
+  "lon": -4.35074,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Campsie Fells",
+   "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c2.pdf#page=57"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1147",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2498",
+  "name": "The rock named after Kentallen",
+  "subject": "Geology",
+  "text": "The little settlement of Kentallen gave geologists a word they could use anywhere in the world. Kentallenite is a dark rock studded with crystals of olivine. The original Scottish example has an unusual combination of ingredients, rich in both magnesium and potassium.",
+  "lat": 56.67095,
+  "lon": -5.24535,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Kentallen",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2498.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2498",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-810",
+  "name": "The footprints at Masonshaugh",
+  "subject": "Geology",
+  "text": "A reptile crossing soft sand near what’s now Hopeman left impressions that survived for over two hundred and fifty million years. The sandstone at Masonshaugh Quarry preserved the footprints. Even without a single bone, the spacing of prints records the length of a stride.",
+  "lat": 57.70448,
+  "lon": -3.47244,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Masonshaugh Quarry",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c3.pdf#page=14"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 810",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-987",
+  "name": "The gliders of Cromhall",
+  "subject": "Geology",
+  "text": "The most unexpected travellers in the fossil collection at Cromhall Quarry could glide through the air. Their remains ended up in ancient cave fillings alongside more than twenty kinds of small reptile. A hole in the ground preserved evidence of life above the treetops.",
+  "lat": 51.62289,
+  "lon": -2.42825,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Slickstones (Cromhall) Quarry",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c4.pdf#page=51"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 987",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1375",
+  "name": "The plugged vents of North Berwick",
+  "subject": "Geology",
+  "text": "Several rocky landmarks on the coast east of North Berwick began inside volcanoes. Molten rock hardened in the openings that once carried it towards the surface. As the surrounding material wore away, the tough fillings emerged as prominent features of the shore.",
+  "lat": 56.06283,
+  "lon": -2.81019,
+  "source": {
+   "kind": "heritage",
+   "title": "edinburghgeolsoc.org — North Berwick Coast",
+   "url": "https://edinburghgeolsoc.org/edinburghs-geology/edinburghs-geology-sites/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1375",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2425",
+  "name": "Two metals beside Loch Tay",
+  "subject": "Geology",
+  "text": "At Tomnadashan, mineral-rich fluids left copper in the rocks above Loch Tay. Nearby at Corrie Buie the veins are known for lead. Comparing the sulphur compounds in the two deposits helps geologists reconstruct the chemistry of fluids that once moved beneath this hillside.",
+  "lat": 56.51444,
+  "lon": -4.1281,
+  "source": {
+   "kind": "heritage",
+   "title": "www.cambridge.org — Tomnadashan Mine",
+   "url": "https://www.cambridge.org/core/journals/mineralogical-magazine/article/abs/sulphide-mineralogy-of-the-tomnadashan-copper-deposit-and-the-corrie-buie-lead-veins-south-loch-tayside-scotland/3666D45C7A56C06B92E82E04520DF9B5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2425",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2474",
+  "name": "Why Smallcleugh miners went sideways",
+  "subject": "Geology",
+  "text": "A miner following a steep vein beneath the North Pennines might suddenly find the ore spreading sideways along a bed of limestone. These broad deposits became known as flats. At Smallcleugh the workings follow the shape of that underground change of direction.",
+  "lat": 54.7828,
+  "lon": -2.33193,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Small Cleugh Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c3.pdf#page=13"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2474",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-856",
+  "name": "The stems that put Pettycur on the map",
+  "subject": "Geology",
+  "text": "A fossil plant can acquire a scientific name from just one part of its body. At Pettycur on the Fife shore, the star specimens are stems. This is the reference locality for a plant called Heterangium, known in extraordinary detail from those remains.",
+  "lat": 56.06337,
+  "lon": -3.18762,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Pettycur",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c5.pdf#page=45"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 856",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1653",
+  "name": "The mountain opened from above at Parys",
+  "subject": "Geology",
+  "text": "On Anglesey a huge hollow interrupts the skyline of Parys Mountain. The Great Opencast shows what happens when miners follow copper ore downwards from daylight. The shape of the excavation gives an idea of how much of the mountain left in pieces.",
+  "lat": 53.38699,
+  "lon": -4.34188,
+  "source": {
+   "kind": "heritage",
+   "title": "www.visitanglesey.co.uk — Great Opencast, Parys Mountain",
+   "url": "https://www.visitanglesey.co.uk/en-gb/explore/landscape/parys-mountain"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1653",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Great Opencast, Parys Mountain",
+    "url": "https://www.angleseymining.co.uk/wp-content/uploads/2024/10/ESIA-Scoping-rev-4-Appendices-FINAL.pdf#page=191"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-811",
+  "name": "A shower of rain at Grinshill",
+  "subject": "Geology",
+  "text": "In 1840 a description of the rocks at Grinshill in Shropshire included footprints, ripples and the marks of raindrops. Think how quickly a shower can erase a footprint. Here even the fleeting dents made by falling rain survived in the stone.",
+  "lat": 52.8101,
+  "lon": -2.70538,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Grinshill Quarries",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c4.pdf#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 811",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-22",
+  "name": "A seam of coal near Carsaig Bay",
+  "subject": "Geology",
+  "text": "East of Carsaig Bay on Mull, geologists recorded a seam of coal just three inches thick between volcanic rocks. That little black line represents an interval when plants grew and their remains accumulated before another flood of lava covered the ground.",
+  "lat": 56.32552,
+  "lon": -5.99107,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Carsaig Bay",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/B01951.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 22",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1376",
+  "name": "The hill that pushed upwards at Traprain",
+  "subject": "Geology",
+  "text": "Imagine sliding a pump beneath a pile of blankets and inflating a cushion. At Traprain Law molten rock forced its way between layers underground and lifted the roof above it. The solidified mass now stands out across the fields of East Lothian.",
+  "lat": 55.96303,
+  "lon": -2.67194,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nature.scot — Traprain Law",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1560/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1376",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3258",
+  "name": "Naming a footprint at Clashach",
+  "subject": "Geology",
+  "text": "At Clashach Quarry in Moray, researchers have sorted reptile tracks into four named forms. The names describe the prints themselves. That distinction matters because a footprint can have a recognisable shape long before anyone finds the skeleton of the animal that made it.",
+  "lat": 57.7151,
+  "lon": -3.40741,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Clashach Quarry",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c2.pdf#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3258",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1681",
+  "name": "The charcoal in Chudleigh’s caves",
+  "subject": "Geology",
+  "text": "A cave floor can preserve a jumble of visitors. At Chudleigh in Devon the finds include animal bones and pieces of charcoal. The problem for an excavator is working out which arrived together and which were carried in much later through the same opening.",
+  "lat": 50.59741,
+  "lon": -3.60432,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Chudleigh Caves",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c5.pdf#page=19"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1681",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-989",
+  "name": "The dinosaur in the cracks at Tytherington",
+  "subject": "Geology",
+  "text": "At Tytherington Quarry the most interesting fossils came from cracks in the rock. Those gaps filled with sediment towards the end of the Triassic period. Among the bones buried inside were many belonging to Thecodontosaurus, the creature nicknamed the Bristol dinosaur.",
+  "lat": 51.59748,
+  "lon": -2.48864,
+  "source": {
+   "kind": "heritage",
+   "title": "www.sciencedirect.com — Tytherington Quarry",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0016787812000375"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 989",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1156",
+  "name": "A land giant in the clay at Ely",
+  "subject": "Geology",
+  "text": "The clay at Roswell Pits near Ely settled beneath a Jurassic sea. Yet among the reptile finds are several limb bones of a sauropod, one of the great long-necked dinosaurs. Somehow the remains of a land animal made their way out to sea.",
+  "lat": 52.401,
+  "lon": 0.27762,
+  "source": {
+   "kind": "heritage",
+   "title": "memoriesofelypitsandmeadows.com — Roswell Pits, Ely",
+   "url": "https://memoriesofelypitsandmeadows.com/documents/RoswellPits.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1156",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-365",
+  "name": "The layered gardens of Oxroad Bay",
+  "subject": "Geology",
+  "text": "The fossil plants at Oxroad Bay in East Lothian occur mainly on a handful of separate rock surfaces. Keep each collection apart and you can compare the vegetation of successive landscapes. Mix them up and you might invent a garden that never grew together.",
+  "lat": 56.05482,
+  "lon": -2.64464,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Oxroad Bay",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c5.pdf#page=25"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 365",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-822",
+  "name": "The reptile collection of Coten End",
+  "subject": "Geology",
+  "text": "A quarry on the edge of Warwick collected a remarkable cast of reptiles from the middle of the Triassic period. The variety is what makes Coten End special. Taken together the bones reveal a whole community from a time before dinosaurs dominated the land.",
+  "lat": 52.28732,
+  "lon": -1.57554,
+  "source": {
+   "kind": "heritage",
+   "title": "planning.warwickshire.gov.uk — Coten End Quarry, Warwick",
+   "url": "https://planning.warwickshire.gov.uk/swiftlg/MediaTemp/8222-22877.pdf#page=16"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 822",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-817",
+  "name": "The last Permian reptiles at Cutties Hillock",
+  "subject": "Geology",
+  "text": "A quarry near Elgin preserves reptiles from very close to the end of the Permian period. Their position in time makes Cutties Hillock particularly valuable. They give us a glimpse of life just before the greatest mass extinction in Earth’s history.",
+  "lat": 57.65714,
+  "lon": -3.36829,
+  "source": {
+   "kind": "heritage",
+   "title": "www.forestry.gov.scot — Cutties Hillock",
+   "url": "https://www.forestry.gov.scot/sites/default/files/pub-documents/Quarrelwood-management-plan.pdf#page=94"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 817",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2769",
+  "name": "The lid on Titterstone Clee",
+  "subject": "Geology",
+  "text": "Molten rock once slipped sideways between beds beneath Titterstone Clee Hill. It cooled into a hard sheet called a sill. As softer rocks wore away, that tough layer of dolerite helped protect the high ground and eventually attracted quarry workers.",
+  "lat": 52.38098,
+  "lon": -2.59568,
+  "source": {
+   "kind": "heritage",
+   "title": "readinggeology.org.uk — Clee Hill Quarries",
+   "url": "https://readinggeology.org.uk/docs/reports/RP201705%20Ludlow.pdf?v=0b3251c6f0a53f35501b36fe8385e000#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2769",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-689",
+  "name": "The broken line across Chaipaval",
+  "subject": "Geology",
+  "text": "A ridge of coarse crystalline rock runs diagonally across the lower slopes of Chaipaval on Harris. Follow its line on a map and it jumps sideways in places. Those offsets help geologists measure movement on fractures that cut through the ridge.",
+  "lat": 57.81957,
+  "lon": -7.08216,
+  "source": {
+   "kind": "heritage",
+   "title": "nora.nerc.ac.uk — Chaipaval Pegmatite",
+   "url": "https://nora.nerc.ac.uk/id/eprint/513802/1/1-s2.0-S0301926816301930-main.pdf#page=8"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 689",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-287",
+  "name": "The eruptions above Derwentwater",
+  "subject": "Geology",
+  "text": "The face of Falcon Crag above Derwentwater has two kinds of volcanic history stacked together. Sheets of lava alternate with beds made of broken volcanic material. Between them they record both the flow of molten rock and the scattering of fragments across the landscape.",
+  "lat": 54.57581,
+  "lon": -3.12694,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Falcon Crag",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-287.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 287",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1674",
+  "name": "The baked fringe of Tater-du",
+  "subject": "Geology",
+  "text": "When the Land’s End granite was still molten, its heat changed the rocks all around it. A small piece of that heated fringe survives at Tater-du. The dark cliffs and shore platforms mark the outer edge of an enormous underground oven.",
+  "lat": 50.05329,
+  "lon": -5.57697,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Tater-du",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c4.pdf#page=28"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1674",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1242",
+  "name": "The crowded bone bed at Telham",
+  "subject": "Geology",
+  "text": "Black Horse Quarry near Telham yielded a remarkable fossil collection. A single deposit called the Telham Bone Bed has yielded crocodile relatives, flying reptiles, dinosaurs and even a plesiosaur. Few patches of Sussex bring together such different ways of getting around.",
+  "lat": 50.90061,
+  "lon": 0.5151,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Black Horse Quarry, Telham",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c8.pdf#page=15"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1242",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-291",
+  "name": "The volcanic stack at Eycott Hill",
+  "subject": "Geology",
+  "text": "Eycott Hill preserves a whole succession of ancient eruptions in the northern Lake District. Geologists can follow the volcanic rocks from bottom to top, counting lava flows and examining the layers of loose fragments that gathered on each surface before it was buried.",
+  "lat": 54.65729,
+  "lon": -2.95248,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Eycott Hill",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-291.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 291",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-912",
+  "name": "The little mammals of Kirtlington",
+  "subject": "Geology",
+  "text": "While dinosaurs occupied Jurassic Oxfordshire, much smaller animals were getting on with life under their feet. A layer at Kirtlington is so well known for their remains that it’s called the Mammal Bed. Even a tiny tooth can distinguish one species from another.",
+  "lat": 51.87593,
+  "lon": -1.28309,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Kirtlington",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c6.pdf#page=37"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 912",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-494",
+  "name": "The disappearing water of Birkwith",
+  "subject": "Geology",
+  "text": "On a map it’s a short hop from the sinking streams around Red Moss Pot to the water emerging at Birkwith Cave. Underground the picture is much more complicated. Explorers have mapped over four and a half kilometres of passages in the system.",
+  "lat": 54.18525,
+  "lon": -2.298,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Birkwith Caves",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c2.pdf#page=41"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 494",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2472",
+  "name": "The cream-coloured treasure of Settlingstones",
+  "subject": "Geology",
+  "text": "Some loads brought out of Settlingstones Mine contained more than three quarters of a single mineral. The white or pale cream crystals were witherite, a compound of barium. Few mines could boast such a rich concentration of this unusual material.",
+  "lat": 55.01397,
+  "lon": -2.23688,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Settlingstones Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c3.pdf#page=33"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2472",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1721",
+  "name": "The magnetic mineral of Benallt",
+  "subject": "Geology",
+  "text": "In 1944 researchers reported an unusual mineral from Benallt manganese mine on the Llŷn peninsula. Called jacobsite, it combines manganese and iron with oxygen. One way to pick it out from neighbouring dark minerals is to see how it responds to a magnet.",
+  "lat": 52.80769,
+  "lon": -4.65337,
+  "source": {
+   "kind": "heritage",
+   "title": "museum.wales — Benallt Mine",
+   "url": "https://museum.wales/mineralogy-of-wales/database/?mineral=290&name=Jacobsite"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1721",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-677",
+  "name": "The uranium vein at South Terras",
+  "subject": "Geology",
+  "text": "Cornwall’s mining story takes an unexpected turn at South Terras. The miners here followed a vein carrying uranium. Long before nuclear power stations appeared, compounds of this heavy metal were valued for the yellowish green colour they could give to glass.",
+  "lat": 50.33384,
+  "lon": -4.90512,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — South Terras Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=79"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 677",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://api.pageplace.de/preview/DT0400.9781108566322_A35076730/preview-9781108566322_A35076730.pdf#page=71"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1107",
+  "name": "The shark inside a stone at Wardie",
+  "subject": "Geology",
+  "text": "A little rounded lump of rock on Edinburgh’s northern shore turned out to have a shark inside. Minerals had hardened around its remains in the ancient mud. Split into two halves, the nodule preserved an extraordinary record of a Carboniferous swimmer.",
+  "lat": 55.98133,
+  "lon": -3.21556,
+  "source": {
+   "kind": "heritage",
+   "title": "www.geocurator.org — Wardie Shore",
+   "url": "https://www.geocurator.org/images/resources/geocurator/vol10/geocurator_10_4.pdf#page=31"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1107",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Wardie Shore",
+    "url": "https://edinburghgeolsoc.org/eg_pdfs/issue21_full.pdf#page=7"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-741",
+  "name": "The stripes at Kennack Sands",
+  "subject": "Geology",
+  "text": "The dark and light bands in the rocks at Kennack Sands have quite different ingredients. The dark parts are richer in iron and magnesium, while the pale bands contain more silica. Across a single Cornish beach the two twist together in intricate patterns.",
+  "lat": 50.00595,
+  "lon": -5.16306,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Kennack Sands",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c3.pdf#page=16"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 741",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-78",
+  "name": "The meeting of magmas on Marsco",
+  "subject": "Geology",
+  "text": "On Skye’s Marsco, two batches of molten rock with different ingredients came together underground. The mixture hardened in a narrow, curving fracture. Geologists named one of the resulting rocks marscoite after the mountain that helped them unravel the encounter.",
+  "lat": 57.24986,
+  "lon": -6.13209,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Marsco",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-78.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 78",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1689",
+  "name": "The volcanic rubble beneath Brent Tor",
+  "subject": "Geology",
+  "text": "Near the little church on Brent Tor lie fragments of red, bubbly lava. Gas left the holes, and iron reacting with oxygen gave the fragments their rusty colour. Under the church is a pile of debris from a time when Devon had active volcanoes.",
+  "lat": 50.6037,
+  "lon": -4.16134,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Brent Tor",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c4.pdf#page=53"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1689",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2594",
+  "name": "The heavyweight trade at Huglith",
+  "subject": "Geology",
+  "text": "Between 1910 and 1945, Huglith Mine produced nearly three hundred thousand tons of barytes. The pale mineral feels surprisingly heavy in the hand. For a time this corner of Shropshire was one of the most important sources of it in Britain.",
+  "lat": 52.60936,
+  "lon": -2.87937,
+  "source": {
+   "kind": "heritage",
+   "title": "shropshirearchaeologyhistory.org — Huglith Mine",
+   "url": "https://shropshirearchaeologyhistory.org/wp-content/uploads/2019/09/shropshire-transactions-vol.-79_sm.pdf#page=164"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2594",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-696",
+  "name": "The colours of Hagdale on Unst",
+  "subject": "Geology",
+  "text": "A dark ore quarried on Unst helped put colour into paints and dyes. The quarry beside Hagdale Horse Mill opened in the eighteen thirties for chromite. The chromium it contained could be turned into pigments far brighter than the original rock.",
+  "lat": 60.76921,
+  "lon": -0.82613,
+  "source": {
+   "kind": "heritage",
+   "title": "www.shetland.org — Hagdale Chromite Quarry",
+   "url": "https://www.shetland.org/geopark/geology/rocks-minerals/rocks-as-resources/hagdale-horse-mill"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 696",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-988",
+  "name": "The Bristol dinosaur on Durdham Down",
+  "subject": "Geology",
+  "text": "The bones that made Bristol famous among dinosaur researchers came from Durdham Down. The animal was named Thecodontosaurus, a reference to teeth set in sockets. Its much later relatives included some of the longest and heaviest creatures ever to walk on land.",
+  "lat": 51.47009,
+  "lon": -2.61685,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Durdham Down",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c4.pdf#page=57"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 988",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1316",
+  "name": "The hyenas of Ffynnon Beuno",
+  "subject": "Geology",
+  "text": "On a Welsh hillside, two cave mouths open just a few metres apart. Finds from the lower cave at Ffynnon Beuno include spotted hyena teeth and gnawed deer bones. The marks left by a meal can survive almost as well as the teeth that made them.",
+  "lat": 53.24117,
+  "lon": -3.37178,
+  "source": {
+   "kind": "heritage",
+   "title": "pure.manchester.ac.uk — Cae Gwyn and Ffynnon Beuno Caves",
+   "url": "https://pure.manchester.ac.uk/ws/files/213185521/FULL_TEXT.PDF#page=166"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1316",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-161",
+  "name": "The dinosaur coast at Scalby Ness",
+  "subject": "Geology",
+  "text": "The cliffs around Scalby Ness preserve the channels of ancient rivers filled with sand. Between the sandstones are beds of finer mud and silt. In this stretch of Yorkshire rock, an occasional dinosaur footprint records an animal crossing the soft ground.",
+  "lat": 54.30542,
+  "lon": -0.40702,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Scalby Ness",
+   "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=LNAB"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 161",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2144",
+  "name": "The black crystals of Roche Rock",
+  "subject": "Geology",
+  "text": "The jagged outline of Roche Rock rises from the Cornish countryside like a ruined fortress. Much of the crag is made from just two minerals. Pale quartz contrasts with a black variety of tourmaline known as schorl, giving the rock its striking mottled appearance.",
+  "lat": 50.40235,
+  "lon": -4.82628,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Roche Rock",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c5.pdf#page=53"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2144",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1037",
+  "name": "A passenger from the mantle at Calton Hill",
+  "subject": "Geology",
+  "text": "A small hill east of Buxton contains pieces of the Earth’s mantle. They hitched a ride upwards in rising magma. One study put their starting depth at around forty-five kilometres, further straight down than the distance from Buxton to Manchester.",
+  "lat": 53.24084,
+  "lon": -1.8224,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Calton Hill",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c4.pdf#page=19"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1037",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Further reading",
+    "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c7.pdf#page=18"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2762",
+  "name": "Two journeys for molten rock at Water Swallows",
+  "subject": "Geology",
+  "text": "North of Buxton one batch of molten rock spread out as lava. Later another found a route underground, squeezing along the join between limestone and the earlier flow. The buried sheet it left behind is called the Waterswallows Sill.",
+  "lat": 53.27237,
+  "lon": -1.87475,
+  "source": {
+   "kind": "heritage",
+   "title": "www.emgs.org.uk — Water Swallows Quarry",
+   "url": "https://www.emgs.org.uk/uploads/1/4/9/1/149143154/mg08_2_1981_complete.pdf#page=33"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2762",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2586",
+  "name": "The steep descent at Snailbeach",
+  "subject": "Geology",
+  "text": "The vein at Snailbeach dips at between seventy and eighty degrees. Picture a line almost upright running through the Shropshire hillside. To keep following the lead ore, a shiny grey mineral called galena, miners had to work their way ever deeper underground.",
+  "lat": 52.6153,
+  "lon": -2.92527,
+  "source": {
+   "kind": "heritage",
+   "title": "shropshiremines.org.uk — Snailbeach Mine",
+   "url": "https://shropshiremines.org.uk/snailbeach/page/snailbeach.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2586",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2957",
+  "name": "The ornamental stone of Luxulyan",
+  "subject": "Geology",
+  "text": "Thin needles of black tourmaline stand out against red feldspar and quartz in a stone named after Luxulyan. Quarry workers found it in steep sheets that could disappear and reappear in the rock. Its striking pattern made it a favourite for decorative work.",
+  "lat": 50.39741,
+  "lon": -4.80769,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Luxulyan Quarry",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c5.pdf#page=31"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2957",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2810",
+  "name": "The two ores of Tyndrum",
+  "subject": "Geology",
+  "text": "West of Tyndrum the old workings on Meall Odhar tell a story about two metals. Both lead and zinc occur in the hillside. Finding them together is a clue to the mineral-rich fluids that once travelled through fractures in the mountain.",
+  "lat": 56.43715,
+  "lon": -4.72564,
+  "source": {
+   "kind": "heritage",
+   "title": "registry.gsg.org.uk — Tyndrum Main Mine",
+   "url": "https://registry.gsg.org.uk/sr/sitedetails.php?id=1463"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2810",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-809",
+  "name": "The reptiles by the River Lossie",
+  "subject": "Geology",
+  "text": "Near the mouth of the Lossie an old quarry opened a window into the Triassic period. The sandstone at East Quarry preserved an unusual variety of reptiles. The harbour town of Lossiemouth stands on the remains of a landscape those animals once crossed.",
+  "lat": 57.72001,
+  "lon": -3.28336,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nature.scot — Lossiemouth, East Quarry",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1100/sssi-citation.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 809",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-388",
+  "name": "The travelling fossil bed at Runswick Bay",
+  "subject": "Geology",
+  "text": "One of the fossil-bearing layers at Runswick Bay seems to have moved house. A band of ironstone now lies on the lower slope beneath the cliff. It appears to have slipped down from higher up, carrying its ancient collection of fossils with it.",
+  "lat": 54.54225,
+  "lon": -0.75026,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Runswick Bay",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c3.pdf#page=31"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 388",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-295",
+  "name": "The trapped fragments of Carrock Fell",
+  "subject": "Geology",
+  "text": "Inside the dark igneous rocks of Carrock Fell are pieces of other rocks, caught up as molten material moved through the crust. Around some of the larger fragments geologists found flakes of dark mica. The edges record what happened when hot and cold rock met.",
+  "lat": 54.68562,
+  "lon": -3.00588,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Carrock Fell",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c4.pdf#page=67"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 295",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3123",
+  "name": "The collapsed volcano of the Langdale Pikes",
+  "subject": "Geology",
+  "text": "The Langdale Pikes preserve clues to a volcanic collapse on a scale far larger than any one peak. They form part of the story of the Scafell caldera, a great depression that developed as the ground above a magma reservoir sank.",
+  "lat": 54.4473,
+  "lon": -3.12495,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Langdale Pikes",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c4.pdf#page=33"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3123",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2134",
+  "name": "The crystal sizes at Megiliggar Rocks",
+  "subject": "Geology",
+  "text": "Near the Cornish coast at Megiliggar, sheets of rock with enormous crystals sit alongside others so fine that individual grains are hard to see. Some layers also contain lithium-rich mica. They record changing conditions as the last portions of molten granite solidified.",
+  "lat": 50.09249,
+  "lon": -5.34915,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Megiliggar Rocks",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c5.pdf#page=56"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2134",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1277",
+  "name": "The sand inside Banwell Ochre Caves",
+  "subject": "Geology",
+  "text": "In one of the ochre caves at Banwell, thin layers of sand alternate with much stonier earth. The sand grains are well-rounded quartz. Something had worn away their corners before they came to rest, leaving a little sedimentary puzzle beneath the Mendips.",
+  "lat": 51.33014,
+  "lon": -2.8518,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Banwell Ochre Caves",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c6.pdf#page=11"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1277",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1837",
+  "name": "The pebble barrier at Budleigh Salterton",
+  "subject": "Geology",
+  "text": "The River Otter comes tantalisingly close to the sea before a ridge of shingle gets in the way. Waves have pushed pebbles across part of the estuary mouth. The spit shelters the water behind it and helps decide where the river finally meets the Channel.",
+  "lat": 50.61314,
+  "lon": -3.3575,
+  "source": {
+   "kind": "heritage",
+   "title": "environment.data.gov.uk — Budleigh Salterton Beach",
+   "url": "https://environment.data.gov.uk/shoreline-planning/documents/SMP16%2FAppendix_C_Baseline_Process_Understanding.pdf#page=39"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1837",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1585",
+  "name": "The lost vegetation of Bracklesham",
+  "subject": "Geology",
+  "text": "To picture the south coast of England during the Eocene, start with the plant fossils at Bracklesham. The beds here span parts of both the early and middle Eocene. Comparing them gives researchers a way to follow the changing vegetation across millions of years.",
+  "lat": 50.77236,
+  "lon": -0.90158,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Bracklesham",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c8.pdf#page=40"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1585",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2082",
+  "name": "The ragged edge of Cape Cornwall’s granite",
+  "subject": "Geology",
+  "text": "The edge of a granite mass can be a surprisingly messy place. Around Cape Cornwall, fingers of molten rock pushed into cracks in the surrounding stone. Pieces of that older stone also broke away and ended up enclosed inside the cooling granite.",
+  "lat": 50.12304,
+  "lon": -5.70532,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Cape Cornwall",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c5.pdf#page=41"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2082",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1048",
+  "name": "The miners’ drain in Lathkill Dale",
+  "subject": "Geology",
+  "text": "Long before electric pumps, Derbyshire miners could make gravity empty a mine. A tunnel driven in from a valley side gave underground water a way out. One such drain, called a sough, served the Smallpenny Vein in Lathkill Dale near Over Haddon.",
+  "lat": 53.18852,
+  "lon": -1.72384,
+  "source": {
+   "kind": "heritage",
+   "title": "her.derbyshire.gov.uk — Lathkill Dale",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR1411"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1048",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1882",
+  "name": "The magnetic side of Haytor",
+  "subject": "Geology",
+  "text": "Dartmoor’s granite changed the rocks around it as it cooled. Within that heated fringe at Haytor, miners found iron ore made of magnetite interwoven with a greenish brown mineral. A magnet can pick out the iron-rich part of the mixture.",
+  "lat": 50.58025,
+  "lon": -3.7351,
+  "source": {
+   "kind": "heritage",
+   "title": "virtualmicroscope.org — Haytor Iron Mine",
+   "url": "https://virtualmicroscope.org/content/magnetite-skarn-haytor"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1882",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-542",
+  "name": "The teeth of Windsor Hill",
+  "subject": "Geology",
+  "text": "Two species of an early Jurassic animal called Oligokyphus left cheek teeth in the rocks at Windsor Hill in Somerset. These little relatives of mammals had elaborate grinding surfaces. Even when most of a jaw is missing, the teeth give away how the animal chewed.",
+  "lat": 51.20516,
+  "lon": -2.55176,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Windsor Hill Quarry",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c2.pdf#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 542",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-549",
+  "name": "The disappearing streams of Traligill",
+  "subject": "Geology",
+  "text": "In the Traligill valley a river can vanish more than once. The main stream and its tributaries slip underground and reappear as they cross soluble rock. A dry stretch of channel can have water travelling beneath it on a quite different course.",
+  "lat": 58.1436,
+  "lon": -4.93648,
+  "source": {
+   "kind": "heritage",
+   "title": "www.earthheritage.org.uk — Traligill Caves",
+   "url": "https://www.earthheritage.org.uk/wp/wp-content/uploads/EH-58_final_web.pdf#page=48"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 549",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2765",
+  "name": "The ash beneath Litton Mill",
+  "subject": "Geology",
+  "text": "The railway cutting at Litton Mill slices through a volcanic episode in the Peak District. In places thin layers of hardened ash lie beneath the Upper Miller’s Dale Lava. The order matters. Fragments settled in layers before molten rock spread across them.",
+  "lat": 53.25333,
+  "lon": -1.76389,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Litton Mill Railway Cutting",
+   "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c7.pdf#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2765",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1137",
+  "name": "The lookalike crystals of Dry Gill",
+  "subject": "Geology",
+  "text": "At Dry Gill Mine two minerals can fool even a practised eye. Crystals of pyromorphite look just like the much more plentiful mimetite found here. The difference lies inside them, where phosphorus in one mineral takes the place occupied by arsenic in the other.",
+  "lat": 54.70231,
+  "lon": -3.0513,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Dry Gill Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c2.pdf#page=37"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1137",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
  }
 ]
