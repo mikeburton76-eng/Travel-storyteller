@@ -16960,5 +16960,1040 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-2426",
+  "name": "The two metals of Craignure",
+  "subject": "Geology",
+  "text": "Imagine making a coin from the metals found beside Loch Fyne. At Craignure, north-west of the village of Furnace, the rocks contain both copper and nickel. Mix those metals together and you have cupronickel, the silvery alloy used in many British coins.",
+  "lat": 56.16075,
+  "lon": -5.22955,
+  "source": {
+   "kind": "heritage",
+   "title": "registry.gsg.org.uk — Craignure Mine",
+   "url": "https://registry.gsg.org.uk/sr/sitedetails.php?id=603"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2426",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-886",
+  "name": "The living seabed of Redesdale",
+  "subject": "Geology",
+  "text": "A quarry dug for ironstone in Redesdale opened up a crowded patch of ancient seabed. Among the shells are fragments of sea lilies and tiny colonies of animals called bryozoans. Some of the most intricate fossils here belonged to creatures that lived fixed in one spot.",
+  "lat": 55.14439,
+  "lon": -2.16549,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Redesdale Ironstone Quarry",
+   "url": "https://webapps.bgs.ac.uk/memoirs/docs/B01495.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 886",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2469",
+  "name": "The mineral named twice at Blagill",
+  "subject": "Geology",
+  "text": "The name barytocalcite sounds like two minerals rolled into one. That’s a useful clue. Its crystals contain both barium and calcium, locked together with carbonate. Blagill Mine in the North Pennines is the place where this unusual mineral was first described.",
+  "lat": 54.82032,
+  "lon": -2.40382,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Blagill Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c3.pdf#page=44"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2469",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Blagill Mine",
+    "url": "https://www.nhsn.org.uk/wp-content/uploads/2025/06/NHSN_Transactions_1993-1996.pdf#page=67"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3198",
+  "name": "The lines on the hill at Ceulan",
+  "subject": "Geology",
+  "text": "An 1887 map of Ceulan Mine in Powys shows as many as thirteen levels. Some of the underground excavations broke right through to daylight. The long cuts they left on the surface trace the course of lead ore through the hill.",
+  "lat": 52.56512,
+  "lon": -3.69472,
+  "source": {
+   "kind": "heritage",
+   "title": "heneb.org.uk — Ceulan Mine opencast",
+   "url": "https://heneb.org.uk/archive/cpat/projects/longer/mines/8460.htm"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3198",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3211",
+  "name": "The royal name of Mynydd Nodol",
+  "subject": "Geology",
+  "text": "Old mining records give this Welsh hillside a grand second name, Manganese Royal. The mineral wealth of Mynydd Nodol lay in dark manganese ore. Some nineteenth-century specimens were impressively rich. The trouble was finding enough of them to turn a profit.",
+  "lat": 52.93941,
+  "lon": -3.69704,
+  "source": {
+   "kind": "heritage",
+   "title": "www.hendrecoed.org.uk — Mynydd Nodol Mine",
+   "url": "https://www.hendrecoed.org.uk/Merioneth-Manganese/other/smith1997.pdf#page=57"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3211",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Mynydd Nodol Mine",
+    "url": "https://www.mindat.org/HL6-JW3"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1647",
+  "name": "The crystal needles of Eaglebrook",
+  "subject": "Geology",
+  "text": "Copper, lead and zinc drew miners to Eaglebrook near the Nant-y-moch reservoir. Collectors had a different reason to take an interest. Some of the lead here formed a mineral called cerussite, with crystals so long and thin that they look like tiny needles.",
+  "lat": 52.48649,
+  "lon": -3.86218,
+  "source": {
+   "kind": "heritage",
+   "title": "infrastructure.planninginspectorate.gov.uk — Eaglebrook Mine",
+   "url": "https://infrastructure.planninginspectorate.gov.uk/wp-content/uploads/2010/04/Nant-y-Moch-NSIP-Scoping-Report.pdf#page=122"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1647",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1630",
+  "name": "The two trades of Dimminsdale",
+  "subject": "Geology",
+  "text": "The families of Calke Abbey and Staunton Harold found two ways to make money from the same stretch of ground. They developed lime works and lead workings here. The limestone itself had value, and so did the metal hidden in veins within it.",
+  "lat": 52.79111,
+  "lon": -1.44165,
+  "source": {
+   "kind": "heritage",
+   "title": "heritagerecords.nationaltrust.org.uk — Earl Ferrers` Lead Mine",
+   "url": "https://heritagerecords.nationaltrust.org.uk/HBSMR/MonRecord.aspx?uid=MNA203412"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1630",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2476",
+  "name": "A blush of pink at Tynebottom",
+  "subject": "Geology",
+  "text": "The old mine heaps beside the South Tyne contain a mineral with a surprising colour. Erythrite can be a vivid pink. It forms as cobalt minerals alter near the surface, giving a colourful clue to a metal that might otherwise go unnoticed among the stones.",
+  "lat": 54.7709,
+  "lon": -2.40488,
+  "source": {
+   "kind": "heritage",
+   "title": "storage.googleapis.com — Tynebottom Mine",
+   "url": "https://storage.googleapis.com/natural-england-a2e-prod.appspot.com/ABPtcPoWxcnm-pt_--5q1gSJ5qmeqEqzDoR70YTxeInkP6TiZuHmWkwRkmln5feVt7PTc1eWhZDUZ59w6g.UJwhXzTUpLYHll30?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=natural-england-a2e-prod%40appspot.gserviceaccount.com%2F20260602%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260602T173753Z&X-Goog-Expires=600&X-Goog-Signature=29d23782b476cef413fafa3e664a4c96e75c71295d248d3bda373e77618701c659f503a33ffdf29231eff8767e1e40a0fbef5140f348a15ef9644271f29907119e400fe716a43d8ae7ac3bed447cffc477b54cf97c45d43272e37715804f7c25fd0bd82110d2af973b0c413268dbb3ab80ed7656e089e0b8d1f3515da260cc1bb81f80c14c08c934828a6ca148e6e60c85a9b5799fb6d554b7a7316585f454d0779b0a9870b0fadb5b7165dd2c5f1c4d9762e656436cb543d59560ab0c70e98c84dd2c0bd6699bf860b365c2d72ddf0c292b0477914a191f593ae1c433c08f684a117c4cba1291179a9a5621b08c43f1d6f1702eab66706882e63ea33ae8c231&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B+filename%3D%22Natural%2520England%2520General%2520Publication%2520NE789_Part%25203.pdf%22#page=146"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2476",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Tynebottom Mine",
+    "url": "https://www.catmhs.org.uk/wp-content/uploads/2015/11/NEWSLETTER-037-January-1994.pdf#page=22"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1144",
+  "name": "The neighbouring crystals of Wanthwaite",
+  "subject": "Geology",
+  "text": "Two veins in the same Lake District mine produced minerals so closely related that their names almost match. The southern vein yielded jarosite. In the northern one, sodium took the place usually occupied by potassium in the crystals, giving the rarer mineral natrojarosite.",
+  "lat": 54.59363,
+  "lon": -3.04386,
+  "source": {
+   "kind": "heritage",
+   "title": "www.mindat.org — Wanthwaite Mine",
+   "url": "https://www.mindat.org/locentry-17025.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1144",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-666",
+  "name": "The unexpected ores of Wheal Emily",
+  "subject": "Geology",
+  "text": "The name Wheal Emily might conjure up a Cornish tin mine. This one stood on a Devon farm near the River Yealm. In the early nineteenth century miners here worked a mixture of ores containing antimony, lead and even a little silver.",
+  "lat": 50.33046,
+  "lon": -4.05196,
+  "source": {
+   "kind": "heritage",
+   "title": "www.wemburywaves.uk — Wheal Emily",
+   "url": "https://www.wemburywaves.uk/on-this-day-in-wembury-new/12-16/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 666",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-668",
+  "name": "The crossroads under Lockridge",
+  "subject": "Geology",
+  "text": "Underground near the Tamar Valley two parallel veins run north to south through older deposits of tin, tungsten and copper. Where they cross at Lockridge Mine, geologists can put the events in order. The cracks cutting across the older veins had to open later.",
+  "lat": 50.47612,
+  "lon": -4.20203,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Lockeridge Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=77"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 668",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3184",
+  "name": "The iron grains that survived the heat at Tyllau Mwn",
+  "subject": "Geology",
+  "text": "Tiny rounded grains once accumulated on a Welsh seabed. Much later, intense heat changed the minerals in the iron-rich bed at Tyllau Mwn. Remarkably, the outlines of the original grains survived, like beads whose shape stayed the same while their ingredients changed.",
+  "lat": 52.77014,
+  "lon": -3.71417,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Tyllau Mwn Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c0-c1.pdf#page=33"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3184",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3212",
+  "name": "Two metals in the veins at Erglodd",
+  "subject": "Geology",
+  "text": "Around Erglodd in Ceredigion, miners worked the ground for both lead and zinc. The two metals often travel together in hot fluids moving through cracks in rock. As conditions change they settle into separate crystals, leaving different ores side by side.",
+  "lat": 52.49539,
+  "lon": -3.97893,
+  "source": {
+   "kind": "heritage",
+   "title": "archwilio.org.uk — Erglodd Mine",
+   "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=DAT19507"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3212",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3204",
+  "name": "The heavy stone at Pennant",
+  "subject": "Geology",
+  "text": "The records of Pennant Mine in north Wales list lead and silver alongside a much less familiar product, barytes. A lump of this pale stone feels unusually heavy. Its main ingredient by weight is barium, an element named after the Greek word for heavy.",
+  "lat": 53.26815,
+  "lon": -3.37115,
+  "source": {
+   "kind": "heritage",
+   "title": "archwilio.org.uk — Pennant Mine",
+   "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT102766"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3204",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Pennant Mine",
+    "url": "https://heneb.org.uk/archive/cpat/projects/longer/mines/102766.htm"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-664",
+  "name": "Two reopenings at Devon United",
+  "subject": "Geology",
+  "text": "In 1904 the southern workings of Devon United reopened mainly for tin. Five years later the central workings reopened with a different prize in mind, arsenic. Two parts of one mining enterprise made a living from quite different ingredients in the ground.",
+  "lat": 50.5969,
+  "lon": -4.09038,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Devon United Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=68"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 664",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-684",
+  "name": "The disputed birthplace of bayldonite",
+  "subject": "Geology",
+  "text": "A green mineral called bayldonite brought Penberthy Croft into a Cornish detective story. The first description placed the original specimens near St Day. Later researchers argued they came from this mine instead, where the copper and lead mineral is particularly common.",
+  "lat": 50.14154,
+  "lon": -5.42537,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Penberthy Croft Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=89"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 684",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3197",
+  "name": "The silver in the Darren Lode",
+  "subject": "Geology",
+  "text": "On the hills east of Aberystwyth, miners followed a rich vein known as the Darren Lode. Lead was only part of its appeal. Silver occurred with the lead ore, so the value of a load could depend on a metal almost invisible to the eye.",
+  "lat": 52.43216,
+  "lon": -3.94226,
+  "source": {
+   "kind": "heritage",
+   "title": "coflein.gov.uk — Darren Mine",
+   "url": "https://coflein.gov.uk/en/sites/33835"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3197",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1271",
+  "name": "The paint beneath Compton Martin",
+  "subject": "Geology",
+  "text": "The red and yellow ochres in a paintbox have a connection with the Mendip Hills. At Compton Martin miners dug for earthy deposits coloured by iron minerals. The very process that stains a rock rusty brown can supply an artist with pigment.",
+  "lat": 51.30802,
+  "lon": -2.65772,
+  "source": {
+   "kind": "heritage",
+   "title": "sgmrg.co.uk — Compton Martin Ochre Mine",
+   "url": "https://sgmrg.co.uk/local-mining-history/minerals/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1271",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-680",
+  "name": "The second harvest at Wheal Alfred",
+  "subject": "Geology",
+  "text": "Some of the most prized finds at Wheal Alfred came from material the miners left behind. Heaps north of Lower Treglissan Farm yielded fine crystals of several lead minerals. The workers who tipped the stone there were looking for quite different measures of value.",
+  "lat": 50.18395,
+  "lon": -5.39058,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Wheal Alfred",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=84"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 680",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2995",
+  "name": "A fortune in hairline cracks",
+  "subject": "Geology",
+  "text": "At Great Wheal Fortune the tin was spread through a network of tiny, almost upright cracks. Imagine trying to follow just one with a pick. What mattered was how closely the cracks crowded together, making a whole mass of rock worth working.",
+  "lat": 50.11312,
+  "lon": -5.31981,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Great Wheal Fortune",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=59"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2995",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-674",
+  "name": "The manganese stripe at Lidcott",
+  "subject": "Geology",
+  "text": "The miners at Lidcott had a particular layer to follow. Two manganese minerals occurred within a bed of chert, a very hard rock made largely of silica. The ore ran with the layers of stone, giving the workings a different shape from a mine following a steep fracture.",
+  "lat": 50.63941,
+  "lon": -4.4897,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Lidcott Mine",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=42"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 674",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1139",
+  "name": "The blue crystals of Red Gill",
+  "subject": "Geology",
+  "text": "A mineral collection from Red Gill in the Caldbeck Fells can look like a paint chart. There’s deep blue linarite, a paler blue mineral called caledonite and clear crystals of cerussite. All three contain lead, despite their striking differences in colour.",
+  "lat": 54.70371,
+  "lon": -3.09634,
+  "source": {
+   "kind": "heritage",
+   "title": "www.cumberland-geol-soc.org.uk — Red Gill Mine",
+   "url": "https://www.cumberland-geol-soc.org.uk/wp-content/uploads/2025/03/Proceedings%201990-91%20Part%203.pdf#page=126"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1139",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2482",
+  "name": "The weight of Welsh gold at Cefn Coch",
+  "subject": "Geology",
+  "text": "At Cefn Coch and neighbouring Berth Lwyd, one property of gold makes it stand out even in tiny grains. It’s extraordinarily dense. Water that sweeps lighter sand away can leave the gold behind, concentrating traces of the metal in a much smaller patch.",
+  "lat": 52.78694,
+  "lon": -3.90909,
+  "source": {
+   "kind": "heritage",
+   "title": "grahamhall.org — Cefn Coch Mine",
+   "url": "https://grahamhall.org/geology/Chapter%209%20%20Coed%20y%20Brenin.pdf#page=9"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2482",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-3187",
+  "name": "The copper of Lliwedd",
+  "subject": "Geology",
+  "text": "A trail of copper took miners nearly fifteen hundred feet above sea level on the slopes of Lliwedd. The mine sits in a hanging valley, high above Nant Gwynant. Imagine the effort of bringing down a load of ore before the copper could be separated from it.",
+  "lat": 53.05718,
+  "lon": -4.0404,
+  "source": {
+   "kind": "heritage",
+   "title": "static1.squarespace.com — Lliwedd Mine",
+   "url": "https://static1.squarespace.com/static/64fdb6303e89d51db6642f7a/t/6564c52d687a6803944b7a7b/1701102893591/Lliwedd%2Bcopper%2Bmine.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 3187",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Lliwedd Mine",
+    "url": "https://www.mindat.org/loc-220645.html"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2997",
+  "name": "The natural mine section at Trevaunance Cove",
+  "subject": "Geology",
+  "text": "Most mines need a shaft or a tunnel to reveal the veins running through the rock. At Trevaunance Cove near St Agnes the Atlantic has done some of the digging. The cliff cuts across several veins carrying minerals in which metals combine with sulphur.",
+  "lat": 50.32161,
+  "lon": -5.19944,
+  "source": {
+   "kind": "heritage",
+   "title": "variscancoast.co.uk — Trevaunance Cove",
+   "url": "https://variscancoast.co.uk/trevaunancecove"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2997",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2342",
+  "name": "The hippos on Derby’s doorstep",
+  "subject": "Geology",
+  "text": "In 1896 two researchers described an extraordinary find in gravel at Allenton, just west of Boulton Moor. Nearly three metres down they had found the remains of elephant, rhinoceros and hippopotamus. The gravel beneath suburban Derby had kept a record of a much warmer landscape.",
+  "lat": 52.88187,
+  "lon": -1.43454,
+  "source": {
+   "kind": "heritage",
+   "title": "www.emgs.org.uk — Boulton Moor",
+   "url": "https://www.emgs.org.uk/uploads/1/4/9/1/149143154/mg05_2_1974_163_jones_occurrence_of_authigenic_gypsum_in_pleistocene_till_boulton_moor.pdf#page=3"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2342",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2265",
+  "name": "The stone patterns of Loch Monar",
+  "subject": "Geology",
+  "text": "Imagine folding a striped tablecloth, then folding it again in a different direction. At Loch Monar that happened to layers of rock. Erosion sliced across the overlapping folds, revealing patterns that have reminded geologists of everything from bats to the compartments of an egg box.",
+  "lat": 57.4051,
+  "lon": -5.00199,
+  "source": {
+   "kind": "heritage",
+   "title": "www.scottishgeologytrust.org — Loch Monar",
+   "url": "https://www.scottishgeologytrust.org/geology/51-best-places/loch-monar/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2265",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1344",
+  "name": "The pollen post at Loch Ashik",
+  "subject": "Geology",
+  "text": "For thousands of years a little of Skye’s vegetation has arrived by air at Loch Ashik. Pollen settles through the water and becomes buried in mud. By comparing the grains with those in other island lochs, researchers can trace how plants spread across Skye.",
+  "lat": 57.24243,
+  "lon": -5.82775,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Loch Ashik",
+   "url": "https://data.jncc.gov.uk/data/30518938-6ada-4033-8174-f4ed52026e7c/gcr-v6-quaternary-of-scotland-c11.pdf#page=43"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1344",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1985",
+  "name": "The water that left Newtondale",
+  "subject": "Geology",
+  "text": "The North York Moors have a valley that looks far too big for its present water supply. Newtondale once carried meltwater as the ice sheets dwindled. The flood of water ended, leaving an enormous channel cut into the hills above Pickering.",
+  "lat": 54.32644,
+  "lon": -0.73989,
+  "source": {
+   "kind": "heritage",
+   "title": "www.northyorkmoors.org.uk — Newtondale & Hole of Horcum",
+   "url": "https://www.northyorkmoors.org.uk/planning/landscape-character-assessment/LCT-6-profile-FINAL-December-2021.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1985",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1236",
+  "name": "The dome beneath Glen Catacol",
+  "subject": "Geology",
+  "text": "On Arran, rising granite pushed older rocks upwards into a dome and heated them as it came. Much later a glacier cut down through the landscape and deepened Glen Catacol. Thanks to the ice we can see how the rocks responded to that earlier upheaval.",
+  "lat": 55.65369,
+  "lon": -5.33075,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Glen Catacol",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1236.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1236",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2399",
+  "name": "The ocean floor on Arran",
+  "subject": "Geology",
+  "text": "The rounded masses of lava in North Glen Sannox began on the floor of an ocean that separated the Scottish Highlands from the lowlands. Seawater chilled the lava into pillows. A narrow strip of that vanished ocean survives between fractures on Arran.",
+  "lat": 55.67095,
+  "lon": -5.18904,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nature.scot — North Glen Sannox",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/90/site-management-statement.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2399",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2514",
+  "name": "The stone stripes of Grasmoor",
+  "subject": "Geology",
+  "text": "Some of the stripes on Grasmoor are made of loose stones. Repeated freezing and thawing can sort coarse fragments from finer soil. On a slope the movement of the ground stretches out the pattern until lines of stones run downhill like the teeth of a comb.",
+  "lat": 54.57342,
+  "lon": -3.27693,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Grasmoor",
+   "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c7.pdf#page=46"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2514",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-490",
+  "name": "Two generations of cave at Strans Gill",
+  "subject": "Geology",
+  "text": "At Strans Gill Pot a series of shafts drops into a much older tube. The rounded passage grew when water filled it completely. Later, water falling through fractures cut a new route downwards, joining two generations of cave in one short stretch of Yorkshire limestone.",
+  "lat": 54.20353,
+  "lon": -2.1295,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Strans Gill Pot",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c2.pdf#page=64"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 490",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2747",
+  "name": "The island and the loch at Sionascaig",
+  "subject": "Geology",
+  "text": "On Eilean Mòr a bog has been collecting pollen. Beneath the water around the island, Loch Sionascaig has been doing the same. Radiocarbon dates let scientists compare the two records and trace the return of plants to this corner of Scotland after glaciation.",
+  "lat": 58.07552,
+  "lon": -5.18873,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Loch Sionascaig",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2747.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2747",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1613",
+  "name": "The buried currents of Loch Torridon",
+  "subject": "Geology",
+  "text": "Inside the red sandstone beside Upper Loch Torridon, thin layers sweep across one another in shallow curves. Long before the sand became stone, moving water swept grains over the crests of underwater dunes. Each slope left a faint outline of the current that built it.",
+  "lat": 57.52246,
+  "lon": -5.63149,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Loch Torridon",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c4.pdf#page=31"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1613",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2774",
+  "name": "The caves cut short at Giggleswick",
+  "subject": "Geology",
+  "text": "Some of the openings in Giggleswick Scar were once much further inside the hill. The limestone cliff follows a great fracture, and erosion has sliced across underground passages. Early visitors made use of shelters where the hillside had effectively taken the front off a cave.",
+  "lat": 54.08548,
+  "lon": -2.30187,
+  "source": {
+   "kind": "heritage",
+   "title": "dalesrocks.org.uk — Giggleswick Scar",
+   "url": "https://dalesrocks.org.uk/ribblesdale/geological-processes/cave-formation/giggleswick-scar-caves/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2774",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1220",
+  "name": "The stone named for Loch Borralan",
+  "subject": "Geology",
+  "text": "There’s a little piece of Highland geography in the word borralanite. Geologists gave the local variety of syenite a name taken from Loch Borralan. The rock forms much of a great mass of molten material that cooled below the surface in Assynt.",
+  "lat": 58.05007,
+  "lon": -4.89998,
+  "source": {
+   "kind": "heritage",
+   "title": "www.virtualmicroscope.org — Loch Borralan Intrusion",
+   "url": "https://www.virtualmicroscope.org/content/syenite-borralan"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1220",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-491",
+  "name": "The two jobs of water in Birks Fell Cave",
+  "subject": "Geology",
+  "text": "The stream beneath Birks Fell has a knack for both removing stone and putting it back. Water dissolves limestone as it travels through cracks. In the cave, drips can lose carbon dioxide and leave a little of that limestone behind as a new mineral deposit.",
+  "lat": 54.18468,
+  "lon": -2.10033,
+  "source": {
+   "kind": "heritage",
+   "title": "yorkcavingclub.org.uk — Birks Fell Caves",
+   "url": "https://yorkcavingclub.org.uk/blog/47-birks-fell-cave"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 491",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1159",
+  "name": "The stranded rock above Cam Loch",
+  "subject": "Geology",
+  "text": "Imagine the last patch of snow on a hillside, then replace the snow with an enormous sheet of rock. Near Cam Loch, erosion removed much of a sheet pushed across the Highlands. The isolated piece left behind has a special name, a klippe.",
+  "lat": 58.08702,
+  "lon": -5.01158,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nature.scot — Cam Loch Klippe",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/301/site-management-statement.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1159",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2773",
+  "name": "The polygons of Cross Fell",
+  "subject": "Geology",
+  "text": "The summit country of Cross Fell has a curious geometry. On flatter ground loose stones form outlines with several sides. Where the ground slopes they form stripes. Both patterns tell of frost lifting and rearranging the surface of England’s highest Pennine hills.",
+  "lat": 54.70409,
+  "lon": -2.48647,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Cross Fell",
+   "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c7.pdf#page=51"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2773",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-505",
+  "name": "The upright cave at Short Gill",
+  "subject": "Geology",
+  "text": "Near the Dent Fault, beds of limestone have been tipped almost upright. Water working along the joins between them has carved unusually tall, narrow passages in Short Gill Cavern. The shape of the underground rooms gives away the angle of the rock outside.",
+  "lat": 54.25645,
+  "lon": -2.50727,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Short Gill Cavern",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c3.pdf#page=15"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 505",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1909",
+  "name": "The missing elm branches of Blea Tarn",
+  "subject": "Geology",
+  "text": "Pollen buried at Blea Tarn suggests people in the Lake District may have gathered elm branches to feed livestock over five thousand years ago. Later signs of woodland clearance coincide with the period when stone axe makers were busy high in Great Langdale.",
+  "lat": 54.43054,
+  "lon": -3.09058,
+  "source": {
+   "kind": "heritage",
+   "title": "co-curate.ncl.ac.uk — Blea Tarn",
+   "url": "https://co-curate.ncl.ac.uk/little-langdale/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1909",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-325",
+  "name": "The stone skyline of Edale",
+  "subject": "Geology",
+  "text": "The River Noe runs between ridges built from several different beds of sand turned to stone. The names read like a local map, from Mam Tor Sandstone to Kinderscout Grit. Those resistant layers help explain why the valley has such a sharply defined skyline.",
+  "lat": 53.36944,
+  "lon": -1.86395,
+  "source": {
+   "kind": "heritage",
+   "title": "pure.manchester.ac.uk — River Noe",
+   "url": "https://pure.manchester.ac.uk/ws/portalfiles/portal/54537315/FULL_TEXT.PDF#page=79"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 325",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2207",
+  "name": "The bend the Clyde left behind",
+  "subject": "Geology",
+  "text": "A looping bend of the Clyde was cut off when the river found a shorter route. The old channel became an oxbow lake. Floodwater still reaches it, delivering a little more fine sediment each time and gradually filling in the river’s abandoned course.",
+  "lat": 55.6799,
+  "lon": -3.63719,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — River Clyde Meanders",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=25"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2207",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2227",
+  "name": "The shifting channels of the lower Spey",
+  "subject": "Geology",
+  "text": "Near the Moray Firth the Spey can divide around banks of gravel and come together again downstream. A flood can move the banks and rearrange the channels. A map of this braided river can go out of date in a single spell of heavy rain.",
+  "lat": 57.64809,
+  "lon": -3.09819,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Lower River Spey",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1441.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2227",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1950",
+  "name": "The stone slope above Wast Water",
+  "subject": "Geology",
+  "text": "Across Wast Water, loose blocks tumble down from the crags beneath Illgill Head. A falling stone can bounce far beyond the foot of the cliff before coming to rest. Countless journeys like that have built the great slope of rubble that reaches the lake.",
+  "lat": 54.42933,
+  "lon": -3.30328,
+  "source": {
+   "kind": "heritage",
+   "title": "www.wmrt.org.uk — Wasdale Screes",
+   "url": "https://www.wmrt.org.uk/advice/accident-black-spots/wasdale-screes/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1950",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-708",
+  "name": "The smoky crystals of Loch Avon",
+  "subject": "Geology",
+  "text": "The Cairngorms gave their name to a gemstone. Cairngorm is a smoky variety of quartz, and the granite around Loch Avon contains veins where crystals grew exceptionally large. Some yielded stones clear enough to cut as gems, alongside another mineral treasure, beryl.",
+  "lat": 57.10443,
+  "lon": -3.612,
+  "source": {
+   "kind": "heritage",
+   "title": "www.nature.scot — Loch Avon",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/288/sssi-citation.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 708",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Loch Avon",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0016787819300409"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2243",
+  "name": "The bell pits of Goyt’s Moss",
+  "subject": "Geology",
+  "text": "Just beyond the Derbyshire Bridge car park, miners once worked coal by digging a narrow shaft and widening it at the bottom. The hollow left behind resembled a bell. A whole group of these small pits records how people followed coal beneath the moor near Buxton.",
+  "lat": 53.24097,
+  "lon": -1.97374,
+  "source": {
+   "kind": "heritage",
+   "title": "her.derbyshire.gov.uk — Goyt's Moss",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR8711"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2243",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2132",
+  "name": "Three bogs beside Malham Tarn",
+  "subject": "Geology",
+  "text": "What looks like one expanse of peat beside Malham Tarn began as three separate raised bogs. As moss accumulated they grew together. Their upper surfaces depend on rain for water, even with a whole lake sitting just next door.",
+  "lat": 54.09832,
+  "lon": -2.17505,
+  "source": {
+   "kind": "heritage",
+   "title": "eprints.whiterose.ac.uk — Malham Tarn Moss",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/77612/19/Turner%20et%20al%202014_preprint2.pdf#page=5"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2132",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1911",
+  "name": "The depth of Featherbed Moss",
+  "subject": "Geology",
+  "text": "A study of Featherbed Moss between Kinder Scout and Bleaklow recorded peat more than two and a half metres deep. Picture a trench taller than a doorway filled with the remains of bog plants. That much material has gathered under the moor as water slowed the process of decay.",
+  "lat": 53.42876,
+  "lon": -1.85924,
+  "source": {
+   "kind": "heritage",
+   "title": "www.iucn-uk-peatlandprogramme.org — Featherbed Moss",
+   "url": "https://www.iucn-uk-peatlandprogramme.org/sites/default/files/2025-08/SWE%20EcoHydro%20Report%20Annexe%201%2B2_Aug%202020_v1.1.pdf#page=22"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1911",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Featherbed Moss",
+    "url": "https://durham-repository.worktribe.com/OutputFile/1427297#page=5"
+   }
+  ]
  }
 ]
