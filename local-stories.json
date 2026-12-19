@@ -17995,5 +17995,1035 @@
     "url": "https://durham-repository.worktribe.com/OutputFile/1427297#page=5"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-2580",
+  "name": "The Tyne above the Tyne at Ovingham",
+  "subject": "Geology",
+  "text": "The village of Ovingham sits on a broad step above the north bank of the Tyne. A river terrace like this is a piece of an older valley floor. Imagine raising the river to the height of the village to see how much ground it has cut away.",
+  "lat": 54.9665,
+  "lon": -1.86486,
+  "source": {
+   "kind": "heritage",
+   "title": "co-curate.ncl.ac.uk — River Tyne at Ovingham",
+   "url": "https://co-curate.ncl.ac.uk/resources/view/95121/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2580",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-447",
+  "name": "The gravel diggers of Furze Platt",
+  "subject": "Geology",
+  "text": "At Cannoncourt Farm near Maidenhead, gravel once came out of the pit by hand. That gave the diggers a chance to spot stones shaped by much earlier hands. The pit became famous for the sheer number and craftsmanship of its Stone Age tools.",
+  "lat": 51.54042,
+  "lon": -0.73467,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Cannoncourt Farm Pit",
+   "url": "https://data.jncc.gov.uk/data/9a0272b3-e7c2-4157-90a3-6fadeda5ea64/gcr-v7-quaternary-of-the-thames-c3.pdf#page=70"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 447",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2329",
+  "name": "The hollow hills of East Walton",
+  "subject": "Geology",
+  "text": "The ponds on East Walton Common may once have been the other way up. Ice growing underground pushed the surface into mounds, spilling soil down their sides. When the ice melted, the centres sank, leaving water-filled hollows ringed by low chalky banks.",
+  "lat": 52.7179,
+  "lon": 0.56656,
+  "source": {
+   "kind": "heritage",
+   "title": "assets.publishing.service.gov.uk — East Walton Common",
+   "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/291627/sw6-068-tr2-e-e.pdf#page=66"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2329",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-836",
+  "name": "The broken skirt of Beinn Shiantaidh",
+  "subject": "Geology",
+  "text": "Below one of the Paps of Jura is an enormous slope of sharp-edged quartzite blocks. The rubble rises some two hundred metres towards the summit. Those sharp corners are a clue that the stones travelled downhill without much of a tumble in running water.",
+  "lat": 55.90364,
+  "lon": -5.96678,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Beinn Shiantaidh",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-836.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 836",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1937",
+  "name": "The river terrace at Hilton",
+  "subject": "Geology",
+  "text": "The ponds at Hilton in Derbyshire owe their shape to gravel digging. The gravel itself belonged to an older river terrace. Water first brought the stones here, people carted them away and water returned to fill the hollows they left behind.",
+  "lat": 52.88262,
+  "lon": -1.62623,
+  "source": {
+   "kind": "heritage",
+   "title": "mappp.co.uk — Hilton Gravel Pit",
+   "url": "https://mappp.co.uk/site/1000431/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1937",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Hilton Gravel Pit",
+    "url": "https://www.derbyshirewildlifetrust.org.uk/nature-reserves/hilton-willow-pit"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2869",
+  "name": "The small changes on the River Ter",
+  "subject": "Geology",
+  "text": "How big a flood does it take to move a riverbank? On the Ter at Lyons Hall, researchers measured where the bank crumbled and where fresh sediment gathered. Much of the work happened in frequent little episodes that were easy to miss between visits.",
+  "lat": 51.76933,
+  "lon": 0.51817,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — River Ter at Lyons Hall",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c6.pdf#page=17"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2869",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2532",
+  "name": "Twelve thousand years in Black Loch",
+  "subject": "Geology",
+  "text": "A narrow column of mud seven metres long brought up a history of the countryside around Black Loch in Fife. Grains of pollen survived at different depths. Together they reveal what grew beside the loch across some twelve thousand years of changing seasons.",
+  "lat": 56.32206,
+  "lon": -3.19565,
+  "source": {
+   "kind": "heritage",
+   "title": "fife-placenames.glasgow.ac.uk — Black Loch",
+   "url": "https://fife-placenames.glasgow.ac.uk/placename/?id=2327"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2532",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2546",
+  "name": "The inside bends of the Vyrnwy",
+  "subject": "Geology",
+  "text": "Above its meeting with the Morda, the Vyrnwy still has room to wander. As a bend moves across the valley, gravel gathers in a crescent on the inside. Each fresh strip of gravel marks a little more ground surrendered by the river.",
+  "lat": 52.77911,
+  "lon": -3.11258,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Afon Vyrnwy",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c3.pdf#page=33"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2546",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2341",
+  "name": "The railway through an old Avon at Broom",
+  "subject": "Geology",
+  "text": "An abandoned railway cutting south of Broom exposes gravel left by a much older transport system. The Warwickshire Avon and its tributaries carried these stones during what’s thought to have been the last glacial period. Their former valley floor now stands above the river.",
+  "lat": 52.17475,
+  "lon": -1.88224,
+  "source": {
+   "kind": "heritage",
+   "title": "www.wgcg.co.uk — Broom Railway Cutting",
+   "url": "https://www.wgcg.co.uk/lgs/sssi/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2341",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1883",
+  "name": "The cannon shot gravel of Kirmington",
+  "subject": "Geology",
+  "text": "The pebbles above Kirmington’s old estuary deposits earned a memorable nickname, cannon shot gravel. Beneath the rounded stones are much finer silts and clays. Together they record changes from the quiet waters of an estuary to conditions where the sea could shift heavy stones.",
+  "lat": 53.59072,
+  "lon": -0.3343,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Kirmington",
+   "url": "https://webapps.bgs.ac.uk/memoirs/docs/B01745.html"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1883",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2593",
+  "name": "The warmer world beneath Cropthorne",
+  "subject": "Geology",
+  "text": "The gravel of an old Avon terrace at Cropthorne mostly belongs to cold conditions. At its base lies a surprise. A layer rich in organic remains, known as the New Inn Fossil Bed, takes us back to the warm interval before the last glaciation.",
+  "lat": 52.09749,
+  "lon": -2.00652,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Cropthorne, New Inn Section",
+   "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=NIT"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2593",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1900",
+  "name": "The little archives of Mark Ash Wood",
+  "subject": "Geology",
+  "text": "Two wet hollows in the New Forest, Church Moor and Barrow Moor, hold clues to the history of Mark Ash Wood. Pollen preserved in waterlogged ground takes the story of the vegetation back towards the time when Britain was emerging from the Ice Age.",
+  "lat": 50.86153,
+  "lon": -1.64971,
+  "source": {
+   "kind": "heritage",
+   "title": "eprints.glos.ac.uk — Mark Ash Wood",
+   "url": "https://eprints.glos.ac.uk/14603/1/14603%20Briant%2C%20Whiteman%2C%20Haggart%2C%20Bridgland%2C%20Egberts%2C%20Grant%2C%20Hatch%2C%20Knowles%2C%20Shreve%2C%20Toms%20et%20al%20%282024%29%20Quaternary%20rivers%2C%20tufas%20and%20mires%20of%20southern%20England%20-%20Description%20of%20Geological%20Conservation%20Review%20sites.pdf#page=69"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1900",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2875",
+  "name": "The fallen trees of Highland Water",
+  "subject": "Geology",
+  "text": "A fallen tree can do the work of a small dam. In Highland Water in the New Forest, researchers mapped the wood caught across the stream. Behind each obstruction the current can slow and drop sediment, while water squeezing past scours a fresh channel.",
+  "lat": 50.86502,
+  "lon": -1.61416,
+  "source": {
+   "kind": "heritage",
+   "title": "www.sciencedirect.com — Highland Water",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0169555X02003252"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2875",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-177",
+  "name": "The lake between the glaciers at Boyne",
+  "subject": "Geology",
+  "text": "At Boyne Quarry west of Banff, layers of debris left by moving ice alternate with sediment laid down in a lake beside the glacier. Imagine the same patch of ground buried beneath ice, flooded with water and then overtaken by ice again.",
+  "lat": 57.68173,
+  "lon": -2.64978,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Boyne Quarry",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-177.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 177",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2169",
+  "name": "Footprints beneath the tide at Low Hauxley",
+  "subject": "Geology",
+  "text": "On the Northumberland shore at Low Hauxley the tide has uncovered peat bearing human and animal footprints. Nearby lie remains of woodland. Imagine the beach with the sea further away, trees growing on the ground and soft mud recording each passing foot.",
+  "lat": 55.30813,
+  "lon": -1.55494,
+  "source": {
+   "kind": "heritage",
+   "title": "www.archaeologicalresearchservices.com — Low Hauxley",
+   "url": "https://www.archaeologicalresearchservices.com/projects/Low%20Hauxley%20Footprints%20%26%20Peat%20Deposit.pdf#page=14"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2169",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2987",
+  "name": "The pollen trap at Neasham Fen",
+  "subject": "Geology",
+  "text": "The most useful visitors to Neasham Fen near Darlington arrived on the wind. Pollen grains settled into the wet ground and their tough outer coatings survived. Researchers could identify the plants from the shapes of those coatings long after the plants themselves had vanished.",
+  "lat": 54.4982,
+  "lon": -1.48967,
+  "source": {
+   "kind": "heritage",
+   "title": "docs.planning.org.uk — Neasham Fen",
+   "url": "https://docs.planning.org.uk/20260225/186/T7O7H4FP0BM00/kv9y2o3zqc0rbov0.pdf#page=18"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2987",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1990",
+  "name": "The balancing act at the Bridestones",
+  "subject": "Geology",
+  "text": "Some of the sandstone pillars in Dalby Forest look precariously top-heavy. Weather has eaten into the softer parts of the rock faster than the tougher layers above. Given enough time, that small difference in resistance can turn a solid outcrop into a stone mushroom.",
+  "lat": 54.30761,
+  "lon": -0.66054,
+  "source": {
+   "kind": "heritage",
+   "title": "www.highoaksgrange.co.uk — Bridestones",
+   "url": "https://www.highoaksgrange.co.uk/blog/183-the-bridestones-dalby-forest"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1990",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1322",
+  "name": "The tilting blocks of Peak Scar",
+  "subject": "Geology",
+  "text": "A row of great blocks has broken away from the cliff at Peak Scar in Yorkshire. The blocks lean out towards the valley at an angle of about twenty-six degrees. They’ve kept enough of their original shape to show how far the ground has tipped.",
+  "lat": 54.28893,
+  "lon": -1.18655,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Peak Scar",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c6.pdf#page=59"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1322",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2521",
+  "name": "The upside-down creeks of Welney",
+  "subject": "Geology",
+  "text": "A raised line across a Fenland field near Welney can mark the bottom of an old creek. Silt packed into the channel stayed relatively firm as the surrounding peat shrank. The lowest part of the marsh became a ridge known locally as a roddon.",
+  "lat": 52.52449,
+  "lon": 0.26189,
+  "source": {
+   "kind": "heritage",
+   "title": "www.ada.org.uk — Welney",
+   "url": "https://www.ada.org.uk/wp-content/uploads/2017/09/Guide_GEP_Fenland_Water_Bodies_web.pdf#page=12"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2521",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-590",
+  "name": "The cold spell defined at Corton",
+  "subject": "Geology",
+  "text": "The cliffs at Corton in Suffolk gave scientists a reference point for the Anglian glaciation, when ice reached further across Britain than in any other known Ice Age advance. Two layers of glacial debris here are separated by sediment laid down in water.",
+  "lat": 52.51279,
+  "lon": 1.7486,
+  "source": {
+   "kind": "heritage",
+   "title": "suffolkher-dev.esdm.co.uk — Corton",
+   "url": "https://suffolkher-dev.esdm.co.uk/Monument/MSF1750"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 590",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2591",
+  "name": "The missing wall at Ludworth Intake",
+  "subject": "Geology",
+  "text": "A channel at Ludworth Intake near Marple has prompted a long debate about where meltwater once ran. Was it flowing alongside a glacier or beneath one? The difficulty is that part of the channel wall may have been made of ice and disappeared with the thaw.",
+  "lat": 53.41715,
+  "lon": -2.00974,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Ludworth Intake",
+   "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c5.pdf#page=85"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2591",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2019",
+  "name": "Ten metres under Fen Bog",
+  "subject": "Geology",
+  "text": "At Fen Bog in the North York Moors the deposits filling the valley reach ten metres deep in places. Imagine looking down from the top of a three-storey house. That gives some idea of the depth of material hidden beneath this apparently level patch of moor.",
+  "lat": 54.36902,
+  "lon": -0.68779,
+  "source": {
+   "kind": "heritage",
+   "title": "storage.googleapis.com — Fen Bogs",
+   "url": "https://storage.googleapis.com/natural-england-a2e-prod.appspot.com/AMIfv958L6CUDxQ7OfVzgN2uJLMmA_KTQH-srf_BExDz6mQX5KvbNhCo8uVwst-FLGKuOKUCBtdlJnUCWrOST_qBS054ZuYQCthejUD7OdMsxEIyQCCTX_qp4eCnX6q5_lbOEtAmuMe8sGWLDy1VOXaUBO6-0fOXRA?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=natural-england-a2e-prod%40appspot.gserviceaccount.com%2F20260428%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260428T180349Z&X-Goog-Expires=600&X-Goog-Signature=871c894de314a0a568ba21e04bab7335b22aefce2a866ac05cf057fcfc2b1537486c4e9dfae8d166dfbe4dd04e43a8e22eb02469cc03b6ef721207a165ed7dee5fec75f08ad9d4af8fccb56d8564327f02b541b37a78afce88f4a05d88822bdad1ca7e51c5dae723a483f0bb4e09c73b7e88ed7ed7a13e478f7c11af234a31abce4f7f0d2a48f11c2bb24b11f21323514a39dcc6ab8cb398ba497d95a2e2b35aa7f583b3834d27558b80436f67d951f6884ce111edc333f402ba2f39972de58f89ec5f163cfdf79955f9be59272b9102fb95a5708e57e064ac61aad9a6adce8a0628b11faf5b3a3f2d94c75ca8f12f5b444e95cab0bd681ce3d5f9e67d38e171&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B+filename%3D%22RP2921+edition+1+Fen+Surveys+of+the+North+York+Moors+Fen+Bog%2C+Jugger+Howe%2C+Sand+Dale%2C+Troutsdale+and+Rosekirkdale.pdf%22#page=26"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2019",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1122",
+  "name": "How Moston Long Flash appeared",
+  "subject": "Geology",
+  "text": "In Cheshire a flash can be a lake. At Moston Long Flash the ground sank as salt beneath the surface dissolved and the material above settled into the space. Water gathered in the new hollow, turning an underground change into a landmark.",
+  "lat": 53.15843,
+  "lon": -2.42244,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Moston Long Flash",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c7.pdf#page=32"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1122",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1315",
+  "name": "The handaxes at Traveller’s Rest",
+  "subject": "Geology",
+  "text": "At least forty stone handaxes have been recorded from the Traveller’s Rest gravel pit in Cambridge. A river can smooth a stone into a pleasing shape. What gives these tools away is the sequence of carefully struck flakes that made their cutting edges.",
+  "lat": 52.21922,
+  "lon": 0.09116,
+  "source": {
+   "kind": "heritage",
+   "title": "www.wessexarch.co.uk — Travellers Rest Pit",
+   "url": "https://www.wessexarch.co.uk/sites/default/files/field_file/vol1.pdf#page=194"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1315",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Travellers Rest Pit",
+    "url": "https://eddington-cambridge.co.uk/wp-content/uploads/NWC.07_Design-and-Access-Statement_September-2025_P00_part_1.pdf#page=19"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2945",
+  "name": "The sideways journey of the Dane",
+  "subject": "Geology",
+  "text": "Near Swettenham the River Dane records movement in two directions. Its bends travel sideways as one bank wears away and gravel builds up opposite. Higher up the valley sides, flat terraces show where the river once ran before it cut down to its present level.",
+  "lat": 53.20281,
+  "lon": -2.31509,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — River Dane, near Swettenham",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c4.pdf#page=25"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2945",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2487",
+  "name": "The last ice on Helvellyn",
+  "subject": "Geology",
+  "text": "When most of the Lake District was already free of ice, a return to bitter cold allowed mountain glaciers to grow again. The bowl of Red Tarn beneath Helvellyn helps explain why. A deep hollow sheltered snow that might otherwise have melted away each summer.",
+  "lat": 54.53543,
+  "lon": -3.01764,
+  "source": {
+   "kind": "heritage",
+   "title": "vrglaciers.wp.worc.ac.uk — Helvellyn",
+   "url": "https://vrglaciers.wp.worc.ac.uk/wordpress/helvellyn-range-virtual-field-trip/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2487",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-552",
+  "name": "The parallel valley of Nant y Glais",
+  "subject": "Geology",
+  "text": "In the limestone north of Merthyr Tydfil a stream has two routes through the landscape. Above ground a gorge follows a major fracture in the rock. Beneath its western bank a cave passage runs almost parallel to the open valley.",
+  "lat": 51.78535,
+  "lon": -3.39241,
+  "source": {
+   "kind": "heritage",
+   "title": "www.naturalresources.wales — Nant Glais Caves",
+   "url": "https://www.naturalresources.wales/media/685158/nrw-evidence-report-no-246-monitoring-invertebrate-features-on-sssis-assessing-and-reviewing-the-status-of-the.pdf#page=8"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 552",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2936",
+  "name": "The changing shape of Carlingill",
+  "subject": "Geology",
+  "text": "High in the Howgill Fells, Carlingill squeezes through a narrow canyon. Further down, the same stream has room to divide around banks of gravel. That change from a single cut in the rock to a braid of channels happens in one small valley.",
+  "lat": 54.39903,
+  "lon": -2.57835,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Carlingill Valley",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c4.pdf#page=18"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2936",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1537",
+  "name": "The handaxes beside the Axe",
+  "subject": "Geology",
+  "text": "Three gravel pits at Broom on the Devon and Dorset border have yielded at least twenty-three hundred Stone Age objects. Handaxes make up much of the collection. Fittingly, the river that laid down the sand and gravel around them is called the Axe.",
+  "lat": 50.81679,
+  "lon": -2.95457,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — Broom Gravel Pits",
+   "url": "https://historicengland.org.uk/images-books/publications/scientific-dating-pleistocene-sites/case-studies/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1537",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-847",
+  "name": "The waste that mattered at Globe Pit",
+  "subject": "Geology",
+  "text": "A nineteenth-century account of the gravel pits at Little Thurrock mentions a great deal of waste flint. To an archaeologist that rubbish is valuable. A finished tool might travel miles, but the flakes struck off while shaping it can mark the place where somebody worked.",
+  "lat": 51.48165,
+  "lon": 0.33953,
+  "source": {
+   "kind": "heritage",
+   "title": "www.wessexarch.co.uk — Globe Pit, Little Thurrock",
+   "url": "https://www.wessexarch.co.uk/sites/default/files/field_file/vol1.pdf#page=94"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 847",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-614",
+  "name": "Where the ice arrived at Mundesley",
+  "subject": "Geology",
+  "text": "A sharp change in the Norfolk cliffs marks the arrival of ice. Above the beds named after Mundesley lie sands and glacial debris peppered with chalk. The glacier picked up fragments of older white rock and carried them into a much younger layer.",
+  "lat": 52.87834,
+  "lon": 1.43964,
+  "source": {
+   "kind": "heritage",
+   "title": "webapps.bgs.ac.uk — Mundesley",
+   "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=MUND"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 614",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-501",
+  "name": "The underground map of Fairy Holes",
+  "subject": "Geology",
+  "text": "A map of Fairy Holes in Weardale has to show two kinds of stream. One runs across the moor, the other through limestone below. Researchers have used dye to connect points where water disappears with places where it comes back into daylight.",
+  "lat": 54.71581,
+  "lon": -2.10009,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Fairy Holes",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c3.pdf#page=43"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 501",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Fairy Holes",
+    "url": "https://cncc.org.uk/cave/fairy-holes-weardale"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2011",
+  "name": "The buried woods of Hawks Tor",
+  "subject": "Geology",
+  "text": "Digging for china clay at Hawks Tor on Bodmin Moor opened a record of the trees that once grew nearby. In the peat above the workings, researchers found successive mixtures of tree pollen from the time after the last glaciation.",
+  "lat": 50.54499,
+  "lon": -4.61177,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Hawks Tor",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c4.pdf#page=41"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2011",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-530",
+  "name": "A workshop under West Thurrock",
+  "subject": "Geology",
+  "text": "At Lion Pit a tramway cutting exposed a surface where people once shaped flint. They carefully prepared a stone so a final blow could release a flake of the shape they wanted. Thick beds of sand and silt full of fossils later buried the workshop.",
+  "lat": 51.48152,
+  "lon": 0.30064,
+  "source": {
+   "kind": "heritage",
+   "title": "nsip-documents.planninginspectorate.gov.uk — Lion Pit Tramway Cutting (West Thurrock)",
+   "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/TR010032-001572-6.3%20Environmental%20Statement%20Appendix%206.5%20-%20Lower%20Thames%20Crossing%20-%20Palaeolithic%20and%20Quaternary%20Deposit%20Model%20%28PQDM%29%20and%20Desk-based%20Assessment%20of%20Palaeolithic%20Potential.pdf#page=127"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 530",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-834",
+  "name": "The sea at Loch Lomond",
+  "subject": "Geology",
+  "text": "Along the southern end of Loch Lomond, old shorelines and deposits containing marine fossils record a time when seawater reached this area. It takes a little imagination to put salt water back into a landscape now so closely associated with a freshwater loch.",
+  "lat": 56.05533,
+  "lon": -4.54924,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — South Loch Lomond: Portnellan, Ross Priory and Claddochside",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-834.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 834",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2020",
+  "name": "The sponge on top of Exmoor",
+  "subject": "Geology",
+  "text": "The Chains forms part of a great watershed on Exmoor. Rain landing here can spend time in a blanket of peat before it reaches a stream. In the deepest places that blanket is around three metres thick, built from plants preserved by the very wetness of the moor.",
+  "lat": 51.16721,
+  "lon": -3.81425,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — The Chains",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c7.pdf#page=56"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2020",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-909",
+  "name": "The stone steps of Kincraig Point",
+  "subject": "Geology",
+  "text": "On the Fife coast near Elie, the sea has left its mark at several heights. Waves cut into solid rock at Kincraig Point. As the land rose relative to the water, those wave-cut surfaces were stranded above the reach of ordinary tides.",
+  "lat": 56.18826,
+  "lon": -2.86278,
+  "source": {
+   "kind": "heritage",
+   "title": "jncc.gov.uk — Kincraig Point",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-909.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 909",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-790",
+  "name": "The missing stream at Birling Gap",
+  "subject": "Geology",
+  "text": "A dry valley makes the dip in the white cliffs at Birling Gap. In bitterly cold periods the chalk here was fractured by frost. With frozen ground blocking the usual underground drainage, water could run over the surface and help carve the valley.",
+  "lat": 50.74328,
+  "lon": 0.20047,
+  "source": {
+   "kind": "heritage",
+   "title": "storage.googleapis.com — Birling Gap",
+   "url": "https://storage.googleapis.com/natural-england-a2e-prod.appspot.com/ABPtcPoWxcnm-pt_--5q1gSJ5qmeqEqzDoR70YTxeInkP6TiZuHmWkwRkmln5feVt7PTc1eWhZDUZ59w6g.UJwhXzTUpLYHll30?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=natural-england-a2e-prod%40appspot.gserviceaccount.com%2F20260602%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260602T173753Z&X-Goog-Expires=600&X-Goog-Signature=29d23782b476cef413fafa3e664a4c96e75c71295d248d3bda373e77618701c659f503a33ffdf29231eff8767e1e40a0fbef5140f348a15ef9644271f29907119e400fe716a43d8ae7ac3bed447cffc477b54cf97c45d43272e37715804f7c25fd0bd82110d2af973b0c413268dbb3ab80ed7656e089e0b8d1f3515da260cc1bb81f80c14c08c934828a6ca148e6e60c85a9b5799fb6d554b7a7316585f454d0779b0a9870b0fadb5b7165dd2c5f1c4d9762e656436cb543d59560ab0c70e98c84dd2c0bd6699bf860b365c2d72ddf0c292b0477914a191f593ae1c433c08f684a117c4cba1291179a9a5621b08c43f1d6f1702eab66706882e63ea33ae8c231&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B+filename%3D%22Natural%2520England%2520General%2520Publication%2520NE789_Part%25203.pdf%22#page=77"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 790",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1108",
+  "name": "The giants of East Mersea",
+  "subject": "Geology",
+  "text": "The mud at Cudmore Grove on Mersea Island contains shells and the remains of some enormous neighbours. Finds include hippopotamus, straight-tusked elephant and a narrow-nosed rhinoceros. The Essex shore preserves a remarkable glimpse of the wildlife of an earlier warm period.",
+  "lat": 51.78969,
+  "lon": 0.99208,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — East Mersea",
+   "url": "https://historicengland.org.uk/research/results/reports/7020/ManagingtheEssexPleistoceneProject#page=96"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1108",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1285",
+  "name": "The broken staircase at Blacknor",
+  "subject": "Geology",
+  "text": "Below the cliffs at Blacknor on Portland lies a slope of debris some hundred and twenty metres long. Great blocks of limestone have travelled to its lower end. Their flat faces follow natural cracks that divided the stone before it broke away from the cliff.",
+  "lat": 50.54193,
+  "lon": -2.45507,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Blacknor",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c6.pdf#page=65"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1285",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1531",
+  "name": "The woodland beneath Westward Ho!",
+  "subject": "Geology",
+  "text": "The beach at Westward Ho! has a buried woodland history. Peat and the remains of trees mark ground where plants once grew before rising seas spread across it. Imagine standing among those trees with the sound of the surf much further away.",
+  "lat": 51.03999,
+  "lon": -4.25149,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — Westward Ho!",
+   "url": "https://historicengland.org.uk/content/docs/research/peat-database-devonpdf/#page=34"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1531",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-643",
+  "name": "Different ways to make a blade at Purfleet",
+  "subject": "Geology",
+  "text": "At Botany Pit in Purfleet, gravel workings revealed handaxes alongside evidence of a different approach to shaping flint. Instead of turning the whole stone into a tool, people prepared a core so they could strike off a carefully shaped piece.",
+  "lat": 51.48348,
+  "lon": 0.24601,
+  "source": {
+   "kind": "heritage",
+   "title": "infrastructure.planninginspectorate.gov.uk — Purfleet: Bluelands, Greenlands, Esso and Botany Pits",
+   "url": "https://infrastructure.planninginspectorate.gov.uk/wp-content/ipc/uploads/projects/TR010032/TR010032-001409-6.3%20Environmental%20Statement%20Appendix%206.12%20-%20Scheme-wide%20Written%20Scheme%20of%20Investigation%20for%20Trial%20Trenching%20north%20of%20the%20River%20Thames.pdf#page=164"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 643",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-605",
+  "name": "The making of the Cromer Ridge",
+  "subject": "Geology",
+  "text": "At Briton’s Lane near Sheringham, a gravel pit opened a section through the Cromer Ridge. Ice brought great quantities of loose material here. Meltwater then sorted much of it, carrying away fine grains and leaving heavier stones together in beds of gravel.",
+  "lat": 52.92665,
+  "lon": 1.2247,
+  "source": {
+   "kind": "heritage",
+   "title": "norfolk.oc2.uk — Briton`s Lane Gravel Pit",
+   "url": "https://norfolk.oc2.uk/docfiles/66/Publication%20NM%26WLP%20tracked%20changes%20with%20main%20and%20additional%20mods%20-%20October%202024%20-%20V1.pdf#page=193"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 605",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1475",
+  "name": "The meeting of Edale and Mam Tor at Rowlee Bridge",
+  "subject": "Geology",
+  "text": "Just upstream from Rowlee Bridge, the River Ashop cuts through a meeting of two Peak District landmarks. The uppermost Edale Shales lie beneath the first of the Mam Tor Beds. A riverbank only three metres high shows where one chapter of the valley’s history ends and another begins.",
+  "lat": 53.39987,
+  "lon": -1.77963,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Rowlee Bridge",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c5.pdf#page=42"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1475",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Rowlee Bridge",
+    "url": "https://nora.nerc.ac.uk/id/eprint/20443/1/CR11012N.pdf#page=15"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2205",
+  "name": "The boulders on pedestals at Norber",
+  "subject": "Geology",
+  "text": "Some of the boulders at Norber stand on little limestone plinths. Ice carried the heavy blocks here and left them on the limestone. Rain gradually dissolved the exposed pavement around them, while the stone directly under each boulder enjoyed a measure of protection.",
+  "lat": 54.12577,
+  "lon": -2.36031,
+  "source": {
+   "kind": "heritage",
+   "title": "pahar.in — Norber Erratics",
+   "url": "https://pahar.in/pahar/Books%20and%20Articles/Geodesy%20Surveying%20and%20Astronomy/1958%20Physical%20Geography%20of%20Glaciers%20and%20Glaciation%20by%20Gresswell%20s.pdf#page=80"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2205",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1868",
+  "name": "The high tide above Hope’s Nose",
+  "subject": "Geology",
+  "text": "Around Hope’s Nose and Thatcher Rock near Torquay, an old beach survives roughly nine metres above today’s sea level. It formed in a warm interval between glaciations. Imagine waves breaking high on the headland to picture the coastline those pebbles belonged to.",
+  "lat": 50.46053,
+  "lon": -3.48274,
+  "source": {
+   "kind": "heritage",
+   "title": "wessexcoastgeology.soton.ac.uk — Hope`s Nose & Thatcher Rock",
+   "url": "https://wessexcoastgeology.soton.ac.uk/jpg-Torquay/Torquay.htm"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1868",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2280",
+  "name": "The woodland of Higher Moors",
+  "subject": "Geology",
+  "text": "On St Mary’s in the Isles of Scilly, pollen preserved at Higher Moors takes us back to the later part of the Middle Stone Age. Oak, ash and hazel feature in the record, a striking contrast with the open, windswept scenery of the islands today.",
+  "lat": 49.92289,
+  "lon": -6.2906,
+  "source": {
+   "kind": "heritage",
+   "title": "www.scilly.gov.uk — Higher Moors",
+   "url": "https://www.scilly.gov.uk/sites/default/files/planning-apps/ARCHIVE%20SHERF%20Resource%20Assessment%20and%20Research%20Agenda%202012.pdf#page=45"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2280",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1696",
+  "name": "The mystery gravel of Bleadon Hill",
+  "subject": "Geology",
+  "text": "A patch of gravel on the southern side of the Mendips has puzzled geologists. There’s no obvious valley bringing stones to this spot on Bleadon Hill, or cave mouth pouring them out. The difficult part is working out what the landscape looked like when the gravel arrived.",
+  "lat": 51.31245,
+  "lon": -2.93182,
+  "source": {
+   "kind": "heritage",
+   "title": "data.jncc.gov.uk — Bleadon Hill",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c10.pdf#page=12"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1696",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Bleadon Hill",
+    "url": "https://www.ubss.org.uk/resources/proceedings/vol13/UBSS_Proc_13_1_83-87.pdf#page=1"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2577",
+  "name": "Putting gravel back in the Elan",
+  "subject": "Geology",
+  "text": "A dam holds back more than water. Gravel that once moved down the river can get trapped upstream, leaving stretches below short of stones. On the Elan, conservation workers have added gravel downstream of Caban Coch dam to help replace that missing supply.",
+  "lat": 52.35813,
+  "lon": -3.66733,
+  "source": {
+   "kind": "heritage",
+   "title": "naturalresources.wales — Afon Elan",
+   "url": "https://naturalresources.wales/media/a0ooioqx/river-wye-sac-core-management-plan-approved.pdf#page=76"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 2577",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1051",
+  "name": "The waterfall that builds stone at Gordale Scar",
+  "subject": "Geology",
+  "text": "A waterfall usually wears rock away. At Gordale Scar it builds some too. The stream carries dissolved limestone through the gorge. As water tumbles over the falls it loses carbon dioxide, leaving a porous stone called tufa to grow over the moss.",
+  "lat": 54.066464,
+  "lon": -2.1344244,
+  "source": {
+   "kind": "heritage",
+   "title": "www.yorkshiredales.org.uk — Malham Cove and Gordale Scar",
+   "url": "https://www.yorkshiredales.org.uk/places/gordale_scar/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "JNCC GCR 1051",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
+   },
+   {
+    "kind": "heritage",
+    "title": "Malham Cove and Gordale Scar",
+    "url": "https://accesshub.yorkshiredales.org.uk/places/gordale-scar-walk/"
+   }
+  ]
  }
 ]
