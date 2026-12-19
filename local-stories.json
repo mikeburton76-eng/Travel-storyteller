@@ -15530,5 +15530,395 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
    }
   ]
+ },
+ {
+  "id": "heritage-st-govans-chapel",
+  "name": "St Govan's Chapel",
+  "subject": "Historic places of worship",
+  "text": "Halfway down a Pembrokeshire cliff, two tiny rooms fit into a crack in the limestone. Legend says the rock opened to hide Govan from pirates. Centuries later, medieval pilgrims came down the stone steps to pray in the very gap that was said to have saved him.",
+  "lat": 51.5987,
+  "lon": -4.9368,
+  "source": {
+   "kind": "heritage",
+   "title": "www.pembrokeshirecoast.wales — St Govan's Chapel",
+   "url": "https://www.pembrokeshirecoast.wales/wp-content/uploads/2020/02/stackrocks_stgovans.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Royal Commission on the Ancient and Historical Monuments of Wales",
+    "url": "https://coflein.gov.uk/en/sites/95059"
+   },
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/St_Govan%27s_Chapel"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-trillos-chapel",
+  "name": "St Trillo's Chapel",
+  "subject": "Historic places of worship",
+  "text": "At Rhos-on-Sea the most important feature of this little chapel is down at floor level. A spring rises just in front of the altar. The road, houses and sea defences came much later, but the water that drew worshippers here still bubbles up.",
+  "lat": 53.3144,
+  "lon": -3.7406,
+  "source": {
+   "kind": "heritage",
+   "title": "www.britishpilgrimage.org — St Trillo's Chapel",
+   "url": "https://www.britishpilgrimage.org/places/st-trillos-well-and-chapel-rhos-on-sea"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://gb.britishlistedbuildings.co.uk/300000146-st-trillos-chapel-llandrillo-yn-rhos-rhos-on-sea/maps"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-winefrides-chapel-and-well",
+  "name": "St Winefride's Chapel and Well",
+  "subject": "Historic places of worship",
+  "text": "At Holywell, the spring gets the grandest room in the house. Water rises into a star-shaped basin under an elaborate stone vault, with a chapel upstairs. Pilgrims were coming here by 1115, centuries before anyone built the handsome structure around the water.",
+  "lat": 53.2771,
+  "lon": -3.2236,
+  "source": {
+   "kind": "heritage",
+   "title": "cadw.gov.wales — St Winefride's Chapel and Well",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/st-winefrides-chapel-and-well"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://gb.britishlistedbuildings.co.uk/300000426-st-winifridess-chapel-well-holywell/maps"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-lythans-burial-chamber",
+  "name": "St Lythans Burial Chamber",
+  "subject": "Neolithic archaeology",
+  "text": "Three tall stones holding up a huge slab look like a table made for a giant. At St Lythans they were once hidden inside a burial mound some thirty metres long. Excavations traced its outline in 2012, but the chamber itself still keeps its secrets.",
+  "lat": 51.44253,
+  "lon": -3.29491,
+  "source": {
+   "kind": "heritage",
+   "title": "cadw.gov.wales — St Lythans Burial Chamber",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/st-lythans-chambered-tomb"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/St_Lythans_burial_chamber"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-nons-chapel",
+  "name": "St Non's Chapel",
+  "subject": "Historic places of worship",
+  "text": "A little ruined chapel on the coast remembers the mother of the saint who gave St Davids its name. Her name was Non. Tradition places his birth here, and pilgrims still make the journey beyond the cathedral to this quieter spot.",
+  "lat": 51.8722,
+  "lon": -5.2688,
+  "source": {
+   "kind": "heritage",
+   "title": "cadw.gov.wales — St Non's Chapel",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/st-nons-chapel"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://ancientmonuments.uk/131561-st-nons-chapel-st-davids-and-the-cathedral-close/map"
+   }
+  ]
+ },
+ {
+  "id": "heritage-chapel-of-st-peter-on-the-wall",
+  "name": "Chapel of St Peter-on-the-Wall",
+  "subject": "Historic places of worship",
+  "text": "When Bishop Cedd needed building material on the Essex coast around the year 654, he had a ready supply. The Romans had left a fort called Othona. Almost the whole chapel was built from its remains, giving the old defences a second life.",
+  "lat": 51.7353,
+  "lon": 0.94,
+  "source": {
+   "kind": "heritage",
+   "title": "www.essexhighways.org — Chapel of St Peter-on-the-Wall",
+   "url": "https://www.essexhighways.org/uploads/files/bradwell_wildside_walk.pdf#page=2"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://britishlistedbuildings.co.uk/101110942-chapel-of-st-peter-on-the-wall-bradwell-on-sea/maps/historic"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-catherines-oratory",
+  "name": "St Catherine's Oratory",
+  "subject": "Historic places of worship",
+  "text": "A shipwreck, some stolen wine and a guilty landowner explain this curious tower on the Isle of Wight. The wine belonged to the Church. In 1328 the landowner had to build an oratory in penance. Its eight-sided tower, nicknamed the Pepperpot, probably doubled as a lighthouse.",
+  "lat": 50.59317,
+  "lon": -1.30389,
+  "source": {
+   "kind": "heritage",
+   "title": "www.english-heritage.org.uk — St Catherine's Oratory",
+   "url": "https://www.english-heritage.org.uk/visit/places/st-catherines-oratory"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/St_Catherine%27s_Oratory"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-anthonys-chapel",
+  "name": "St Anthony's Chapel",
+  "subject": "Historic places of worship",
+  "text": "Two of the clues to the appearance of this ruined Edinburgh chapel come from the people attacking the city. English artists recording military campaigns in the sixteenth century included tiny sketches of the building. One appears in a view of the raid of 1544.",
+  "lat": 55.9509,
+  "lon": -3.1611,
+  "source": {
+   "kind": "heritage",
+   "title": "app-hes-pubs-prod-neu-01.azurewebsites.net — St Anthony's Chapel",
+   "url": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/b6581370-090a-4a44-93fe-b07400ccffa2#page=16"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://saintsplaces.gla.ac.uk/place.php?id=1337160399"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-michaels-chapel-torquay",
+  "name": "St Michael's Chapel, Torquay",
+  "subject": "Historic places of worship",
+  "text": "Two colours of stone offer a clue to the builders’ work on Chapel Hill. They used pieces of local limestone for the bulk of St Michael’s Chapel and red sandstone for some of the finer work. Even a small medieval building needed a careful choice of materials.",
+  "lat": 50.4754,
+  "lon": -3.5472,
+  "source": {
+   "kind": "heritage",
+   "title": "gb.britishlistedbuildings.co.uk — St Michael's Chapel, Torquay",
+   "url": "https://gb.britishlistedbuildings.co.uk/101206749-chapel-of-st-michael-tormohun-ward"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/St_Michael%27s_Chapel%2C_Torquay"
+   },
+   {
+    "kind": "heritage",
+    "title": "Historic England",
+    "url": "https://historicengland.org.uk/listing/the-list/list-entry/1019131"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-marys-chapel-crosskirk",
+  "name": "St Mary's Chapel, Crosskirk",
+  "subject": "Historic places of worship",
+  "text": "There’s hardly any decoration here to give away the age of this Caithness chapel. One clue is the west doorway. Its sides lean towards one another at the top, a detail also found in early Irish churches. The chapel probably dates from the twelfth century.",
+  "lat": 58.60773,
+  "lon": -3.67987,
+  "source": {
+   "kind": "heritage",
+   "title": "www.historicenvironment.scot — St Mary's Chapel, Crosskirk",
+   "url": "https://www.historicenvironment.scot/visit/all/st-marys-chapel-crosskirk/history-and-stories/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://sobt.co.uk/st-marys-chapel-crosskirk/"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-margarets-chapel-edinburgh-castle",
+  "name": "St Margaret's Chapel, Edinburgh Castle",
+  "subject": "Historic places of worship",
+  "text": "The flowers in Edinburgh Castle’s little chapel have a family connection of sorts. King David built it around 1130 in memory of his mother, Margaret. The women who keep it supplied with fresh flowers today belong to a guild whose members all share her name.",
+  "lat": 55.94872,
+  "lon": -3.20011,
+  "source": {
+   "kind": "heritage",
+   "title": "www.edinburghcastle.scot — St Margaret's Chapel, Edinburgh Castle",
+   "url": "https://www.edinburghcastle.scot/see-and-do/highlights/st-margarets-chapel/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/St_Margaret%27s_Chapel%2C_Edinburgh"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-orans-chapel",
+  "name": "St Oran's Chapel",
+  "subject": "Historic places of worship",
+  "text": "The medieval chapel on Iona stands beside a burial ground with a much older royal reputation. Tradition puts generations of Scottish kings here, including Macbeth. Long before Shakespeare put him on the stage, the real king had a place in the stories of this little island.",
+  "lat": 56.3344,
+  "lon": -6.3929,
+  "source": {
+   "kind": "heritage",
+   "title": "mull-historical-society.co.uk — St Oran's Chapel",
+   "url": "https://mull-historical-society.co.uk/churches/churches-2/st-orans-chapel/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/St_Oran%27s_Chapel"
+   }
+  ]
+ },
+ {
+  "id": "heritage-inchcolm-abbey",
+  "name": "Inchcolm Abbey",
+  "subject": "Historic places of worship",
+  "text": "The stretch of water separating Inchcolm from the mainland was part of its appeal. In the early twelfth century Augustinian canons settled here for the peace that an island could offer. Their buildings survive so well that you can still trace the shape of their community.",
+  "lat": 56.02992,
+  "lon": -3.30177,
+  "source": {
+   "kind": "heritage",
+   "title": "www.historicenvironment.scot — Inchcolm Abbey",
+   "url": "https://www.historicenvironment.scot/visit/all/inchcolm-abbey/history-and-stories/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/Inchcolm_Abbey"
+   }
+  ]
+ },
+ {
+  "id": "heritage-inch-abbey",
+  "name": "Inch Abbey",
+  "subject": "Historic places of worship",
+  "text": "One abbey in County Down owes its existence to the loss of another. John de Courcy had destroyed Erenagh Abbey a few miles away. To make amends he founded a new religious house here on the north bank of the River Quoile.",
+  "lat": 54.33662,
+  "lon": -5.72957,
+  "source": {
+   "kind": "heritage",
+   "title": "www.communities-ni.gov.uk — Inch Abbey",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/inch-abbey"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/Inch_Abbey"
+   }
+  ]
+ },
+ {
+  "id": "heritage-bonamargy-friary",
+  "name": "Bonamargy Friary",
+  "subject": "Historic places of worship",
+  "text": "Rory MacQuillan built this friary near Ballycastle in 1500. Eighty-eight years later the rival MacDonnells claimed it. The rivalry left a curious legacy. Inside the friary founded by one family lies a sealed vault containing the remains of the other family’s famous chief, Sorley Boy.",
+  "lat": 55.20204,
+  "lon": -6.23084,
+  "source": {
+   "kind": "heritage",
+   "title": "www.communities-ni.gov.uk — Bonamargy Friary",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/bonamargy-friary"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/Bonamargy_Friary"
+   }
+  ]
+ },
+ {
+  "id": "heritage-grey-abbey",
+  "name": "Grey Abbey",
+  "subject": "Historic places of worship",
+  "text": "In 1193 a woman called Affreca founded an abbey on the shore of Strangford Lough. Its family tree leads across the Irish Sea to Holm Cultram in Cumbria. That was the parent monastery of the new Cistercian community that gave Greyabbey its name.",
+  "lat": 54.536685,
+  "lon": -5.555549,
+  "source": {
+   "kind": "heritage",
+   "title": "www.communities-ni.gov.uk — Grey Abbey",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/grey-abbey"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://gazetteer.org.uk/place/Grey_Abbey%2C_Down_332459"
+   }
+  ]
+ },
+ {
+  "id": "heritage-warkworth-hermitage",
+  "name": "Warkworth Hermitage",
+  "subject": "Historic places of worship",
+  "text": "On the bank of the River Coquet a chapel seems to disappear into a cliff. The builders put up the outer rooms in stone, then made the inner part by cutting away the sandstone itself. In there the walls and the hillside are one piece.",
+  "lat": 55.347,
+  "lon": -1.621,
+  "source": {
+   "kind": "heritage",
+   "title": "www.english-heritage.org.uk — Warkworth Hermitage",
+   "url": "https://www.english-heritage.org.uk/learn/teaching-resources/local-learning/warkworth-castle-and-hermitage/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://en.wikipedia.org/wiki/Warkworth_Hermitage"
+   }
+  ]
+ },
+ {
+  "id": "heritage-st-radegunds-abbey",
+  "name": "St Radegund's Abbey",
+  "subject": "Historic places of worship",
+  "text": "On a ridge outside Dover, the entrance to a farmhouse has a much older job description. The gatehouse and forecourt belonged to a medieval abbey. Red brick among the flint and cut stone gives away some of the changes made as the buildings found new uses.",
+  "lat": 51.132,
+  "lon": 1.2508,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — St Radegund's Abbey",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1005196"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://britishlistedbuildings.co.uk/101070023-ruins-of-st-radegunds-abbey-the-uninhabited-portions-hougham-without/maps"
+   }
+  ]
+ },
+ {
+  "id": "heritage-chapel-of-st-mary-on-wakefield-bridge",
+  "name": "Chapel of St Mary on Wakefield Bridge",
+  "subject": "Historic places of worship",
+  "text": "Around 1350 Wakefield found room for a chapel halfway across a bridge. Priests in a chantry like this were paid to say prayers for the dead. Centuries later the bridge became too narrow for modern traffic, so a new crossing took the strain.",
+  "lat": 53.6766,
+  "lon": -1.4894,
+  "source": {
+   "kind": "heritage",
+   "title": "historicengland.org.uk — Chapel of St Mary on Wakefield Bridge",
+   "url": "https://historicengland.org.uk/education/schools-resources/educational-images/st-marys-chapel-wakefield-bridge-wakefield-west-yorkshire-op14615"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Location and background",
+    "url": "https://britishlistedbuildings.co.uk/101258242-chapel-of-st-mary-on-east-side-of-wakefield-bridge-wakefield-east-ward/maps"
+   }
+  ]
  }
 ]

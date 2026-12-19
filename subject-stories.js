@@ -43,6 +43,18 @@ const stored=[...require('./local-stories.json'),...plaques].map(row=>({
  reason:row.text,background:row.text,supportingSources:row.supportingSources||[],selectionBasis:'source',
  source:row.source||{kind:'wikipedia',title:row.name,url:'https://en.wikipedia.org/?curid='+row.pageId}
 }));
+// Require a named site, its own description and historical evidence.
+// A chapel mentioned in a village or hotel description is not a separate site.
+const worshipSite=/\b(?:chapel|chantry|hermitage|oratory|friary|priory|monastery|nunnery|abbey|holy well|shrine)\b/i;
+const worshipHistory=/\b(?:medi(?:ae|e)val|Anglo-Saxon|Norman|Romanesque|Gothic|monastic|Cistercian|Benedictine|Augustinian|Franciscan|pilgrimage|(?:grade (?:I{1,2}|[12])\*?|category [AB])[ -]+listed|(?:[1-9]|1[0-9])(?:st|nd|rd|th)[ -]century|(?:sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|thirteenth|fourteenth|fifteenth|sixteenth|seventeenth|eighteenth|nineteenth)[ -]century|(?:built|founded|established|constructed|dating from|dates from) (?:in |around |about |c\. )?(?:[5-9]\d\d|1[0-8]\d\d))\b/i;
+function describesWorshipSite(name,first){
+ if(!worshipSite.test(name)||/\b(?:road|street|station|school|hotel|village|parish|district|museum|college|university)\b/i.test(name))return false;
+ const description=first.split(/\b(?:is|was|are|were)\s+/i)[1]||'';
+ const type=description.search(worshipSite);
+ if(type<0)return false;
+ const prefix=description.slice(0,type).trim();
+ return prefix.split(/\s+/).length<=7 && !/\b(?:village|town|hamlet|hotel|school|station|parish|novel|film|near|beside|opposite|overlooking|with|named after)\b/i.test(prefix);
+}
 function fromPage(page){
  const name=page.title,coord=page.coordinates?.[0],intro=P.plain(page.extract);
  if(!name||!page.pageid||!P.coordinate(coord?.lat,coord?.lon)||page.pageprops?.disambiguation!==undefined||
@@ -94,6 +106,11 @@ function fromPage(page){
    if(label==='Important buildings'&&/\b(?:village|parish|market town|spa town|district)\b/i.test(first))continue;
    subject=label;hook=sentence;break;
   }
+ }
+ if(!hook && describesWorshipSite(name,first) && P.visitorSuitable(name,intro)){
+  hook=sentences.slice(0,3).find((s,i)=>s.length<=430 && worshipHistory.test(s) &&
+   (i===0||/^(?:it|its|the (?:building|site|ruins|remains)|this)\b/i.test(s)||worshipSite.test(s)));
+  if(hook)subject='Historic places of worship';
  }
  if(!hook)return null;
  const detail=hook===first?sentences[1]:hook;
