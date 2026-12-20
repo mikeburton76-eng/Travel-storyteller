@@ -21427,5 +21427,1188 @@
    "title": "Blisworth Rectory Farm — geological site account",
    "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c4.pdf#page=26"
   }
+ },
+ {
+  "id": "geo-gcr-1158",
+  "name": "Where the rocks begin to melt",
+  "subject": "Geology",
+  "text": "Beside Aberscross Burn, the rocks record a gradual change around the Rogart intrusion. Farther from the heat, the original metamorphic rock survives. Closer in, parts began to melt. The transition lets geologists trace the reach of a body of magma beyond the edge of the intrusion itself.",
+  "lat": 57.96894,
+  "lon": -4.08852,
+  "source": {
+   "kind": "heritage",
+   "title": "Aberscross Burn to Kinnauld — geological site account",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/GCR34_AberscrossBurn.html"
+  }
+ },
+ {
+  "id": "geo-gcr-1608",
+  "name": "Two changes of grain at Achduart",
+  "subject": "Geology",
+  "text": "The sandstone at Achduart preserves two successions in which the grains become finer upwards. Coarse grains take stronger currents to move than fine ones. Reading upwards through the beds reveals changes in the water that delivered the sediment, twice over in a short stretch of coast.",
+  "lat": 57.98624,
+  "lon": -5.30602,
+  "source": {
+   "kind": "heritage",
+   "title": "Achduart — geological site account",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c4.pdf#page=41"
+  }
+ },
+ {
+  "id": "geo-gcr-3192",
+  "name": "The spots inside the vein at Afon Stwlan",
+  "subject": "Geology",
+  "text": "Broken pieces of rock inside a mineral vein at Afon Stwlan carry spots formed by heat. Their position settles a question of timing. The surrounding rock was heated first, then broken into fragments as the vein formed. A spot inside a fragment acts like a date stamp without a date.",
+  "lat": 52.98268,
+  "lon": -3.98028,
+  "source": {
+   "kind": "heritage",
+   "title": "Afon Stwlan — geological site account",
+   "url": "https://russellsoc.org/wp-content/uploads/2022/01/JRS-23-Website.pdf#page=69"
+  }
+ },
+ {
+  "id": "geo-gcr-2542",
+  "name": "The river that divides at Afon Ystwyth",
+  "subject": "Geology",
+  "text": "Along this reach of the Ystwyth, the water divides into several channels and comes together again. Gravel bars separate the strands of this braided river. The pattern once occurred more widely in Wales. Here a whole reach survives, showing how much more complicated a river can be than a single blue line.",
+  "lat": 52.32935,
+  "lon": -3.90547,
+  "source": {
+   "kind": "heritage",
+   "title": "Afon Ystwyth — geological site account",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c3.pdf#page=34"
+  }
+ },
+ {
+  "id": "geo-gcr-3254",
+  "name": "Fossil fish in the Afon y Waen",
+  "subject": "Geology",
+  "text": "A bed beside the Afon y Waen preserves the remains of Devonian fish. Fish alone leave a question open: was the water fresh or salty? Marine fossils at the base of the unit provide another clue. Together the finds helped geologists recognise the influence of the sea in these Welsh rocks.",
+  "lat": 51.82197,
+  "lon": -3.4864,
+  "source": {
+   "kind": "heritage",
+   "title": "Afon y Waen — geological site account",
+   "url": "https://data.jncc.gov.uk/data/f722dcd3-4cf1-46d8-9624-56abff537c8d/gcr-v16-fossil-fishes-of-great-britain-c7.pdf#page=16"
+  }
+ },
+ {
+  "id": "geo-gcr-3163",
+  "name": "A crowded sea floor at Aldons Quarry",
+  "subject": "Geology",
+  "text": "Near the top of the Stinchar Limestone at Aldons Quarry, the fossil cast expands. Trilobites shared the sea floor with shelled brachiopods, snails and tiny ostracods. Calcareous algae are preserved here too. Studied together, these remains turn a layer of limestone into a record of a living Ordovician community.",
+  "lat": 55.16826,
+  "lon": -4.82993,
+  "source": {
+   "kind": "heritage",
+   "title": "Aldons Quarry — geological site account",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c14.pdf#page=9"
+  }
+ },
+ {
+  "id": "geo-gcr-2821",
+  "name": "The stripes in Aller Sand Pit",
+  "subject": "Geology",
+  "text": "Alternating bands of gravel and sand run through the old Aller workings. Pebbles need faster-moving water to carry them than sand does. The changing grain size records changes in the strength of the flow, a history preserved in the very materials that made this Devon deposit worth quarrying.",
+  "lat": 50.51322,
+  "lon": -3.5789,
+  "source": {
+   "kind": "heritage",
+   "title": "Aller Sand Pit — geological site account",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c7.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-1729",
+  "name": "Ice Age dust in the cracks at Allington",
+  "subject": "Geology",
+  "text": "At Allington Quarry in Kent, deep cracks in the rock are filled with fine silt. The wind carried this dust, called loess, across the landscape during the Ice Age. The open cracks trapped it. A quarry face now reveals what the wind deposited in openings once hidden beneath the ground.",
+  "lat": 51.29129,
+  "lon": 0.4991,
+  "source": {
+   "kind": "heritage",
+   "title": "Allington Quarry — geological site account",
+   "url": "https://maidstone.gov.uk/home/primary-services/council-and-democracy/primary-areas/your-councillors?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGbWVldGluZ3MubWFpZHN0b25lLmdvdi51ayUyRmRvY3VtZW50cyUyRnM0ODAwJTJGQ29udGFtaW5hdGVkJTIwTGFuZCUyMFN0cmF0ZWd5JTIwZm9yJTIwQ01UJTIwLSUyMEphbiUyMDIwMTAucGRmJmFsbD0x#page=23"
+  }
+ },
+ {
+  "id": "geo-gcr-3288",
+  "name": "Two rock histories meet at Allt Mhainisteir",
+  "subject": "Geology",
+  "text": "The Inverpattack Fault brings two different rock histories together at Allt Mhainisteir. On one side lie ancient rocks of the Glen Banchor group. Across the break are rocks assigned to the Grampian group. Their position side by side records movement along a fault, rather than the order in which the rocks formed.",
+  "lat": 56.94372,
+  "lon": -4.39091,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt Mhainisteir — geological site account",
+   "url": "https://scispace.com/pdf/the-dalradian-rocks-of-the-northern-grampian-highlands-of-2y42s80wgl.pdf#page=53"
+  }
+ },
+ {
+  "id": "geo-gcr-25",
+  "name": "The walls between Mull’s magma sheets",
+  "subject": "Geology",
+  "text": "At Allt Molach on Mull, curved sheets of once-molten rock are separated by strips of older volcanic rock. Those strips are remnants of the ground through which the magma forced its way. They let geologists distinguish neighbouring intrusions even after erosion has cut deep into the former volcano.",
+  "lat": 56.41433,
+  "lon": -5.856,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt Molach - Beinn Chaisgidle — geological site account",
+   "url": "https://data.jncc.gov.uk/data/4d4cae50-042e-4115-835c-ea8106dbe1a0/gcr-v4-british-tertiary-volcanic-province-c5.pdf#page=32"
+  }
+ },
+ {
+  "id": "geo-gcr-1229",
+  "name": "A sheet that cuts across the grain",
+  "subject": "Geology",
+  "text": "At Allt na Cailliche, a sheet of once-molten rock lies at a slight angle to the grain of the surrounding Moine rocks. That small difference is evidence of timing. The host rock had already developed its distinctive fabric when magma found a route across it.",
+  "lat": 58.04946,
+  "lon": -4.84739,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt na Cailliche — geological site account",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c7.pdf#page=47"
+  }
+ },
+ {
+  "id": "geo-gcr-924",
+  "name": "A Highland burn opens a pollen archive",
+  "subject": "Geology",
+  "text": "At Allt na Feithe Sheilich, the burn has cut into blanket peat. Inside are pollen grains and recognisable pieces of plants from earlier landscapes. Pollen can blow in from some distance, while larger plant remains tell a more local story. Reading the two together helps reconstruct the changing vegetation.",
+  "lat": 57.3105,
+  "lon": -3.9099,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt na Feithe Sheilich — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-924.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2318",
+  "name": "Two sets of lines at Allt Wen",
+  "subject": "Geology",
+  "text": "In the cliffs at Allt Wen, the layers laid down as sediment are folded. Crossing them is another set of closely spaced planes called cleavage. Comparing the two gives geologists a way to read the forces that squeezed the rocks long after the mud and sand first settled.",
+  "lat": 52.39358,
+  "lon": -4.09489,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt-Wen — geological site account",
+   "url": "https://data.jncc.gov.uk/data/d95bc7bf-7b9b-4bd9-a18e-ab877058dd7b/gcr-v3-caledonian-structures-c4.pdf#page=38"
+  }
+ },
+ {
+  "id": "geo-gcr-3320",
+  "name": "Folded layers between two summits",
+  "subject": "Geology",
+  "text": "The hills of Aonach Beag and Geal-Charn expose a cross-section through a belt of tightly folded Highland rocks. Layers that began as sediment now stand at steep angles. Following a bed around a fold reveals how the same layer can appear more than once across a mountainside.",
+  "lat": 56.85168,
+  "lon": -4.50148,
+  "source": {
+   "kind": "heritage",
+   "title": "Aonach Beag and Geal-Charn — geological site account",
+   "url": "https://scispace.com/pdf/the-dalradian-rocks-of-the-northern-grampian-highlands-of-2y42s80wgl.pdf#page=58"
+  }
+ },
+ {
+  "id": "geo-gcr-1235",
+  "name": "The fallen roof of Ard Bheinn",
+  "subject": "Geology",
+  "text": "On Arran, Ard Bheinn preserves blocks of basalt lava that dropped into a collapsing volcanic centre. The volcano’s surface has long since worn away. The displaced blocks survived deeper down, giving geologists a way to recognise the collapse that formed a caldera here.",
+  "lat": 55.55215,
+  "lon": -5.26187,
+  "source": {
+   "kind": "heritage",
+   "title": "Ard Bheinn — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1235.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2093",
+  "name": "The schoolteacher and the Ardley tracks",
+  "subject": "Geology",
+  "text": "In 1997 a schoolteacher contacted researchers after hearing about dinosaur footprints in the quarries at Ardley. Quarrying had uncovered a Jurassic walking surface. Bones tell us about an animal’s build, but a run of footprints records something different: a few moments when a living dinosaur crossed that ground.",
+  "lat": 51.95847,
+  "lon": -1.25413,
+  "source": {
+   "kind": "heritage",
+   "title": "Ardley Cuttings & Quarries — geological site account",
+   "url": "https://www.oum.ox.ac.uk/learning/htmls/mcourt.htm"
+  }
+ },
+ {
+  "id": "geo-gcr-1168",
+  "name": "The fish between Ardmore and Gallanach",
+  "subject": "Geology",
+  "text": "Along the stretch from Ardmore to Gallanach, researchers have reported as many as eight kinds of fossil fish. The beds date from the Silurian, an early chapter in the history of vertebrates. Finding several kinds together gives a glimpse of how varied underwater life had already become.",
+  "lat": 56.38025,
+  "lon": -5.58354,
+  "source": {
+   "kind": "heritage",
+   "title": "Ardmore - Gallanach — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1168.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-841",
+  "name": "The pebbles above Attadale",
+  "subject": "Geology",
+  "text": "Above the avalanche shelter at Attadale is rock that began as a bed of pebbles. Burial and deformation changed it into metaconglomerate. The pebbles remain recognisable within the slab, offering a rare way to picture loose stones on an ancient surface beneath the later history of Highland mountain building.",
+  "lat": 57.3813,
+  "lon": -5.47269,
+  "source": {
+   "kind": "heritage",
+   "title": "Attadale — geological site account",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c7.pdf#page=41"
+  }
+ },
+ {
+  "id": "geo-gcr-1609",
+  "name": "A handful of landscapes in Aultbea sandstone",
+  "subject": "Geology",
+  "text": "Red porphyry, white quartz, green chert and pink quartz-rich rock all occur as pebbles in coarse sandstone at Aultbea. Each began as part of an older rock somewhere upstream. Gathered into one bed, they preserve a sample of the landscape that supplied the sand.",
+  "lat": 57.86529,
+  "lon": -5.62045,
+  "source": {
+   "kind": "heritage",
+   "title": "Aultbea — geological site account",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c4.pdf#page=45"
+  }
+ },
+ {
+  "id": "geo-gcr-2307",
+  "name": "The twisted sea floor at Back Bay",
+  "subject": "Geology",
+  "text": "The folded rocks at Back Bay near Monreith started as sand and mud on an ocean floor. Burial turned the sediment into hard beds of greywacke and finer rock. The layers still show where successive deposits settled, even where later pressure has bent the whole sequence around a fold.",
+  "lat": 54.7235,
+  "lon": -4.5348,
+  "source": {
+   "kind": "heritage",
+   "title": "Back Bay, Monreith — geological site account",
+   "url": "https://www.scottishgeologytrust.org/geology/51-best-places/back-bay-monreith/"
+  }
+ },
+ {
+  "id": "geo-gcr-1099",
+  "name": "Telling time by shells in Backside Beck",
+  "subject": "Geology",
+  "text": "The rocks exposed by Backside Beck contain successive groups of shelly fossils. Geologists use changes in those groups to subdivide the Ashgill, near the end of the Ordovician. A small beck thus provides a reference for comparing the ages of rocks even where the beds cannot be physically traced between places.",
+  "lat": 54.39323,
+  "lon": -2.4643,
+  "source": {
+   "kind": "heritage",
+   "title": "Backside Beck — geological site account",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c11.pdf#page=31"
+  }
+ },
+ {
+  "id": "geo-gcr-2412",
+  "name": "The stone pillows near Port Vad",
+  "subject": "Geology",
+  "text": "Between Balcreuchan Port and Port Vad are rounded masses of lava known as pillows. They form when molten lava meets water and its outside chills rapidly. Higher in the sequence the pillows become increasingly broken up. Their shapes helped geologists recognise a volcanic origin for these coastal rocks.",
+  "lat": 55.14844,
+  "lon": -4.98236,
+  "source": {
+   "kind": "heritage",
+   "title": "Balcreuchan Port to Port Vad — geological site account",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c2.pdf#page=67"
+  }
+ },
+ {
+  "id": "geo-gcr-2",
+  "name": "The chilled edge of Rum’s magma",
+  "subject": "Geology",
+  "text": "At Allt nam Bà on Rum, geologists recognise the chilled edge of a large body of once-molten rock. Magma at the edge lost heat quickly against the surrounding ground, while material farther inside cooled more slowly. The contact preserves the moment two very different temperatures met underground.",
+  "lat": 56.96733,
+  "lon": -6.2703,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt nam Ba - Beinn nan Stac — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2435",
+  "name": "Where the Ard Gneisses got their name",
+  "subject": "Geology",
+  "text": "A small peninsula south of Gairloch gives its name to the Ard Gneisses. These metamorphic rocks date from the Palaeoproterozoic, well over a billion years ago. An Ard is their reference locality: when geologists use that name elsewhere, this is the place that defines what they mean.",
+  "lat": 57.71238,
+  "lon": -5.68578,
+  "source": {
+   "kind": "heritage",
+   "title": "An Ard — geological site account",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/GCR34_AnArd.html"
+  }
+ },
+ {
+  "id": "geo-gcr-230",
+  "name": "How a beach becomes machair on South Uist",
+  "subject": "Geology",
+  "text": "From Ardivachar to Stoneybridge, thirty kilometres of coast bring beaches, dunes and low machair plains together. The wind can carry shell-rich sand off a beach and spread it inland. The grassland behind the dunes is part of the same coastal system as the shore that supplied its sand.",
+  "lat": 57.39968,
+  "lon": -7.39879,
+  "source": {
+   "kind": "heritage",
+   "title": "Ardivachar to Stoneybridge, South Uist — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-230.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1561",
+  "name": "The changing salt water of Ballagan Glen",
+  "subject": "Geology",
+  "text": "The beds in Ballagan Glen formed on a broad, sheltered flat near the coast. Connections to the open sea came and went, changing how salty the water was. Mud and carbonate layers accumulated under those shifting conditions, preserving an early Carboniferous landscape that was neither permanently land nor permanently open sea.",
+  "lat": 55.99214,
+  "lon": -4.28851,
+  "source": {
+   "kind": "heritage",
+   "title": "Ballagan Glen — geological site account",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c2.pdf#page=63"
+  }
+ },
+ {
+  "id": "geo-gcr-390",
+  "name": "Plants in the red rocks at Ballanucater",
+  "subject": "Geology",
+  "text": "A small stream near Ballanucater Farm cuts through plant-bearing beds of the Old Red Sandstone. Fragments of vegetation were buried among sediment grains and survived as fossils. They give this little section near Callander a different kind of history from the better-known fossil fish of the same rock succession.",
+  "lat": 56.19311,
+  "lon": -4.20859,
+  "source": {
+   "kind": "heritage",
+   "title": "Ballanucater Farm — geological site account",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c4.pdf#page=25"
+  }
+ },
+ {
+  "id": "geo-gcr-226",
+  "name": "Balta’s two kinds of coast",
+  "subject": "Geology",
+  "text": "On Balta in Shetland, rocky platforms fringe an island with a much softer interior. Large areas of dune grassland have irregular edges cut into them by erosion. The contrast shows how the outline of a rocky island and the sand spread across it can change on very different timescales.",
+  "lat": 60.74555,
+  "lon": -0.7903,
+  "source": {
+   "kind": "heritage",
+   "title": "Balta Island — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-226.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-2428",
+  "name": "The vertical seam at Bangley Quarry",
+  "subject": "Geology",
+  "text": "At Bangley Quarry near Haddington, a dark sheet of rock cuts vertically through older lava flows. Inside the sheet are crystals that had already begun growing in the magma. The crossing relationship tells the sequence: the lavas were in place before a later pulse of molten rock split them.",
+  "lat": 55.96662,
+  "lon": -2.82099,
+  "source": {
+   "kind": "heritage",
+   "title": "Bangley Quarry — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/145/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-364",
+  "name": "The fish layer at Banniskirk",
+  "subject": "Geology",
+  "text": "At Banniskirk Quarry in Caithness, fish remains lie in a band of finely layered, lime-rich rock. The fish lived roughly 380 million years ago. The thin layers are part of the story too: fine sediment settled around the remains, recording the conditions in which the fossils were buried.",
+  "lat": 58.50084,
+  "lon": -3.43014,
+  "source": {
+   "kind": "heritage",
+   "title": "Banniskirk Quarry — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/147/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-597",
+  "name": "Buried ground at Barham",
+  "subject": "Geology",
+  "text": "Inside Sandy Lane Pit at Barham is a fossil soil. Most beds in a pit record material arriving. A soil marks an interval when a surface remained exposed long enough for weathering and soil development. Later deposits buried that old patch of Suffolk ground and preserved it within the sequence.",
+  "lat": 52.12107,
+  "lon": 1.11505,
+  "source": {
+   "kind": "heritage",
+   "title": "Barham Sandy Lane Pit — geological site account",
+   "url": "https://heritage.suffolk.gov.uk/Monument/MSF42824"
+  }
+ },
+ {
+  "id": "geo-gcr-309",
+  "name": "The Pennines echoed on Barland Common",
+  "subject": "Geology",
+  "text": "Geologists recognised a series of repeating Carboniferous sedimentary cycles in the Pennines. At Barland Common in South Wales they found counterparts to the same succession. That match matters: changes once recognisable in one basin can be traced across a far larger area than any single exposure suggests.",
+  "lat": 51.58857,
+  "lon": -4.0562,
+  "source": {
+   "kind": "heritage",
+   "title": "Barland Common — geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c4.pdf#page=23"
+  }
+ },
+ {
+  "id": "geo-gcr-1955",
+  "name": "The estuary beneath Barnyards",
+  "subject": "Geology",
+  "text": "The flat ground at Barnyards near Beauly is carseland. Beneath it lies fine silty clay deposited in an estuary. Water once spread across ground that now looks firmly inland, leaving sediment to settle. The flatness of the field is itself part of the evidence for that earlier shore.",
+  "lat": 57.48981,
+  "lon": -4.45154,
+  "source": {
+   "kind": "heritage",
+   "title": "Barnyards — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1955.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-3015",
+  "name": "From broken land to sea at Saltom Bay",
+  "subject": "Geology",
+  "text": "The shore at Barrowmouth exposes two very different Permian landscapes. The older rock, called brockram, contains angular fragments deposited on land. Younger beds record the arrival of the sea. On a short stretch of Cumbrian coast, that change survives in the rocks beneath the present waves.",
+  "lat": 54.52627,
+  "lon": -3.61232,
+  "source": {
+   "kind": "heritage",
+   "title": "Barrowmouth Beach Section, Saltom Bay — geological site account",
+   "url": "https://data.jncc.gov.uk/data/65e27eb2-ba95-4890-9450-8e9004c8e7f5/gcr-v8-marine-permian-of-england-c2.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-2920",
+  "name": "The fossil discovery in Bearsden’s Manse Burn",
+  "subject": "Geology",
+  "text": "In 1981, fish-bearing shales were discovered in the Manse Burn at Bearsden. A stream near Glasgow had exposed remains from Carboniferous waters. Fine mud that once settled over the fish became shale, and the much younger burn cut back through it to reveal what had been buried.",
+  "lat": 55.93066,
+  "lon": -4.35533,
+  "source": {
+   "kind": "heritage",
+   "title": "Bearsden — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2920.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-851",
+  "name": "A fold folded again at Beinn a’ Chapuill",
+  "subject": "Geology",
+  "text": "At Beinn a’ Chapuill, bands in the Moine rocks show a fold interference pattern. The layers were bent, then folded again in another arrangement. Following the bands reveals why the shapes look so intricate: two episodes of movement are recorded in the same piece of Highland rock.",
+  "lat": 57.15953,
+  "lon": -5.59083,
+  "source": {
+   "kind": "heritage",
+   "title": "Beinn a` Chapuill — geological site account",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c7.pdf#page=69"
+  }
+ },
+ {
+  "id": "geo-gcr-222",
+  "name": "The older beds under Morvern’s lava caps",
+  "subject": "Geology",
+  "text": "Beneath the lavas of Beinn Iadain and Beinn na h-Uamha lie much older beds from the Late Cretaceous. The volcanic covering helped shelter this fragment of the earlier landscape. Beinn Iadain preserves an unusually complete section, giving two neighbouring mountains a history that begins well before their lavas erupted.",
+  "lat": 56.62111,
+  "lon": -5.7988,
+  "source": {
+   "kind": "heritage",
+   "title": "Beinn Iadain and Beinn na h-Uamha — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-222.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2981",
+  "name": "What the railway cut open at Bellscamphie",
+  "subject": "Geology",
+  "text": "When railway builders cut through Bellscamphie in the nineteenth century, they exposed layers that geologist Thomas Jamieson observed during excavation. The railway fell out of use, but his record helped researchers reconstruct successive ice movements in north-east Scotland. Some of the earliest evidence came from watching the cutting being made.",
+  "lat": 57.39506,
+  "lon": -1.9692,
+  "source": {
+   "kind": "heritage",
+   "title": "Bellscamphie — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2981.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1309",
+  "name": "A mountainside pushed over another at Ben More",
+  "subject": "Geology",
+  "text": "Ben More, Conival and Na Tuadhan preserve part of the Moine Thrust Belt. Along a thrust, pressure pushes one body of rock up and over another. Here the high ground exposes the structure across whole hillsides, allowing geologists to trace a displacement far larger than any one outcrop.",
+  "lat": 58.13879,
+  "lon": -4.87151,
+  "source": {
+   "kind": "heritage",
+   "title": "Ben More, Conival and Na Tuadhan — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/191/site-management-statement.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-3263",
+  "name": "The moving hillside of Benvane",
+  "subject": "Geology",
+  "text": "Benvane is a reference site for the different ways a rocky mountain slope can give way. Even ancient hard rock can fracture and shift downslope in large masses. The surviving shapes allow researchers to distinguish different kinds of movement on the same mountain, long after the ground has come to rest.",
+  "lat": 56.27816,
+  "lon": -4.37181,
+  "source": {
+   "kind": "heritage",
+   "title": "Benvane (Beinn Bhan) — geological site account",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c2.pdf#page=44"
+  }
+ },
+ {
+  "id": "geo-gcr-1618",
+  "name": "The fish that sets a standard at Besom Farm",
+  "subject": "Geology",
+  "text": "A small quarry east of Besom Farm yielded the fossil used to define a species of armoured Devonian fish, Europrotaspis crenulata. A specimen like that becomes a permanent reference. When another fragment turns up elsewhere, researchers can compare it with material from this particular quarry.",
+  "lat": 52.43411,
+  "lon": -2.57875,
+  "source": {
+   "kind": "heritage",
+   "title": "Besom Farm Quarry — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1618.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-1579",
+  "name": "The slanting lines at Bickley Wood",
+  "subject": "Geology",
+  "text": "In the sandstones at Bickley Wood, fine internal layers slant across the main beds. They formed as sand moved and built up on the downstream faces of ripples or dunes. Between the sandstone beds are bands of shale. Together they record changes in the strength of the currents.",
+  "lat": 51.43103,
+  "lon": -2.51276,
+  "source": {
+   "kind": "heritage",
+   "title": "Bickley Wood — geological site account",
+   "url": "https://consultations.southglos.gov.uk/gf2.ti/f/834018/34618469.1/PDF/-/OAR_Appendix_A_Environmental_Baseline_Report_Part_1.pdf#page=53"
+  }
+ },
+ {
+  "id": "geo-gcr-985",
+  "name": "A Jurassic boundary in Bierton clay",
+  "subject": "Geology",
+  "text": "A small clay pit at Bierton preserves the change from the Kimmeridgian into the next part of the Late Jurassic. The names mark intervals of time recognised far beyond Buckinghamshire. Here their boundary can be studied in a patch of ground smaller than a typical football pitch.",
+  "lat": 51.83406,
+  "lon": -0.78306,
+  "source": {
+   "kind": "heritage",
+   "title": "Bierton — geological site account",
+   "url": "https://www.bucksgeology.org.uk/sssi/bierton_clay_pit.htm"
+  }
+ },
+ {
+  "id": "geo-gcr-2297",
+  "name": "Twenty metres into Bilsey Hill",
+  "subject": "Geology",
+  "text": "South of Blakeney, Bilsey Hill provides a rare section about twenty metres deep through the material of north Norfolk’s till plain. The surface gives little hint of what lies underneath. The depth of the exposure lets researchers examine the deposits left by ice through a substantial slice of the plain.",
+  "lat": 52.9341,
+  "lon": 1.00944,
+  "source": {
+   "kind": "heritage",
+   "title": "Bilsey Hill — geological site account",
+   "url": "https://www.nbis.org.uk/sites/default/files/documents/StiffkeyFinalReport2_small.pdf#page=12"
+  }
+ },
+ {
+  "id": "geo-gcr-2778",
+  "name": "The magnetic mineral of Birk Fell Hawse",
+  "subject": "Geology",
+  "text": "At Birk Fell Hawse Mine, one striking feature is the abundance of magnetite, an iron mineral with magnetic properties. Its presence has prompted comparisons with mineral deposits around ancient volcanic collapse structures in North Wales. A mineral at one Cumbrian mine suggests a question to test across an entire region.",
+  "lat": 54.4045,
+  "lon": -3.08834,
+  "source": {
+   "kind": "heritage",
+   "title": "Birk Fell Hawse Mine — geological site account",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c2.pdf#page=16"
+  }
+ },
+ {
+  "id": "geo-gcr-2041",
+  "name": "The burn that defines the Main Algal Formation",
+  "subject": "Geology",
+  "text": "At Birky Cleugh near Bewcastle, a stream exposes the reference section for a Carboniferous rock unit called the Main Algal Formation. The order of beds along this short burn defines the unit. Geologists can bring evidence from other outcrops back to this sequence to see where it fits.",
+  "lat": 55.0718,
+  "lon": -2.64596,
+  "source": {
+   "kind": "heritage",
+   "title": "Birky Cleugh — geological site account",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c3.pdf#page=21"
+  }
+ },
+ {
+  "id": "geo-gcr-3016",
+  "name": "The microbial layers at Blackhalls Rocks",
+  "subject": "Geology",
+  "text": "The cliffs at Blackhalls Rocks preserve a bed of boulders overlain by finely layered stromatolites. Microbial communities helped build those layers in an ancient sea. The change from a deposit of large stones to delicate laminations is still visible in the same stretch of County Durham coast.",
+  "lat": 54.74873,
+  "lon": -1.27369,
+  "source": {
+   "kind": "heritage",
+   "title": "Blackhalls Rocks — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-3016.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2013",
+  "name": "Ten thousand years of pollen at Blacklane Brook",
+  "subject": "Geology",
+  "text": "Peat at Blacklane Brook on southern Dartmoor preserves pollen reaching back roughly ten thousand years. Different plants leave grains with different shapes. Counting them at successive depths reveals how vegetation changed after the Ice Age, even where the trees and shrubs themselves have long since disappeared.",
+  "lat": 50.50242,
+  "lon": -3.93672,
+  "source": {
+   "kind": "heritage",
+   "title": "Blacklane Brook — geological site account",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c4.pdf#page=51"
+  }
+ },
+ {
+  "id": "geo-gcr-2674",
+  "name": "A buried rush of debris at Black Mill Bay",
+  "subject": "Geology",
+  "text": "Among the layered rocks of Black Mill Bay on Luing lies a deposit left by a debris flow. A moving mass of sediment arrived in one event and became part of the sequence. Geologists can use a distinctive bed like this to compare rock sections along the island.",
+  "lat": 56.21716,
+  "lon": -5.65703,
+  "source": {
+   "kind": "heritage",
+   "title": "Black Mill Bay, Luing — geological site account",
+   "url": "https://nora.nerc.ac.uk/id/eprint/501939/1/PGEOLA-D-11-00070R3.pdf#page=48"
+  }
+ },
+ {
+  "id": "geo-gcr-2014",
+  "name": "Reading northern Dartmoor at Black Ridge Brook",
+  "subject": "Geology",
+  "text": "At Black Ridge Brook, researchers have studied pollen preserved at several points along the stream. The deposits span the end of the last glacial period and the beginning of the warmer interval that followed. Comparing profiles helps separate a local patch of vegetation from a wider change across the moor.",
+  "lat": 50.63881,
+  "lon": -4.00879,
+  "source": {
+   "kind": "heritage",
+   "title": "Black Ridge Brook — geological site account",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c4.pdf#page=56"
+  }
+ },
+ {
+  "id": "geo-gcr-789",
+  "name": "Brighton’s beach above the beach",
+  "subject": "Geology",
+  "text": "At Black Rock near Brighton, an old beach deposit survives above today’s shore. The sea once worked at that higher level, leaving material behind. Its position gives geologists a marker for a former coastline, even though the waves breaking below it now reach a different height.",
+  "lat": 50.81422,
+  "lon": -0.09999,
+  "source": {
+   "kind": "heritage",
+   "title": "Black Rock — geological site account",
+   "url": "https://gala.gre.ac.uk/id/eprint/37550/7/37750_HAGGART_Quaternary_sea_level_landforms_and_sediments_in_southern_England.pdf#page=98"
+  }
+ },
+ {
+  "id": "geo-gcr-3341",
+  "name": "When the sea withdrew at Blaen Onneu",
+  "subject": "Geology",
+  "text": "The limestone at Blaen Onneu Quarry formed near the edge of a tropical sea. At times the water level fell and newly deposited carbonate sediment was exposed to the air. Changes within the beds record those interruptions, preserving the difference between a submerged sea floor and a briefly uncovered shore.",
+  "lat": 51.84474,
+  "lon": -3.2273,
+  "source": {
+   "kind": "heritage",
+   "title": "Blaen Onneu Quarry — geological site account",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c9.pdf#page=22"
+  }
+ },
+ {
+  "id": "geo-gcr-2117",
+  "name": "The plankton of Blair Farm",
+  "subject": "Geology",
+  "text": "The rocks at Blair Farm preserve acritarchs, microscopic fossils associated with ancient plankton. Their tiny walls endured after the organisms disappeared. Comparing them with specimens elsewhere helps researchers recognise Early Silurian beds, giving this Ayrshire locality a record of a sea invisible to the naked eye.",
+  "lat": 55.28762,
+  "lon": -4.63838,
+  "source": {
+   "kind": "heritage",
+   "title": "Blair Farm — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/224/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-775",
+  "name": "The fossil clock near Longnor",
+  "subject": "Geology",
+  "text": "At Blake Brook near Longnor, geologists can distinguish several successive fossil zones above the Lum Edge Sandstones within less than ten metres of beds. The changing assemblages include coiled marine animals. Their order lets researchers divide a short thickness of Staffordshire rock into surprisingly fine slices of Carboniferous time.",
+  "lat": 53.14835,
+  "lon": -1.90651,
+  "source": {
+   "kind": "heritage",
+   "title": "Blake Brook — geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c2.pdf#page=9"
+  }
+ },
+ {
+  "id": "geo-gcr-1912",
+  "name": "The buried ice behind Blelham Bog",
+  "subject": "Geology",
+  "text": "Blelham Bog overlies two small hollows known as kettleholes. Such hollows form when blocks of stranded glacier ice melt away, leaving depressions in the surrounding sediment. The depressions later filled. A patch of wet ground near Windermere preserves the outline of ice that disappeared thousands of years ago.",
+  "lat": 54.39736,
+  "lon": -2.97725,
+  "source": {
+   "kind": "heritage",
+   "title": "Blelham Bog — geological site account",
+   "url": "https://www.nature.com/articles/226871a0"
+  }
+ },
+ {
+  "id": "geo-gcr-1526",
+  "name": "Iron grains on Blind Lane",
+  "subject": "Geology",
+  "text": "At Blind Lane in Dorset, one Jurassic bed contains tiny, rounded iron-rich grains compared in size to millet seeds. Mixed with fine quartz sand, they give the rock a texture quite different from the neighbouring mudstone. Fossil shells in the sequence add evidence of the waters where the grains accumulated.",
+  "lat": 50.66897,
+  "lon": -2.60063,
+  "source": {
+   "kind": "heritage",
+   "title": "Blind Lane — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1526.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-3047",
+  "name": "Woodland between the cold spells at Allt Odhar",
+  "subject": "Geology",
+  "text": "A river cliff at Allt Odhar near Inverness preserves a buried peat bed. Together with evidence at nearby Dalcharn, it helped establish that woodland returned to the Highlands during warmer intervals of the Ice Age. The forest vanished, but traces of its vegetation survived underground.",
+  "lat": 57.42156,
+  "lon": -2.33714,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt Odhar — geological site account",
+   "url": "https://nora.nerc.ac.uk/id/eprint/521210/1/Allt%20Odhar%20NORA.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2759",
+  "name": "The fossil fish beneath Ardross Castle",
+  "subject": "Geology",
+  "text": "In 1861 Thomas Brown described fossil fish from Ardross on the Fife coast. They included ray-finned fish, whose fins were supported by slender bony rays. Long before a castle stood above this shore, the rocks beneath it had already preserved an entirely different community of inhabitants.",
+  "lat": 56.19774,
+  "lon": -2.78886,
+  "source": {
+   "kind": "heritage",
+   "title": "Ardross Castle — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2759.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2391",
+  "name": "The sandstone cap at Ashclough",
+  "subject": "Geology",
+  "text": "The uppermost beds at Ashclough carry the local name Nob End Rock. These sandstones help the exposed face stand up, while softer beds below weather differently. A feature that looks like a single solid bank owes part of its shape to which layer happens to be on top.",
+  "lat": 53.55324,
+  "lon": -2.35845,
+  "source": {
+   "kind": "heritage",
+   "title": "Ashclough — geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c10.pdf#page=33"
+  }
+ },
+ {
+  "id": "geo-gcr-100",
+  "name": "The fossil window at Ash Fell Edge",
+  "subject": "Geology",
+  "text": "Beside the road from Ravenstonedale towards Kirkby Stephen, Ash Fell Edge preserves both unusually clear fossils and the structures in the sediment surrounding them. One records what lived there, the other how the material arrived. Together they help reconstruct changes in the Carboniferous Stainmore Basin.",
+  "lat": 54.44015,
+  "lon": -2.41241,
+  "source": {
+   "kind": "heritage",
+   "title": "Ash Fell Edge — geological site account",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c5.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-2458",
+  "name": "A quiet patch in the rocks of Badcall",
+  "subject": "Geology",
+  "text": "West of Upper Badcall is a roughly triangular patch of rock that underwent unusually little deformation compared with its surroundings. Geologists value this pocket because earlier relationships are easier to recognise here. The least distorted ground can be the best place to start unravelling the history of the rest.",
+  "lat": 58.36448,
+  "lon": -5.17031,
+  "source": {
+   "kind": "heritage",
+   "title": "Badcall — geological site account",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c3.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-2198",
+  "name": "Fossils between the lavas at Bennane Head",
+  "subject": "Geology",
+  "text": "The cliffs towards Bennane Head are dominated by volcanic rocks, but thin sedimentary intervals contain graptolites. These marine colonies changed rapidly through Ordovician time. Their fossils help date the quieter intervals between volcanic episodes and place the surrounding volcanic rocks in sequence.",
+  "lat": 55.14563,
+  "lon": -4.98686,
+  "source": {
+   "kind": "heritage",
+   "title": "Balcreuchan Port - Bennane Head — geological site account",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c14.pdf#page=5"
+  }
+ },
+ {
+  "id": "geo-gcr-3295",
+  "name": "A mineral thermometer near Dinnet",
+  "subject": "Geology",
+  "text": "Minerals in the rocks at Balnacraig have been used to estimate the temperatures and pressures those rocks experienced underground. Different minerals grow together under different conditions. Matching the surviving combinations to those conditions lets researchers reconstruct part of the Highland landscape’s history before erosion brought it to the surface.",
+  "lat": 57.09748,
+  "lon": -2.85904,
+  "source": {
+   "kind": "heritage",
+   "title": "Balnacraig, Dinnet — geological site account",
+   "url": "https://nora.nerc.ac.uk/id/eprint/501936/1/PGEOLA-D-11-00074R2.pdf#page=39"
+  }
+ },
+ {
+  "id": "geo-gcr-3160",
+  "name": "The fossil zone on Barf",
+  "subject": "Geology",
+  "text": "On the Lake District fell called Barf, graptolites provide a particularly good record of the interval geologists call the simulans Zone. These small colonial animals lived in the Ordovician sea. Their remains allow rocks on this hillside to be matched with distant beds deposited during the same stretch of time.",
+  "lat": 54.62799,
+  "lon": -3.21358,
+  "source": {
+   "kind": "heritage",
+   "title": "Barf — geological site account",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c11.pdf#page=10"
+  }
+ },
+ {
+  "id": "geo-gcr-17",
+  "name": "Both sides of a volcano at Bearraich",
+  "subject": "Geology",
+  "text": "At Bearraich on Mull there are lava flows and volcanic ash, but also sheets of rock that hardened below the surface. A basalt dyke cuts across older ground, while a dolerite sill spread along it. One stretch of coast preserves both eruptions and the routes taken by magma underground.",
+  "lat": 56.36862,
+  "lon": -6.18355,
+  "source": {
+   "kind": "heritage",
+   "title": "Bearraich — geological site account",
+   "url": "https://data.jncc.gov.uk/data/4d4cae50-042e-4115-835c-ea8106dbe1a0/gcr-v4-british-tertiary-volcanic-province-c5.pdf#page=10"
+  }
+ },
+ {
+  "id": "geo-gcr-81",
+  "name": "Where Skye’s granite meets older beds",
+  "subject": "Geology",
+  "text": "At Beinn an Dubhaich on Skye, the edge of a granite intrusion meets much older sedimentary rocks. The older beds are folded, and the boundary with the granite is exposed. Geologists can examine both sides of the encounter where magma pushed into a landscape with a history of its own.",
+  "lat": 57.2009,
+  "lon": -5.97751,
+  "source": {
+   "kind": "heritage",
+   "title": "Beinn an Dubhaich — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-81.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-1536",
+  "name": "The soft side of Dartmoor granite",
+  "subject": "Geology",
+  "text": "Bellever Quarry exposes what happens when Dartmoor granite starts to break down. Alongside the products of alteration are deposits of material that moved on the slope. The quarry lets researchers examine two stages in making a landscape: solid rock weakening in place, then its debris travelling downhill.",
+  "lat": 50.57145,
+  "lon": -3.89577,
+  "source": {
+   "kind": "heritage",
+   "title": "Bellever Quarry — geological site account",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c4.pdf#page=32"
+  }
+ },
+ {
+  "id": "geo-gcr-2028",
+  "name": "The distant source of Bickerton Hill",
+  "subject": "Geology",
+  "text": "Some material in the Triassic rocks of Bickerton Hill appears to have travelled a long way, probably from older rocks far to the east. The source can be investigated by identifying the rock fragments in the deposit. A Cheshire hillside thus preserves pieces of a landscape beyond its present horizon.",
+  "lat": 53.08769,
+  "lon": -2.7353,
+  "source": {
+   "kind": "heritage",
+   "title": "Bickerton Hill — geological site account",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c3.pdf#page=48"
+  }
+ },
+ {
+  "id": "geo-gcr-1218",
+  "name": "Two ages of sand at Blackborough End",
+  "subject": "Geology",
+  "text": "At Blackborough End, flint-rich sand and gravel deposited during the Ice Age bank up against much older beds called the Leziate Beds. Sand alone can look much the same from one layer to the next. The pebbles and the shape of the contact reveal two widely separated episodes.",
+  "lat": 52.70452,
+  "lon": 0.47695,
+  "source": {
+   "kind": "heritage",
+   "title": "Blackborough End — geological site account",
+   "url": "https://webapps.bgs.ac.uk/memoirs/docs/B01590.html/1000"
+  }
+ },
+ {
+  "id": "geo-gcr-2897",
+  "name": "A change of pace at Blackbrook Reservoir",
+  "subject": "Geology",
+  "text": "Near Blackbrook Reservoir, finely layered beds of the Ives Head Formation lie below a deposit called the South Quarry Breccia. Breccia contains angular fragments of broken rock. The contrast between fine layers and coarse fragments records dramatically different ways for sediment to accumulate in ancient Charnwood Forest.",
+  "lat": 52.75087,
+  "lon": -1.31178,
+  "source": {
+   "kind": "heritage",
+   "title": "Blackbrook Reservoir — geological site account",
+   "url": "https://data.jncc.gov.uk/data/9c466e51-66be-454f-b253-bb9bef176de3/gcr-v20-precambrian-rocks-of-england-and-wales-c2.pdf#page=11"
+  }
+ },
+ {
+  "id": "geo-gcr-2128",
+  "name": "The last lavas on the Montrose coast",
+  "subject": "Geology",
+  "text": "Between Black Rock and East Comb, the coast cuts through lavas at the top of the Montrose Volcanic Formation. A succession of flows records separate outpourings rather than one continuous eruption. Their position at the top gives geologists a reference for the closing part of this volcanic chapter.",
+  "lat": 56.63049,
+  "lon": -2.49957,
+  "source": {
+   "kind": "heritage",
+   "title": "Black Rock to East Comb — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2128.pdf#page=4"
+  }
+ },
+ {
+  "id": "geo-gcr-2229",
+  "name": "The rock that steers a Highland river",
+  "subject": "Geology",
+  "text": "The Abhainn an t-Strath Chuileannaich swings across its upland valley in broad bends. Part of the explanation lies downstream. A stretch of resistant schist sets the level towards which the river can cut. That rocky threshold influences how the channel winds across softer ground upstream.",
+  "lat": 57.90365,
+  "lon": -4.65015,
+  "source": {
+   "kind": "heritage",
+   "title": "Abhainn an t-Strath Chuileannaich — geological site account",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=28"
+  }
+ },
+ {
+  "id": "geo-gcr-2549",
+  "name": "Why the Teifi spreads into falls at Cenarth",
+  "subject": "Geology",
+  "text": "At the upper end of Cenarth Gorge the Teifi is about 25 metres wide. Downstream it spreads to roughly 80 metres, where a platform of rock fans out beneath the water. The falls form across that widening floor, giving the river a series of steps as it leaves the gorge.",
+  "lat": 52.04616,
+  "lon": -4.52487,
+  "source": {
+   "kind": "heritage",
+   "title": "Afon Teifi at Cenarth — geological site account",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c3.pdf#page=16"
+  }
+ },
+ {
+  "id": "geo-gcr-75",
+  "name": "The water between Skye’s lava flows",
+  "subject": "Geology",
+  "text": "At Allt Geodh’ a’ Ghamhna, layers deposited by water interrupt a succession of lava flows. Water returned and laid down sediment before another eruption buried the surface. Compared with rocks on neighbouring islands, this interruption helps geologists put the volcanic histories of Skye and Rum in order.",
+  "lat": 57.19282,
+  "lon": -6.35597,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt Geodh' a' Ghamhna — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-75.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-1230",
+  "name": "The rock that hardened a waterfall",
+  "subject": "Geology",
+  "text": "In the valley of Allt nan Uamh, a sheet of magma heated and hardened the grit beside it. That hardened rock now forms a waterfall. The intrusion itself contains dark hornblende crystals in pink feldspar, but its influence extends beyond its edge into the shape of the stream.",
+  "lat": 58.11606,
+  "lon": -4.96139,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt nan Uamh — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1230.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-185",
+  "name": "The riverbank that changed an ice-age explanation",
+  "subject": "Geology",
+  "text": "Layers in the River Almond bank near Perth were once taken as evidence that a retreating ice sheet had advanced again. A later interpretation sees a delta building out into the sea while the ice continued to melt. The riverbank stayed the same. What changed was the explanation that fitted the deposits.",
+  "lat": 56.41956,
+  "lon": -3.48564,
+  "source": {
+   "kind": "heritage",
+   "title": "Almondbank — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-185.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-76",
+  "name": "The crystal traffic jam at An Clèireach",
+  "subject": "Geology",
+  "text": "At An Clèireach on Skye, a sheet of magma cut through an older pile of lava flows. Its texture suggests that large feldspar crystals formed early and accumulated until they crowded the sheet. The solid rock preserves evidence of crystals moving within magma before the last liquid froze.",
+  "lat": 57.41207,
+  "lon": -6.43868,
+  "source": {
+   "kind": "heritage",
+   "title": "An Cleireach — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-76.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-2445",
+  "name": "The cluster beneath Ardsheal Hill",
+  "subject": "Geology",
+  "text": "Geologists mapping Ardsheal Hill and its peninsula identified around twenty significant intrusions and pipes of broken rock. They belong to a cluster near Duror of Appin. The individual outcrops are clues to a larger underground system whose full extent may reach beneath Loch Linnhe.",
+  "lat": 56.64731,
+  "lon": -5.32328,
+  "source": {
+   "kind": "heritage",
+   "title": "Ardsheal Hill and Peninsula — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2445.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-1967",
+  "name": "A lost desert floor at Conisbrough",
+  "subject": "Geology",
+  "text": "At Ashfield Brick-clay Pit, a rock face less than twenty metres high records an extraordinary gap. Erosion stripped away hundreds of metres of older rock, leaving a desert surface where sand collected in hollows. A tropical sea then flooded that ground and buried it beneath lagoon mud and shelly marine beds.",
+  "lat": 53.47846,
+  "lon": -1.22473,
+  "source": {
+   "kind": "heritage",
+   "title": "Ashfield Brick-clay Pit — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1967.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-832",
+  "name": "Where Loch Lomond ice paused at Aucheneck",
+  "subject": "Geology",
+  "text": "At Aucheneck near Killearn, a ridge of debris marks the former end of a glacier. Ice carried and pushed material to its margin during the Loch Lomond Readvance. When the ice melted, the ridge remained, preserving a line that once separated ice-covered ground from the land beyond.",
+  "lat": 56.01615,
+  "lon": -4.44236,
+  "source": {
+   "kind": "heritage",
+   "title": "Aucheneck — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-832.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-2071",
+  "name": "The volcanic shore between Balmerino and Wormit",
+  "subject": "Geology",
+  "text": "Beside the Firth of Tay, a rock succession some 350 metres thick contains lavas, volcanic debris, sandstone and claystone. The sedimentary beds record intervals between eruptions. Fossils and radiometric dates independently place this part of Fife’s volcanic history in the Early Devonian.",
+  "lat": 56.41148,
+  "lon": -3.04448,
+  "source": {
+   "kind": "heritage",
+   "title": "Balmerino to Wormit — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2071.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-190",
+  "name": "The green layer beneath Barrington’s chalk",
+  "subject": "Geology",
+  "text": "The old chalk workings at Barrington near Cambridge expose a greenish bed between darker Gault mudstones and the chalk above. Called the Cambridge Greensand, it marks a change in the sediment accumulating on the Cretaceous sea floor. The quarry preserves that transition as well as the more familiar chalk.",
+  "lat": 52.14092,
+  "lon": 0.04364,
+  "source": {
+   "kind": "heritage",
+   "title": "Barrington Chalk Pit — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-190.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-1850",
+  "name": "The platform beneath the Seven Sisters",
+  "subject": "Geology",
+  "text": "Between Seaford Head and Beachy Head, the white chalk cliffs are only the upper part of the coastline. Below them lies a rock platform, fringed in places by a narrow beach of chalk and flint. As cliffs retreat, the platform records where their face once stood.",
+  "lat": 50.7629,
+  "lon": 0.11205,
+  "source": {
+   "kind": "heritage",
+   "title": "Beachy Head to Seaford Head — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1850.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-297",
+  "name": "The hidden granite beneath Beckfoot Quarry",
+  "subject": "Geology",
+  "text": "Beckfoot Quarry cuts into the Eskdale pluton, a body of rock formed when magma cooled underground. It is part of a much larger mass beneath the Lake District, most of which remains concealed. This one opening exposes part of the underground foundations beneath a much wider mountain landscape.",
+  "lat": 54.39175,
+  "lon": -3.28822,
+  "source": {
+   "kind": "heritage",
+   "title": "Beckfoot Quarry — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-297.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-1876",
+  "name": "The grey clay at Bees’ Nest near Brassington",
+  "subject": "Geology",
+  "text": "East of Brassington, the grey clay at Bees’ Nest Pit contains fossil plant remains. These beds belong to the Brassington Formation, for which the pit is a reference locality. Amid a Derbyshire landscape famous for its ancient limestone, the clay preserves a much younger chapter of vegetation history.",
+  "lat": 53.08852,
+  "lon": -1.64087,
+  "source": {
+   "kind": "heritage",
+   "title": "Bees Nest — geological site account",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c9.pdf#page=45"
+  }
+ },
+ {
+  "id": "geo-gcr-1225",
+  "name": "Two missing chapters across Loch Assynt",
+  "subject": "Geology",
+  "text": "Across Loch Assynt, Beinn Garbh shows ancient gneiss beneath level beds of sandstone. Younger quartzite cuts across both and tilts gently east. Each boundary marks a surface on which part of the earlier landscape had already worn away. Two separate gaps in geological time are visible on one mountain.",
+  "lat": 58.15327,
+  "lon": -5.02228,
+  "source": {
+   "kind": "heritage",
+   "title": "Beinn Gharbh — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1225.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-13",
+  "name": "Two magmas at Beinn na Seilg",
+  "subject": "Geology",
+  "text": "On the Ardnamurchan peninsula, the rocks between Beinn na Seilg and Beinn nan Ord preserve evidence that two different magmas were present together. One was richer in silica than the other. Textures inside the cooled intrusion let geologists recognise that encounter long after erosion removed the volcano’s surface.",
+  "lat": 56.68671,
+  "lon": -6.16489,
+  "source": {
+   "kind": "heritage",
+   "title": "Beinn na Seilg to Beinn nan Ord — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-13.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-1272",
+  "name": "Where celestine meets the marl at Ben Knowle",
+  "subject": "Geology",
+  "text": "At Ben Knowle in Somerset, the mineral celestine can be seen in contact with the greenish marl that holds it. Nearby beds include both red and green marl. Together these exposures show exactly where the mineral occurs in the succession, something a loose crystal could never reveal.",
+  "lat": 51.20258,
+  "lon": -2.69772,
+  "source": {
+   "kind": "heritage",
+   "title": "Ben Knowle — geological site account",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c6.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-898",
+  "name": "The coral reef beside the A170",
+  "subject": "Geology",
+  "text": "Two disused quarries beside the A170 near East Ayton expose Jurassic rocks at Betton Farm. The coral bed here contains a reef whose framework was built by corals. A feature we associate with warm seas survives beside a Yorkshire road because the sea floor hardened into limestone.",
+  "lat": 54.25671,
+  "lon": -0.46263,
+  "source": {
+   "kind": "heritage",
+   "title": "Betton Farm — geological site account",
+   "url": "https://www.palass.org/sites/default/files/media/annual_meetings/2014/field_guide_2014.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-1625",
+  "name": "The ground beneath Glencoe’s volcano",
+  "subject": "Geology",
+  "text": "Bidean nam Bian preserves the surface on which part of the Glencoe volcano began to grow. Erosion has exposed the contact between the old ground and the volcanic rocks that buried it. Higher in the sequence, material survived in a block that dropped along faults inside the volcanic centre.",
+  "lat": 56.647,
+  "lon": -5.01813,
+  "source": {
+   "kind": "heritage",
+   "title": "Bidean nam Bian — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1625.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-1300",
+  "name": "Why Dorset’s Black Head looks black",
+  "subject": "Geology",
+  "text": "Viewed from Osmington Mills, a series of landslips gives the impression of an almost continuous dark cliff. This is how Black Head got its name. New slips expose different parts of the Kimmeridge Clay from year to year, making the coastline a changing cross-section through a Jurassic sea floor.",
+  "lat": 50.63748,
+  "lon": -2.39236,
+  "source": {
+   "kind": "heritage",
+   "title": "Black Head — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1300.pdf"
+  }
  }
 ]
