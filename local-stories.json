@@ -21050,5 +21050,382 @@
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-mesozoic-tertiary-stratigraphy/"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-2692",
+  "name": "The upside-down beds of Glen Garry",
+  "subject": "Geology",
+  "text": "Along the A9 and the River Garry, sandstone beds preserve clues to which way up they formed. In places those clues point down. The beds had already been overturned when another bout of mountain building bent them into the great arch geologists can trace across the glen.",
+  "lat": 56.77736,
+  "lon": -3.98747,
+  "source": {
+   "kind": "heritage",
+   "title": "A9 Road Cuttings and River Garry Gorge — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/710/sssi-citation.pdf"
+  }
+ },
+ {
+  "id": "geo-gcr-2760",
+  "name": "The missing sharks of Abden",
+  "subject": "Geology",
+  "text": "Victorian fossil hunters found fish bones on the Fife coast at Abden. Researchers have since recognised about nine kinds of fish in this one bed. One of the surprises is how rarely sharks turn up. Even what is scarce in a fossil bed can tell us something about the water those fish inhabited.",
+  "lat": 56.07438,
+  "lon": -3.16386,
+  "source": {
+   "kind": "heritage",
+   "title": "Abden — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2760.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1767",
+  "name": "The underwater currents at Aberarth",
+  "subject": "Geology",
+  "text": "The rocks between Aberarth and Morfa record currents that ran along an ancient sea floor. Water laden with sediment rushed downslope, scouring the bed before dropping its load. Flow after flow carried material north-east, building great underwater fans out into the basin that once occupied this part of Wales.",
+  "lat": 52.25821,
+  "lon": -4.22038,
+  "source": {
+   "kind": "heritage",
+   "title": "Aberarth - Morfa — geological site account",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c3.pdf#page=59"
+  }
+ },
+ {
+  "id": "geo-gcr-1741",
+  "name": "When the sea reached Abercriban",
+  "subject": "Geology",
+  "text": "Two quarry faces near Abercriban capture a change of landscape on a remarkable scale. Rivers once spread the red sediment here that gives the Old Red Sandstone its name. Higher in the succession, limestone takes over. By early Carboniferous times, shallow seawater covered ground that those rivers once crossed.",
+  "lat": 51.80194,
+  "lon": -3.35811,
+  "source": {
+   "kind": "heritage",
+   "title": "Abercriban Quarries — geological site account",
+   "url": "https://data.jncc.gov.uk/data/d156c160-558d-4855-9927-6066e183045e/gcr-v31-old-red-sandstone-c5.pdf#page=51"
+  }
+ },
+ {
+  "id": "geo-gcr-284",
+  "name": "An ocean closing beside Ramsey Island",
+  "subject": "Geology",
+  "text": "Along Ramsey Island between Aber Mawr and Porth Lleuog, some molten rock erupted and some hardened underground. Geologists link both kinds to the slow closing of the Iapetus Ocean. These Pembrokeshire cliffs preserve part of the volcanic history of an ocean that disappeared long before the Atlantic opened.",
+  "lat": 51.86192,
+  "lon": -5.34833,
+  "source": {
+   "kind": "heritage",
+   "title": "Aber Mawr to Porth Lleuog — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-284.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-111",
+  "name": "Two chapters in the banks of the Seiont",
+  "subject": "Geology",
+  "text": "The banks of the Afon Seiont expose two successive chapters of Ordovician time. Geologists call the older rocks Arenig and the younger ones Llanvirn. Finding them one above the other gives the river a particular value. It preserves the order of events that isolated outcrops elsewhere can leave in doubt.",
+  "lat": 53.13128,
+  "lon": -4.26814,
+  "source": {
+   "kind": "heritage",
+   "title": "Afon Seiont — geological site account",
+   "url": "https://www.llyw.cymru/sites/default/files/publications/2018-06/a487-ffordd-osgoi-caernarfon-i-bontnewydd-da-adroddiad-asesu-technegol-pennod-8.pdf#page=39"
+  }
+ },
+ {
+  "id": "geo-gcr-2551",
+  "name": "The bends that stayed put at Cors Caron",
+  "subject": "Geology",
+  "text": "From above, a winding river looks as though it must keep wandering. At Cors Caron, researchers checked that idea against archaeology and the sediment beside the Teifi. Their evidence suggests that the channel held much the same course for two or three centuries. A bend on a map can outlast generations.",
+  "lat": 52.24716,
+  "lon": -3.92831,
+  "source": {
+   "kind": "heritage",
+   "title": "Afon Teifi at Cors Caron — geological site account",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c3.pdf#page=49"
+  }
+ },
+ {
+  "id": "geo-gcr-2159",
+  "name": "The clay beneath Aldeburgh’s brick pit",
+  "subject": "Geology",
+  "text": "The clay at Aldeburgh’s old brick pit has a second use beyond brickmaking. It preserves deposits attributed to the Bramertonian, an interval early in the Ice Age. Few places expose material from that interval. A shallow excavation in Suffolk gives geologists a glimpse of time that is missing from much of the landscape.",
+  "lat": 52.15802,
+  "lon": 1.58706,
+  "source": {
+   "kind": "heritage",
+   "title": "Aldeburgh Brick Pit — geological site account",
+   "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010012-001845-SZC_Bk6_ES_V2_Ch14_Terrestrial_Ecology_Ornithology_Appx14A2_Designated_Sites.pdf#page=164"
+  }
+ },
+ {
+  "id": "geo-gcr-517",
+  "name": "Aldeburgh Hall’s buried sea life",
+  "subject": "Geology",
+  "text": "A shallow pit near Aldeburgh Hall opens a window into the Pliocene sea. Its deposit belongs to the Coralline Crag, a formation rich in the remains of marine animals. The concentration of fossils here lets researchers piece together a whole community of sea life from a small patch of Suffolk ground.",
+  "lat": 52.15357,
+  "lon": 1.58524,
+  "source": {
+   "kind": "heritage",
+   "title": "Aldeburgh Hall — geological site account",
+   "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010012-001845-SZC_Bk6_ES_V2_Ch14_Terrestrial_Ecology_Ornithology_Appx14A2_Designated_Sites.pdf#page=165"
+  }
+ },
+ {
+  "id": "geo-gcr-2225",
+  "name": "A burn with a stop-start history",
+  "subject": "Geology",
+  "text": "The banks of Allt a’ Choire in the Grampians record what happened after the last ice age. Sometimes the burn deposited sediment. At other times it cut back into the material it had laid down. The surviving layers reveal distinct episodes of change across thousands of years.",
+  "lat": 57.41414,
+  "lon": -3.88866,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt a` Choire — geological site account",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c2.pdf#page=71"
+  }
+ },
+ {
+  "id": "geo-gcr-852",
+  "name": "The mica pages of Allt Cracaig",
+  "subject": "Geology",
+  "text": "Along the Allt Cracaig coast, tiny flakes of two minerals, biotite and muscovite, line up within the rock. Their alignment gives the schist a grain along which it can part. Thin quartz-rich layers interrupt the pattern, preserving differences in the original sediment even after heat and pressure transformed it.",
+  "lat": 57.19367,
+  "lon": -5.65377,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt Cracaig Coast — geological site account",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c7.pdf#page=61"
+  }
+ },
+ {
+  "id": "geo-gcr-2221",
+  "name": "The floods written into Allt Mor",
+  "subject": "Geology",
+  "text": "Floodwater in a steep Highland burn can shift both stones and the channel that carries them. At Allt Mor, researchers reconstructed decades of floods and changes in the torrent’s course. That record lets them connect events that lasted hours with changes to the mountainside that remained visible years later.",
+  "lat": 57.15203,
+  "lon": -3.68185,
+  "source": {
+   "kind": "heritage",
+   "title": "Allt Mor — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/44/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2160",
+  "name": "The coal seam at Ambergate",
+  "subject": "Geology",
+  "text": "Ambergate Quarry is largely filled in, but its surviving face preserves the Belperlawn Coal alongside the beds that enclose it. Coal records plant matter accumulating on wet ground. The adjoining layers tell the other half of the story, revealing what was deposited before the plants grew and what eventually buried them.",
+  "lat": 53.06269,
+  "lon": -1.465,
+  "source": {
+   "kind": "heritage",
+   "title": "Ambergate Quarry — geological site account",
+   "url": "https://www.derbyshire.gov.uk/site-elements/documents/pdf/leisure/countryside/countryside-sites/waterways-wetlands/cromford-canal/scoping-study/cromford-canal-report-on-preliminary-scoping-and-options-study.pdf#page=58"
+  }
+ },
+ {
+  "id": "geo-gcr-3165",
+  "name": "A seam of magma at An Fharaid Mhòr",
+  "subject": "Geology",
+  "text": "A narrow band of rock cuts the western cliffs of An Fharaid Mhòr. Only a metre or two thick, it marks a crack that once filled with molten rock. The magma cooled against the walls and hardened there. Erosion has since opened a cross-section through that underground event.",
+  "lat": 58.16619,
+  "lon": -5.2989,
+  "source": {
+   "kind": "heritage",
+   "title": "An Fharaid Mhor — geological site account",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c7.pdf#page=49"
+  }
+ },
+ {
+  "id": "geo-gcr-2076",
+  "name": "The magma beneath the Saltcoats shore",
+  "subject": "Geology",
+  "text": "The shore between Ardrossan and Saltcoats exposes rock that formed underground around 300 million years ago. Magma forced its way into older beds and cooled there. Much of the material that once lay above it has worn away, leaving a coastline where the buried workings of ancient volcanic activity are on show.",
+  "lat": 55.63633,
+  "lon": -4.80322,
+  "source": {
+   "kind": "heritage",
+   "title": "Ardrossan to Saltcoats Coast — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/79/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-835",
+  "name": "Two kinds of ice at Dunbeath",
+  "subject": "Geology",
+  "text": "A stream beside the Dunbeath Water cuts through two different deposits left by moving ice. Each contains a mixture of debris the ice picked up along its route. Comparing them at Baile an t-Sratha helps geologists distinguish separate journeys across Caithness, even though the ice itself has long since melted.",
+  "lat": 58.25705,
+  "lon": -3.46291,
+  "source": {
+   "kind": "heritage",
+   "title": "Baile an t-Sratha — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-835.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1777",
+  "name": "The tiny timekeepers of Baltic Quarry",
+  "subject": "Geology",
+  "text": "Some of the most revealing finds at Baltic Quarry would fit on a fingertip. Tiny shells called foraminifera and tooth-like fossils called conodonts help date the Llanelly Formation. Their particular combination places these beds in the Arundian, giving geologists a way to compare this Welsh quarry with rocks far beyond it.",
+  "lat": 51.79655,
+  "lon": -3.35795,
+  "source": {
+   "kind": "heritage",
+   "title": "Baltic Quarry — geological site account",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c9.pdf#page=27"
+  }
+ },
+ {
+  "id": "geo-gcr-713",
+  "name": "The snow-built ridge of Baosbheinn",
+  "subject": "Geology",
+  "text": "A ridge of loose stones on Baosbheinn owes its shape to a bank of snow. Rockfall from above could travel across the snow and collect at its lower edge. Once the snow vanished, the bank of rubble remained. The remarkable size of this Highland example helped draw geologists’ attention to it.",
+  "lat": 57.64756,
+  "lon": -5.59536,
+  "source": {
+   "kind": "heritage",
+   "title": "Baosbheinn — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-713.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2097",
+  "name": "Two clues in the Beckford gravels",
+  "subject": "Geology",
+  "text": "At Beckford, an old river left a terrace of gravel above its later course. The gravel pit yielded both mammal remains and stone artefacts made by people. Those finds help researchers compare this abandoned river level with terraces elsewhere, piecing together a landscape from which the river itself has moved on.",
+  "lat": 52.02466,
+  "lon": -2.0342,
+  "source": {
+   "kind": "heritage",
+   "title": "Beckford Gravel Pit — geological site account",
+   "url": "https://www.worcestershire.gov.uk/sites/default/files/2023-02/eca_profile_18_carrant_brook_corridor.pdf#page=8"
+  }
+ },
+ {
+  "id": "geo-gcr-1895",
+  "name": "A buried estuary above Bembridge",
+  "subject": "Geology",
+  "text": "At Bembridge on the Isle of Wight, the Steyne Wood Clay contains fossils from water influenced by the sea. The striking detail is its height. The deposit now sits roughly 38 to 40 metres above present sea level, making an old estuary a marker in the changing relationship between land and sea.",
+  "lat": 50.67948,
+  "lon": -1.08067,
+  "source": {
+   "kind": "heritage",
+   "title": "Bembridge — geological site account",
+   "url": "https://gala.gre.ac.uk/id/eprint/37550/7/37750_HAGGART_Quaternary_sea_level_landforms_and_sediments_in_southern_England.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-1379",
+  "name": "The buried sheets of Benbeoch",
+  "subject": "Geology",
+  "text": "At Benbeoch near Dalmellington, molten rock spread sideways between existing layers and cooled into sheets called sills. The resulting rock is basaltic, like many lavas, but it solidified beneath the surface. The hill preserves part of a volcanic system at the level where the magma was still underground.",
+  "lat": 55.34778,
+  "lon": -4.37895,
+  "source": {
+   "kind": "heritage",
+   "title": "Benbeoch, Dalmellington — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/196/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-3297",
+  "name": "The fracture on Ben Oss",
+  "subject": "Geology",
+  "text": "A major break in the Highland bedrock crosses the north-eastern flank of Ben Oss. The Ben Oss Fault displaces rocks that geologists can trace across the hillside. Its course can be recognised both on the ground and from the air, where a whole mountainside reveals the scale of the fracture.",
+  "lat": 56.40298,
+  "lon": -4.76696,
+  "source": {
+   "kind": "heritage",
+   "title": "Ben Oss — geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/188/site-management-statement.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-1074",
+  "name": "A shallow shelf at Birdshill Quarry",
+  "subject": "Geology",
+  "text": "Birdshill Quarry’s limestone began in shallow water on the edge of a deep ocean. During the late Ordovician, the area lay about thirty degrees from the equator. The quarry face preserves a former ocean margin and a clue to how far this piece of land has travelled since the limestone formed.",
+  "lat": 51.88934,
+  "lon": -4.03212,
+  "source": {
+   "kind": "heritage",
+   "title": "Birdshill Quarry — geological site account",
+   "url": "https://naturalresources.wales/media/640116/SSSI_0300_SMS_EN001bbdf.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-394",
+  "name": "Two layers of fish at Birkenhead Burn",
+  "subject": "Geology",
+  "text": "At Birkenhead Burn near Lesmahagow, fish fossils occur in two separate beds. One is little more than a metre thick. The other is more than four metres thick. That separation matters because the burn exposes two distinct intervals when fish remains accumulated, giving researchers a chance to compare them.",
+  "lat": 55.60138,
+  "lon": -3.96567,
+  "source": {
+   "kind": "heritage",
+   "title": "Birkenhead Burn — geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-384.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-328",
+  "name": "The quieter water of Blackden Brook",
+  "subject": "Geology",
+  "text": "Millstone Grit gives the Peak District some of its boldest edges, but Blackden Brook preserves a quieter part of the same story. Here the succession includes mudstone and siltstone. Their fine grains settled in the basin under conditions quite different from the currents that carried the coarse sand of the gritstone.",
+  "lat": 53.39276,
+  "lon": -1.82778,
+  "source": {
+   "kind": "heritage",
+   "title": "Blackden Brook — geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c9.pdf#page=17"
+  }
+ },
+ {
+  "id": "geo-gcr-3004",
+  "name": "The last copper outcrop at Black Scar",
+  "subject": "Geology",
+  "text": "Copper once drew attention to Middleton Tyas in North Yorkshire. At Black Scar Quarry, rock containing copper minerals still survives in outcrop. This matters because old workings elsewhere in the district have disappeared from view. A single quarry preserves evidence of what brought miners to the area.",
+  "lat": 54.44213,
+  "lon": -1.64456,
+  "source": {
+   "kind": "heritage",
+   "title": "Black Scar, Middleton Tyas — geological site account",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c3.pdf#page=45"
+  }
+ },
+ {
+  "id": "geo-gcr-2249",
+  "name": "The stone that water left at Blashenwell",
+  "subject": "Geology",
+  "text": "At Blashenwell Farm, fresh water helped build a deposit of limestone called tufa. As dissolved calcium carbonate came out of the water, it accumulated as solid rock. The deposit grew exceptionally large for southern England, which is why this Dorset farm has attracted geological interest for generations.",
+  "lat": 50.62463,
+  "lon": -2.06851,
+  "source": {
+   "kind": "heritage",
+   "title": "Blashenwell Farm — geological site account",
+   "url": "https://eprints.soton.ac.uk/496867/2/GCR_RTM_final_2024_AAM.pdf#page=70"
+  }
+ },
+ {
+  "id": "geo-gcr-264",
+  "name": "Where the Jurassic turns a page at Blea Wyke",
+  "subject": "Geology",
+  "text": "The rocks at Blea Wyke preserve a boundary that is difficult to see elsewhere in the Cleveland Basin. Beds from the end of the Early Jurassic give way to the first deposits of the Middle Jurassic. Following the layers here lets researchers compare the closing chapter of one interval with the opening of the next.",
+  "lat": 54.39799,
+  "lon": -0.47583,
+  "source": {
+   "kind": "heritage",
+   "title": "Blea Wyke — geological site account",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c5.pdf#page=49"
+  }
+ },
+ {
+  "id": "geo-gcr-1396",
+  "name": "A limestone reference at Blisworth",
+  "subject": "Geology",
+  "text": "At Blisworth Rectory Farm, a quarry exposes nearly the full thickness of the local Jurassic limestone formation. Many outcrops show only a few beds. Having almost the whole sequence together helps geologists put scattered exposures in order and work out where each belongs in the story of the ancient sea.",
+  "lat": 52.17016,
+  "lon": -0.9523,
+  "source": {
+   "kind": "heritage",
+   "title": "Blisworth Rectory Farm — geological site account",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c4.pdf#page=26"
+  }
  }
 ]
