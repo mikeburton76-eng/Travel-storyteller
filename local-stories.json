@@ -35610,5 +35610,1305 @@
    "title": "GCR site account 1297: RINGSTEAD",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1297.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-194",
+  "name": "South Lodge Pit — A seam of unusually rich chalk",
+  "subject": "Geology",
+  "text": "Chalk at Taplow holds an unusual concentration of phosphate. The old pit in the Thames valley also yielded sea urchins, belemnites and relatives of starfish. Their remains help geologists recognise how much time is packed into a remarkably thin slice of the Cretaceous seabed.",
+  "lat": 51.52919,
+  "lon": -0.69461,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 194: SOUTH LODGE PIT",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-194.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-485",
+  "name": "Southminster, Goldsands Road Pit — When two rivers shared a bed",
+  "subject": "Geology",
+  "text": "The Thames once flowed through this part of Essex. At Goldsands Road, gravel marks the course it took after ice diverted it and its waters joined the Medway. The pebbles beneath Southminster put an ancient river channel well away from either river’s present banks.",
+  "lat": 51.65514,
+  "lon": 0.83283,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 7. Quaternary of the Thames: Chapter 5 (Essex)",
+   "url": "https://data.jncc.gov.uk/data/9a0272b3-e7c2-4157-90a3-6fadeda5ea64/gcr-v7-quaternary-of-the-thames-c5.pdf#page=83"
+  }
+ },
+ {
+  "id": "geo-gcr-648",
+  "name": "Pennyland — A lake beneath the Caithness coast",
+  "subject": "Geology",
+  "text": "The waves west of Thurso wash rocks that formed at the bottom of a Devonian lake. At Pennyland, many of the thin layers containing fish preserve only fragments. A few hold whole fish, giving a remarkably complete picture of the animals that swam here.",
+  "lat": 58.59766,
+  "lon": -3.52529,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 648: PENNYLAND",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-648.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-3224",
+  "name": "Cusop Dingle — Purple soils in an ancient floodplain",
+  "subject": "Geology",
+  "text": "The purple bands at Cusop Dingle mark old soils. Streams once carried sand through shallow channels here, while mud on the surrounding floodplain had time to develop into soil. Buried together, the sand and soil preserve both the flowing river and the land beside it.",
+  "lat": 52.07239,
+  "lon": -3.11973,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 31. The Old Red Sandstone of Great Britain: Chapter 5 (The Anglo-Welsh Basin)",
+   "url": "https://data.jncc.gov.uk/data/d156c160-558d-4855-9927-6066e183045e/gcr-v31-old-red-sandstone-c5.pdf#page=26"
+  }
+ },
+ {
+  "id": "geo-gcr-2742",
+  "name": "Den Wick — More than one layer of ice debris",
+  "subject": "Geology",
+  "text": "Den Wick on Orkney holds layers of till, the mixture of sediment a glacier leaves behind. One layer would tell us ice passed this way. Several, stacked in sequence, let geologists compare what successive movements of the ice picked up and carried across the islands.",
+  "lat": 58.96473,
+  "lon": -2.7381,
+  "source": {
+   "kind": "heritage",
+   "title": "Volume 6: Quaternary of Scotland",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2742.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-928",
+  "name": "Newbridge — Time around a Yorkshire quarry",
+  "subject": "Geology",
+  "text": "At Newbridge, the old quarry faces expose different parts of the Jurassic. Beds in the western and southern faces reach a younger part of the Oxfordian than much of the quarry. To piece together the succession, geologists had to follow the rocks around the pit.",
+  "lat": 54.26655,
+  "lon": -0.77243,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 928: NEWBRIDGE",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-928.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2599",
+  "name": "Pitch Coppice — Where the Ludlow begins",
+  "subject": "Geology",
+  "text": "One boundary in geological time has its international reference point in a Shropshire quarry. At Pitch Coppice, the change above the Much Wenlock Limestone marks the beginning of the Ludlow. Researchers comparing Silurian rocks across the world can refer back to this particular succession.",
+  "lat": 52.35297,
+  "lon": -2.77443,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 19. British Silurian Stratigraphy: Chapter 5 (The Ludlow Series)",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c5.pdf#page=7"
+  }
+ },
+ {
+  "id": "geo-gcr-891",
+  "name": "Meall a’ Ghiubhais — A mountain with the layers reversed",
+  "subject": "Geology",
+  "text": "High on Meall a’ Ghiubhais, ancient sandstone sits above younger rocks. The explanation is a thrust, a gently inclined fracture along which a great sheet of rock moved. The mountain preserves part of the travelling sheet long after erosion wore much of it away.",
+  "lat": 57.61823,
+  "lon": -5.38808,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 34. Lewisian, Torridonian and Moine Rocks of Scotland: Chapter 5 (Moine Thrust Belt)",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c5.pdf#page=81"
+  }
+ },
+ {
+  "id": "geo-gcr-2495",
+  "name": "Point of Ayre — Lava on the Orkney shore",
+  "subject": "Geology",
+  "text": "At the Point of Ayre in Deerness, the foreshore exposes volcanic rock among the sedimentary rocks for which Orkney is famous. The contrast matters. The islands preserve more than the deposits of Devonian lakes. Eruptions interrupted that history, leaving lava in the same geological record.",
+  "lat": 58.91996,
+  "lon": -2.71283,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 2495: POINT OF AYRE",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2495.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1228",
+  "name": "Luban Croma (Leathad Aonghas) — Magma that stopped underground",
+  "subject": "Geology",
+  "text": "At Luban Croma in Assynt, molten rock spread sideways underground and cooled in sheets called sills. Some contain a distinctive rock named after nearby Breabag. Its outcrops occupy a narrow belt, allowing geologists to follow an intrusion across the hills where erosion has uncovered it.",
+  "lat": 58.07757,
+  "lon": -4.91579,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site lists: Igneous and Mineralogy blocks | Advisor to Government on Nature Conservation | JNCC",
+   "url": "https://jncc.defra.gov.uk/our-work/gcr-site-lists-igneous-and-mineralogy-blocks/"
+  }
+ },
+ {
+  "id": "geo-gcr-484",
+  "name": "Gartness — Ice, a lake and the sea",
+  "subject": "Geology",
+  "text": "Around Gartness, ice left more than a blanket of rubble. Some deposits settled in a lake fed by glaciers, while others formed in the sea. Read in sequence, those deposits let geologists reconstruct a landscape whose water level and shoreline changed as the ice retreated.",
+  "lat": 56.05708,
+  "lon": -4.41764,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 484: GARTNESS",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-484.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-647",
+  "name": "Holborn Head Quarry — A small fish in the flagstone",
+  "subject": "Geology",
+  "text": "Holborn Head Quarry in Caithness yielded an unusually good collection of a small Devonian fish called Osteolepis panderi. It shared its waters with several other species. The quarry’s fossil haul lets researchers compare members of a whole fish community from hundreds of millions of years ago.",
+  "lat": 58.61758,
+  "lon": -3.58642,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 647: HOLBORN HEAD QUARRY",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-647.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2270",
+  "name": "Ryecroft Quarry — Fluids beyond the granite",
+  "subject": "Geology",
+  "text": "At Ryecroft Quarry, altered minerals tell a story about a nearby body of granite. The quarry lies beyond the mapped zone where heat from the granite transformed the surrounding rock. Fluids could travel farther, leaving a chemical trace beyond the reach of that obvious baking.",
+  "lat": 50.65092,
+  "lon": -3.63726,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 5. Igneous Rocks of South-West England: Chapter 4 (Pre-orogenic volcanics (Group B sites))",
+   "url": "https://data.jncc.gov.uk/data/558bda0a-e483-4a5a-bb3b-4e28a3896f39/gcr-v5-igneous-rocks-of-south-west-england-c4.pdf#page=63"
+  }
+ },
+ {
+  "id": "geo-gcr-516",
+  "name": "The Cliff, Gedgrave — A sand wave above a shell bed",
+  "subject": "Geology",
+  "text": "The low cliff at Gedgrave packs two seabeds into about three metres. Below are silty deposits rich in fossils. Above, sloping layers mark sand waves that migrated across the bottom. The sharp break between them preserves a change in the way the sea moved sediment.",
+  "lat": 52.08424,
+  "lon": 1.49791,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 15. British Tertiary Stratigraphy: Chapter 10 (The Coralline Crag)",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c10.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-767",
+  "name": "Janny Wood — A boundary in the River Eden",
+  "subject": "Geology",
+  "text": "At Janny Wood in Mallerstang, the River Eden cuts across a reference boundary within the Carboniferous. The distinction can be subtle. Geologists use changes in the limestone and the tiny fossils it contains to recognise where the Asbian ends and the Brigantian begins.",
+  "lat": 54.42871,
+  "lon": -2.33522,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 5 (Stainmore Basin and Askrigg Block)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c5.pdf#page=25"
+  }
+ },
+ {
+  "id": "geo-gcr-966",
+  "name": "Haw Crag — A missing chapter beneath the boulders",
+  "subject": "Geology",
+  "text": "Near Bell Busk, the Haw Crag Boulder Bed rests on older limestone. The contact marks a gap in the record. Part of the earlier history is missing, so the boulders record both a new deposit and a sharp interruption in the making of the local limestone.",
+  "lat": 54.004,
+  "lon": -2.13346,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 6 (Craven Basin)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c6.pdf#page=39"
+  }
+ },
+ {
+  "id": "geo-gcr-1827",
+  "name": "Snowdon (Yr Wyddfa) — The hollows around Yr Wyddfa",
+  "subject": "Geology",
+  "text": "Around Yr Wyddfa, steep, hollowed bowls bite into the mountain on several sides. Snow once accumulated in these hollows and turned to moving ice, which deepened them into glacial corries. The sharp ridges between them preserve what was left as glaciers cut back into the mountain.",
+  "lat": 53.07507,
+  "lon": -4.04573,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 2. Quaternary of Wales: Chapter 8 (The Quaternary of North Wales)",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c8.pdf#page=15"
+  }
+ },
+ {
+  "id": "geo-gcr-1302",
+  "name": "Meikle Ross (Borgue Coast) — Two seabeds tangled together",
+  "subject": "Geology",
+  "text": "On the Borgue coast at Meikle Ross, red mudstones meet dark beds containing fossils of drifting colonies called graptolites. Movement along a broad zone of deformation interleaved the two rock packages. Beds lying side by side today began as quite different deposits on the ancient seabed.",
+  "lat": 54.77821,
+  "lon": -4.11991,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 19. British Silurian Stratigraphy: Chapter 4 (The Wenlock Series)",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c4.pdf#page=127"
+  }
+ },
+ {
+  "id": "geo-gcr-1348",
+  "name": "Ditchley Road Quarry — From open sea to sheltered lagoon",
+  "subject": "Geology",
+  "text": "The beds at Ditchley Road Quarry record changes in a shallow Jurassic sea. At times the water circulated freely over a carbonate shelf. Later beds carry evidence of sheltered lagoons and brackish water. A single quarry preserves conditions that would once have occupied different parts of a coastline.",
+  "lat": 51.87601,
+  "lon": -1.46612,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 3 (The Middle Jurassic stratigraphy of the Cotswolds)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=106"
+  }
+ },
+ {
+  "id": "geo-gcr-2283",
+  "name": "Old Man — Sand carried by the wind",
+  "subject": "Geology",
+  "text": "On Gugh in the Isles of Scilly, the Old Man site preserves fine sand carried by wind during the last cold stage. Researchers dated the deposit using signals stored in its mineral grains. Those tiny grains record a cold, windswept landscape beneath the island we see today.",
+  "lat": 49.89623,
+  "lon": -6.33002,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 14. Quaternary of South-West England: Chapter 8 (The Quaternary history of the Isles of Scilly)",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c8.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-1291",
+  "name": "Cullivoe — Stone stretched along a fault",
+  "subject": "Geology",
+  "text": "At Cullivoe in Shetland, gneiss records movement along the Hascosay Slide Zone. Deep in the crust, pressure and deformation allowed minerals to change shape as rock masses moved past one another. The resulting fabric preserves movement that took place long before erosion exposed these rocks.",
+  "lat": 60.70233,
+  "lon": -0.99344,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 34. Lewisian, Torridonian and Moine Rocks of Scotland: Prelims & Chapter 1 (Lewisian, Torridonian and Moine rocks of Scotland: an introduction)",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c0-c1.pdf#page=39"
+  }
+ },
+ {
+  "id": "geo-gcr-184",
+  "name": "Maryton — Peat beneath an old estuary",
+  "subject": "Geology",
+  "text": "At Maryton on the Montrose Basin, buried peat lies among layers deposited in an estuary. Peat formed when plants accumulated on wet ground. Estuary sediment tells of tidal water. Finding both in the same cliff helps reconstruct changes in the local shoreline after the last ice age.",
+  "lat": 56.69959,
+  "lon": -2.51845,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 184: MARYTON",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-184.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1148",
+  "name": "Machrihanish Coast and South Kintyre — Kintyre’s belt of lava",
+  "subject": "Geology",
+  "text": "The volcanic rocks near Machrihanish continue inland across southern Kintyre. Separate exposures belong to a belt of Carboniferous lavas, linking the coast with hills farther east. Mapping those disconnected patches helps recover the extent of lava flows that erosion has since cut into pieces.",
+  "lat": 55.41667,
+  "lon": -5.75335,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 27. Carboniferous and Permian Igneous Rocks of Great Britain North of the Variscan Front: Chapter 2 (Dinantian volcanic rocks of the Midland Valley of Scotland and adjacent areas)",
+   "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c2.pdf#page=67"
+  }
+ },
+ {
+  "id": "geo-gcr-314",
+  "name": "Teilia Quarry — The skin of ancient leaves",
+  "subject": "Geology",
+  "text": "At Teilia Quarry in north Wales, some Carboniferous plant fossils retain their cuticle, the thin outer covering of a leaf. A leaf outline can reveal its shape. Preserved cuticle lets researchers look much closer and study how individual cells were arranged across its surface.",
+  "lat": 53.32104,
+  "lon": -3.38335,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 9. Palaeozoic Palaeobotany of Great Britain: Chapter 5 (Lower Carboniferous)",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c5.pdf#page=71"
+  }
+ },
+ {
+  "id": "geo-gcr-1965",
+  "name": "Wood Lee Common, Maltby — A reef built by tiny colonies",
+  "subject": "Geology",
+  "text": "At Wood Lee Common in Maltby, dense, irregular lumps of limestone preserve a Permian reef. Much of its framework came from bryozoans, tiny animals living together in colonies. Shells of snails, bivalves and brachiopods record some of the other animals that shared the reef.",
+  "lat": 53.41806,
+  "lon": -1.19875,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 1965: WOOD LEE COMMON, MALTBY",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1965.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2344",
+  "name": "Dundonald Burn — Pollen at the changing shore",
+  "subject": "Geology",
+  "text": "Sediments at Dundonald Burn hold two different kinds of witness to a shifting Ayrshire shore. Pollen records plants growing in the area, while marine fossils show when seawater reached it. Together they help reconstruct how this coast changed after the last ice age.",
+  "lat": 55.60129,
+  "lon": -4.64036,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 2344: DUNDONALD BURN",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2344.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2044",
+  "name": "The Knolls — A bank on the Carboniferous seabed",
+  "subject": "Geology",
+  "text": "At Crow Hill in the Clitheroe Knolls, pale, massive limestone overlies more distinctly layered rock. The contrast records a mound rising from a Carboniferous seabed and sediments accumulating between such mounds. What looks like a change in building stone preserves the shape of an underwater landscape.",
+  "lat": 53.88766,
+  "lon": -2.33848,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 6 (Craven Basin)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c6.pdf#page=18"
+  }
+ },
+ {
+  "id": "geo-gcr-831",
+  "name": "Cross Roads Quarry — A Jurassic seabed across an Oxford park",
+  "subject": "Geology",
+  "text": "At Rock Edge in Oxford, the old Cross Roads Quarry exposes a long face of Jurassic limestone. Geologists can follow a single level sideways and watch the character of the rock change. That reveals neighbouring parts of the same seabed, preserved within a city park.",
+  "lat": 51.75404,
+  "lon": -1.20389,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 831: CROSS ROADS QUARRY",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-831.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-129",
+  "name": "Ogof Hen — When the sea returned to Ogof Hên",
+  "subject": "Geology",
+  "text": "At Ogof Hên on the Pembrokeshire coast, the lowest Arenig beds record the sea advancing over an older surface. This coastal section gave its name to a rock formation. Its importance lies in preserving the beginning of the flooding, as well as the deposits that followed.",
+  "lat": 51.87669,
+  "lon": -5.33489,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 18. British Cambrian to Ordovician Stratigraphy: Chapter 8 (Arenig to Ashgill in South Wales)",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c8.pdf#page=6"
+  }
+ },
+ {
+  "id": "geo-gcr-1744",
+  "name": "Halesowen Road Cutting — The first rush of sand",
+  "subject": "Geology",
+  "text": "At Halesowen Road Cutting, a sandstone marks an early influx of sand after a period of earth movement. The base itself is hidden, so geologists used the relationships of the exposed beds to work out their position. A road cutting helped reconstruct a much wider change in drainage.",
+  "lat": 52.4508,
+  "lon": -2.04336,
+  "source": {
+   "kind": "heritage",
+   "title": "British Upper",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c7.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-2562",
+  "name": "Jumb Quarry, Kentmere — Volcanic ash as a measuring tool",
+  "subject": "Geology",
+  "text": "At Jumb Quarry in Kentmere, little pellets of volcanic ash became caught in rock that was later squeezed into slate. Their distorted shapes gave geologists a way to measure the deformation. A product of an eruption became a gauge of the forces that later built mountains.",
+  "lat": 54.45942,
+  "lon": -2.85224,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 3. Caledonian Structures in Britain: South of the Midland Valley: Chapter 3 (Lake District)",
+   "url": "https://data.jncc.gov.uk/data/d95bc7bf-7b9b-4bd9-a18e-ab877058dd7b/gcr-v3-caledonian-structures-c3.pdf#page=49"
+  }
+ },
+ {
+  "id": "geo-gcr-850",
+  "name": "Eilean Chlamail to Camas nan Ceann — Ancient basement beside Loch Hourn",
+  "subject": "Geology",
+  "text": "Along the northern shore of Loch Hourn, bands of ancient gneiss sit among rocks made from younger sands. The gneiss already had a history before those sands accumulated. The coastal section lets geologists separate that older history from the later deformation the rocks experienced together.",
+  "lat": 57.15057,
+  "lon": -5.68259,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 34. Lewisian, Torridonian and Moine Rocks of Scotland: Chapter 7 (Moine (Central))",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c7.pdf#page=71"
+  }
+ },
+ {
+  "id": "geo-gcr-2450",
+  "name": "Knockvologan to Eilean a’Chalmain — An inclusion the size of an island",
+  "subject": "Geology",
+  "text": "On the shore near Knockvologan on Mull, masses of dark igneous rock occur at strikingly different scales. Some measure only centimetres. One is large enough to form much of Eilean a’ Chalmain. Seeing the full range helps geologists interpret the relationships between the rock bodies.",
+  "lat": 56.2999,
+  "lon": -6.35072,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 2450: KNOCKVOLOGAN TO EILEAN A'CHALMAIN",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2450.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-1524",
+  "name": "Corrie Shore to Brodick — Desert sands at Corrie harbour",
+  "subject": "Geology",
+  "text": "Around Corrie harbour on Arran, red sandstone and a rock made of angular fragments preserve contrasting Permian landscapes. Wind could move and sort sand grain by grain, while coarse broken debris accumulated much nearer its source. The shore exposes both kinds of deposit in succession.",
+  "lat": 55.63364,
+  "lon": -5.13674,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 24. Permian and Triassic Red Beds and the Penarth Group of Great Britain: Chapter 2 (British Permian red beds)",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c2.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-1256",
+  "name": "Stormy Down, near Bridgend — A dinosaur among the shells",
+  "subject": "Geology",
+  "text": "At Stormy Down near Bridgend, fossil shells and the remains of several kinds of fish occur in a succession that has also yielded dinosaur material. The unusual combination brings land and water into the same story near the end of the Triassic in south Wales.",
+  "lat": 51.52019,
+  "lon": -3.66105,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 24. Permian and Triassic Red Beds and the Penarth Group of Great Britain: Chapter 4 (British Penarth Group sites)",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c4.pdf#page=16"
+  }
+ },
+ {
+  "id": "geo-gcr-308",
+  "name": "Llammarch Dingle — Rivers before the coal forests",
+  "subject": "Geology",
+  "text": "At Llammarch Dingle, on the eastern side of the South Wales Coalfield, Millstone Grit preserves deposits laid down mainly by rivers. The sequence is relatively thin here. It records the arrival and movement of sediment across the area before the better-known coal-bearing layers accumulated.",
+  "lat": 51.80341,
+  "lon": -3.1348,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 11. British Upper Carboniferous Stratigraphy: Chapter 4 (South Wales)",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c4.pdf#page=41"
+  }
+ },
+ {
+  "id": "geo-gcr-2408",
+  "name": "Sgavoch Rock — Pillows made of lava",
+  "subject": "Geology",
+  "text": "At Sgavoch Rock, rounded masses preserve lava that erupted underwater. The water chilled the outside of each tongue into a skin while molten rock continued to push from within. Breakouts produced more rounded lobes, building up the distinctive pile geologists call pillow lava.",
+  "lat": 55.08458,
+  "lon": -5.01992,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 17. Caledonian Igneous Rocks of Great Britain: Chapter 2 (Early Ordovician volcanic rocks and associated ophiolitic assemblages of Scotland)",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c2.pdf#page=75"
+  }
+ },
+ {
+  "id": "geo-gcr-1793",
+  "name": "Taracliff Bay to Newark Bay — A fish bed across Orkney",
+  "subject": "Geology",
+  "text": "On the Deerness coast between Taracliff Bay and Newark Bay lies the Sandwick Fish Bed. It separates two great divisions of the Stromness flagstones. Because geologists can recognise the bed elsewhere, this one episode in an ancient lake helps them match rocks across Orkney.",
+  "lat": 58.9169,
+  "lon": -2.77702,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 31. The Old Red Sandstone of Great Britain: Chapter 2 (The Orcadian Basin)",
+   "url": "https://data.jncc.gov.uk/data/d156c160-558d-4855-9927-6066e183045e/gcr-v31-old-red-sandstone-c2.pdf#page=38"
+  }
+ },
+ {
+  "id": "geo-gcr-736",
+  "name": "The Wrekin range — The volcanic ridge of the Wrekin",
+  "subject": "Geology",
+  "text": "The ridge across the Wrekin preserves several different parts of an ancient volcanic landscape. Lava cooled at the surface, explosive eruptions left beds of debris, and other molten rock hardened underground. Erosion has brought those different levels together along a single Shropshire ridge.",
+  "lat": 52.66341,
+  "lon": -2.56699,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 20. Precambrian Rocks of England and Wales: Chapter 5 (Shropshire, Radnor and Llangynog)",
+   "url": "https://data.jncc.gov.uk/data/9c466e51-66be-454f-b253-bb9bef176de3/gcr-v20-precambrian-rocks-of-england-and-wales-c5.pdf#page=9"
+  }
+ },
+ {
+  "id": "geo-gcr-538",
+  "name": "Dwrhyd Pit — Trilobites that link Wales to Scandinavia",
+  "subject": "Geology",
+  "text": "Near St Davids, Dwrhyd Pit yielded a particularly varied collection of well-preserved Cambrian trilobites. Recognising the same kinds elsewhere allowed geologists to match these Welsh beds with rocks in Scandinavia. The creatures provide a connection across a much greater distance than the little pit suggests.",
+  "lat": 51.87747,
+  "lon": -5.20998,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 18. British Cambrian to Ordovician Stratigraphy: Chapter 4 (Cambrian of South Wales: St David's area)",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c4.pdf#page=14"
+  }
+ },
+ {
+  "id": "geo-gcr-2832",
+  "name": "High Moorsley Quarry — A landslide under the Permian sea",
+  "subject": "Geology",
+  "text": "High Moorsley Quarry preserves a landslide that happened underwater. Material broke loose and travelled downslope while sediment was still accumulating on the floor of the Permian sea. Coarse, jumbled debris interrupts the limestone and records the sudden movement of part of that seabed.",
+  "lat": 54.80371,
+  "lon": -1.48116,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 2832: HIGH MOORSLEY QUARRY",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2832.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-903",
+  "name": "Littlemore — A channel between Jurassic reefs",
+  "subject": "Geology",
+  "text": "At Littlemore, clay and impure limestone filled a channel between coral reefs in the Jurassic sea around Oxford. At one point very little new sediment arrived. Ammonite shells accumulated in a concentrated bed, preserving animals with affinities to both northern and more southerly seas.",
+  "lat": 51.72185,
+  "lon": -1.23052,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 903: LITTLEMORE RAILWAY CUTTING",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-903.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-2585",
+  "name": "River West Allen at Blackett Bridge — A river with room to move",
+  "subject": "Geology",
+  "text": "At Blackett Bridge, the West Allen flows through two small basins separated by a narrow stretch confined by glacial deposits. Old maps reveal a difference. In the basins the channel has shifted across the valley floor, while the narrow reach gives it much less room.",
+  "lat": 54.88072,
+  "lon": -2.34364,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 13. Fluvial Geomorphology of Great Britain: Chapter 5 (Fluvial geomorphology of north-east England)",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c5.pdf#page=18"
+  }
+ },
+ {
+  "id": "geo-gcr-897",
+  "name": "Hackness Head — A patch of Jurassic sea left behind",
+  "subject": "Geology",
+  "text": "West of Hackness, two quarries expose limestone from a patch of Jurassic rock separated from the main outcrop by the Derwent valley. Corals and sponges help identify the old seabed. The isolated patch shows how a valley can divide rocks that once extended across a wider area.",
+  "lat": 54.30055,
+  "lon": -0.51785,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 897: HACKNESS HEAD",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-897.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-3340",
+  "name": "Pentre-bach Quarries — Where a Welsh limestone takes its name",
+  "subject": "Geology",
+  "text": "Near Dyserth, the northern Pentre-bach quarry is the reference locality for the Foel Formation. The two quarries together expose its beds and the beginning of younger limestone above. Geologists can come back to this succession when deciding how to identify the same rocks elsewhere.",
+  "lat": 53.29377,
+  "lon": -3.40948,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 8 (North Wales Shelf)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c8.pdf#page=20"
+  }
+ },
+ {
+  "id": "geo-gcr-826",
+  "name": "Findrassie — The early reptile finds of Elgin",
+  "subject": "Geology",
+  "text": "Wooded pits at Findrassie supplied some of the first reptiles recognised from the sandstones around Elgin. The quality of their preservation helped researchers distinguish animals that lived in Triassic Scotland. Today the overgrown quarries give little hint of their role in uncovering that fauna.",
+  "lat": 57.67012,
+  "lon": -3.33022,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 10. Fossil Reptiles of Great Britain: Chapter 4 (British Triassic fossil reptile sites)",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c4.pdf#page=39"
+  }
+ },
+ {
+  "id": "geo-gcr-1091",
+  "name": "Nant y Graean and Nant Ganol — Cambrian beds in a mountain stream",
+  "subject": "Geology",
+  "text": "East of Trawsfynydd, Nant y Graean cuts through sandstone and mudstone of the Maentwrog Formation. The beds generally tilt gently upstream, though some are folded. Fossils around these streams help identify the age of rocks that are much harder to date along the Mawddach estuary.",
+  "lat": 52.85667,
+  "lon": -3.87799,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 18. British Cambrian to Ordovician Stratigraphy: Chapter 3 (Cambrian of North Wales)",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c3.pdf#page=15"
+  }
+ },
+ {
+  "id": "geo-gcr-1231",
+  "name": "Glen Oykel North — A small circle of broken limestone",
+  "subject": "Geology",
+  "text": "On the floor of Glen Oykel lies a roughly oval patch of jumbled limestone blocks, only about twenty metres across. Coarse and fine fragments form layers, surrounded by quite different rocks. Its unusual shape and contents prompted geologists to map even this small patch in detail.",
+  "lat": 58.10208,
+  "lon": -4.86517,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 17. Caledonian Igneous Rocks of Great Britain: Chapter 7 (Late Ordovician to mid-Silurian alkaline intrusions of the North-west Highlands of Scotland)",
+   "url": "https://data.jncc.gov.uk/data/e8d99afd-6cb0-4695-8a95-eeca5050a20b/gcr-v17-caledonian-igneous-rocks-of-great-britain-c7.pdf#page=45"
+  }
+ },
+ {
+  "id": "geo-gcr-2433",
+  "name": "Loch Braigh Horrisdale to Sidhean Mor — Two histories on the Wester Ross knolls",
+  "subject": "Geology",
+  "text": "Ice smoothed the rocky knolls around Loch Braigh Horrisdale, exposing ancient gneiss. Patches of younger Torridonian sandstone survive close by. The sandstone accumulated after the gneiss had already formed and been eroded, so the contact preserves a land surface far older than the glaciers.",
+  "lat": 57.72857,
+  "lon": -5.716,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 34. Lewisian, Torridonian and Moine Rocks of Scotland: Chapter 3 (Lewisian of the Scottish mainland)",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c3.pdf#page=56"
+  }
+ },
+ {
+  "id": "geo-gcr-139",
+  "name": "First cutting west of Notgrove — What a railway uncovered near Salperton",
+  "subject": "Geology",
+  "text": "When the railway cut through the Cotswolds west of Notgrove station, it revealed the upper beds of the Inferior Oolite. The cutting lies closer to Salperton than to Notgrove itself. Geologists have returned to the nineteenth-century section to compare descriptions of the Jurassic succession.",
+  "lat": 51.88615,
+  "lon": -1.88009,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 3 (The Middle Jurassic stratigraphy of the Cotswolds)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=76"
+  }
+ },
+ {
+  "id": "geo-gcr-149",
+  "name": "Seavington St Mary Quarry — An outlier at the western limit",
+  "subject": "Geology",
+  "text": "South of Seavington St Mary, faults helped preserve an isolated patch of Jurassic rock. The quarry lies on the most westerly English outcrop of the Inferior Oolite. Its position matters because it gives geologists a western point of comparison for beds better known farther east.",
+  "lat": 50.92637,
+  "lon": -2.85436,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 2 (The Middle Jurassic stratigraphy of Wessex)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c2.pdf#page=45"
+  }
+ },
+ {
+  "id": "geo-gcr-2798",
+  "name": "Tin Mill Race — How a sea scorpion breathed",
+  "subject": "Geology",
+  "text": "Tin Mill Race has yielded fossils of eurypterids, extinct aquatic relatives of scorpions. Among the exceptional finds are parts of their breathing apparatus. Most fossils reveal the outline of an animal or its hard outer covering. These remains preserve evidence of how it actually lived.",
+  "lat": 52.37442,
+  "lon": -2.7939,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 35: Fossil Arthropods of Great Britain: Chapter 2 (Pre-Carboniferous Fossil Arthropods)",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c2.pdf#page=51"
+  }
+ },
+ {
+  "id": "geo-gcr-1552",
+  "name": "Corrie Shore, Arran — A long Carboniferous record on Arran",
+  "subject": "Geology",
+  "text": "On Arran’s east coast, the beds along Corrie Shore span an unusually large part of the early Carboniferous. Erosion has cut across the succession, bringing rocks of different ages to shore level. Geologists can follow that stretch of time through neighbouring exposures along the coast.",
+  "lat": 55.65321,
+  "lon": -5.14467,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 2 (Midland Valley Basin)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c2.pdf#page=82"
+  }
+ },
+ {
+  "id": "geo-gcr-1964",
+  "name": "River Ure Cliff, Ripon Parks — White veins in a folded river cliff",
+  "subject": "Geology",
+  "text": "At Ripon Parks, the River Ure cuts into Permian gypsum. A thick bed low in the cliff has gentle folds. The thinner layers above are tightly crumpled and fractured, with white fibres of gypsum filling veins. The same cliff shows how differently neighbouring beds responded to movement.",
+  "lat": 54.17121,
+  "lon": -1.52587,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 1964: RIVER URE CLIFF, RIPON PARKS",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1964.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2273",
+  "name": "Northward Bight — An old beach above the waves",
+  "subject": "Geology",
+  "text": "At Northward Bight on St Martin’s, an old beach deposit sits on bedrock beneath younger debris. Geologists have disagreed over how many beaches the sequence contains. Distinguishing wave-washed material from rubble that moved downslope makes a difference to the history of sea level around Scilly.",
+  "lat": 49.96533,
+  "lon": -6.26229,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 14. Quaternary of South-West England: Chapter 8 (The Quaternary history of the Isles of Scilly)",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c8.pdf#page=28"
+  }
+ },
+ {
+  "id": "geo-gcr-1519",
+  "name": "West Whipcott Quarry — Fossils swept into the deep",
+  "subject": "Geology",
+  "text": "The limestone at West Whipcott Quarry formed in a deep marine trough, yet some of its material came from a shallow shelf many kilometres away. Dense currents carried sediment and fossil fragments down the sloping seabed. Their cargo records two environments in a single rock.",
+  "lat": 50.95974,
+  "lon": -3.32628,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 10 (Culm Trough)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c10.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-1021",
+  "name": "Oykel Bridge — A sandy seabed turned to schist",
+  "subject": "Geology",
+  "text": "At Oykel Bridge, the gorge exposes rocks that began as shallow marine sediments roughly a billion years ago. Burial, heat and compression transformed them into quartz-rich schist with thin layers rich in mica. The river has cut down through material once buried deep in the crust.",
+  "lat": 57.96934,
+  "lon": -4.7311,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 34. Lewisian, Torridonian and Moine Rocks of Scotland: Chapter 6 (Moine (North))",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c6.pdf#page=87"
+  }
+ },
+ {
+  "id": "geo-gcr-1520",
+  "name": "Kiln Cottage Quarry — When the limestone stopped arriving",
+  "subject": "Geology",
+  "text": "Kiln Cottage Quarry near Bampton records a change in the deep Carboniferous basin of Devon. For a time, underwater currents delivered limestone sediment. Then that supply ceased. Fossil relatives of squid called ammonoids help geologists establish when the change took place.",
+  "lat": 50.98915,
+  "lon": -3.49668,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 10 (Culm Trough)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c10.pdf#page=15"
+  }
+ },
+ {
+  "id": "geo-gcr-878",
+  "name": "Dundonnell — Sheets of rock in Wester Ross",
+  "subject": "Geology",
+  "text": "Above Srath Beag near Dundonnell, a west-facing scarp exposes part of the Moine Thrust Belt. Great sheets of rock moved along gently inclined faults here. Mapping where those sheets repeat and bend helps geologists reconstruct the order in which this part of the Highlands was assembled.",
+  "lat": 57.84256,
+  "lon": -5.15967,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 34. Lewisian, Torridonian and Moine Rocks of Scotland: Chapter 5 (Moine Thrust Belt)",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c5.pdf#page=68"
+  }
+ },
+ {
+  "id": "geo-gcr-2380",
+  "name": "Tidmoor Point to East Fleet Coast — Jurassic rock behind Chesil Beach",
+  "subject": "Geology",
+  "text": "Chesil Beach shelters the Fleet lagoon, but its banks and foreshore reveal a much older shoreline story. Around Tidmoor Point, low exposures preserve beds from the Callovian, part of the Jurassic. Following the lagoon edge links sections that would look insignificant in isolation.",
+  "lat": 50.60557,
+  "lon": -2.50514,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 2 (The Middle Jurassic stratigraphy of Wessex)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c2.pdf#page=8"
+  }
+ },
+ {
+  "id": "geo-gcr-2241",
+  "name": "Kemble Cuttings — Shell sand beside the railway",
+  "subject": "Geology",
+  "text": "South of Kemble station, the railway exposed limestone containing broken shells and sloping beds of rounded grains. Moving water sorted and shifted this material across a Jurassic seabed. A fault partway along the cutting brings another formation against the rocks exposed near the tunnel.",
+  "lat": 51.67761,
+  "lon": -2.03683,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 3 (The Middle Jurassic stratigraphy of the Cotswolds)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=32"
+  }
+ },
+ {
+  "id": "geo-gcr-1380",
+  "name": "Hareheugh Craigs — A possible plug near Kelso",
+  "subject": "Geology",
+  "text": "The rocky hill of Hareheugh Craigs cuts through the surrounding Kelso lavas. That relationship shows its molten rock arrived after the lava it pierced. Geological surveyors interpreted the intrusion as a probable volcanic plug, a remnant of the plumbing beneath a Carboniferous volcano.",
+  "lat": 55.65208,
+  "lon": -2.49498,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 27. Carboniferous and Permian Igneous Rocks of Great Britain North of the Variscan Front: Chapter 3 (Dinantian volcanic rocks of the Northumberland, Solway and Tweed basins)",
+   "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c3.pdf#page=25"
+  }
+ },
+ {
+  "id": "geo-gcr-2420",
+  "name": "Skeo Taing to Clugan — A slice through ancient ocean rocks",
+  "subject": "Geology",
+  "text": "Between Skeo Taing and Clugan on Unst, the coast cuts through thick bodies of altered dunite and gabbro. Such rocks normally belong deep beneath an ocean floor. Here their positions can be mapped above sea level, giving geologists a rare chance to compare competing accounts of their formation.",
+  "lat": 60.75395,
+  "lon": -0.82669,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 2420: SKEO TAING TO CLUGAN",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2420.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-89",
+  "name": "South Main Road Quarry — The fossils beneath Dundry’s building stone",
+  "subject": "Geology",
+  "text": "Dundry Hill was quarried for freestone, but the beds below the building stone drew fossil researchers. South Main Road Quarry belongs to this cluster of Jurassic exposures. Ammonites and other marine shells made the hill a reference locality for describing animals from that ancient sea.",
+  "lat": 51.38643,
+  "lon": -2.62435,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 3 (The Middle Jurassic stratigraphy of the Cotswolds)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=7"
+  }
+ },
+ {
+  "id": "geo-gcr-2043",
+  "name": "Little Mearley - Limekiln, Pendle Hill — Deep water on Pendle Hill",
+  "subject": "Geology",
+  "text": "The flank of Pendle Hill exposes rocks laid down in a deep Carboniferous basin. At Little Mearley and Limekiln, the beds form the older part of a succession traced through neighbouring cloughs. Together they let geologists follow changes in the supply of mud, lime and sand.",
+  "lat": 53.86428,
+  "lon": -2.34285,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 6 (Craven Basin)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c6.pdf#page=28"
+  }
+ },
+ {
+  "id": "geo-gcr-2964",
+  "name": "Glenkiln Burn — A burn that named a shale",
+  "subject": "Geology",
+  "text": "Glenkiln Burn gave its name to the Glenkiln Shales of southern Scotland. These dark beds are known for graptolites, the remains of small colonies that once drifted in the sea. Their changing forms help geologists match separate exposures of Ordovician mudstone across the Southern Uplands.",
+  "lat": 55.19023,
+  "lon": -3.56049,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 18. British Cambrian to Ordovician Stratigraphy: Chapter 15 (Scotland: Ordovician of the Southern Uplands Terrane)",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c15.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-2929",
+  "name": "Jennycliff Bay — Where the beds turned over",
+  "subject": "Geology",
+  "text": "At Jennycliff Bay on Plymouth Sound, some layers stand steeply while others have folded over until they are upside down. The bends preserve the effect of compression on a once much flatter sequence. A cliff face here can cross the same layer more than once.",
+  "lat": 50.34445,
+  "lon": -4.12425,
+  "source": {
+   "kind": "heritage",
+   "title": "Plymouth Sound, shores and cliffs (Geological SSSI) | PLYMOUTH.GOV.UK",
+   "url": "https://www.plymouth.gov.uk/plymouth-sound-shores-and-cliffs-geological-sssi"
+  }
+ },
+ {
+  "id": "geo-gcr-3310",
+  "name": "Lochan Uaine — A missing junction in the Highlands",
+  "subject": "Geology",
+  "text": "In the headwaters of the Farigaig, Lochan Uaine lies in a meltwater channel that cuts across contrasting rocks. Geologists once proposed that their junction might link two great Highland rock successions, the Moine and Dalradian. The exposed contacts gave them somewhere to test that idea.",
+  "lat": 57.27336,
+  "lon": -4.30276,
+  "source": {
+   "kind": "heritage",
+   "title": "The Dalradian rocks of the northern Grampian Highlands of Scotland",
+   "url": "https://scispace.com/pdf/the-dalradian-rocks-of-the-northern-grampian-highlands-of-2y42s80wgl.pdf#page=25"
+  }
+ },
+ {
+  "id": "geo-gcr-2152",
+  "name": "Whitberry Burn — Land and sea in a Cumbrian burn",
+  "subject": "Geology",
+  "text": "The log of Carboniferous beds at Whitberry Burn records rootlets as well as remains of marine animals such as crinoids and brachiopods. A rootlet marks a place where a plant could grow. A bed of marine shells records water covering the same area at a different time.",
+  "lat": 55.05951,
+  "lon": -2.75065,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 29. British Lower Carboniferous Stratigraphy: Chapter 3 (Northumberland Trough)",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c3.pdf#page=25"
+  }
+ },
+ {
+  "id": "geo-gcr-1548",
+  "name": "Corrie Burn — Lava and limestone in the Campsies",
+  "subject": "Geology",
+  "text": "The burns near Corrie Burn expose both lava of the Clyde Plateau and younger sedimentary beds. Between them they preserve volcanic activity and the return of conditions in which sediment could accumulate. The nearby Campsie Fault adds another chapter of movement to that local history.",
+  "lat": 55.97278,
+  "lon": -4.11428,
+  "source": {
+   "kind": "heritage",
+   "title": "Corrie Burn | Geological Society of Glasgow",
+   "url": "https://geologyglasgow.org.uk/sites/corrie-burn/"
+  }
+ },
+ {
+  "id": "geo-gcr-651",
+  "name": "Fassfern to Loch Ailort Road Cuttings — A road through the Moine",
+  "subject": "Geology",
+  "text": "Between Fassfern and Loch Ailort, road cuttings provide a long cross-section through the Moine rocks of the Highlands. No single cutting tells the whole story. Across about twenty-seven kilometres, exposures let geologists compare pieces of an ancient sedimentary succession transformed by heat and pressure.",
+  "lat": 56.85592,
+  "lon": -5.25316,
+  "source": {
+   "kind": "heritage",
+   "title": "Environmental Impact Assessment Record of Determination",
+   "url": "https://www.transport.gov.scot/media/3q4jljc1/a830-loch-eilt-rock-slope-rock-fall-mitigation-environmental-impact-assessment-record-of-determination.pdf#page=6"
+  }
+ },
+ {
+  "id": "geo-gcr-2259",
+  "name": "Tebay Road Cutting — A sharp bend in the Lune Gorge",
+  "subject": "Geology",
+  "text": "A road cutting south of Tebay slices through folded Silurian rocks. In one exposure, beds turn sharply at an angular hinge, a shape geologists call a chevron fold. The cutting reveals the bend in profile, making it possible to measure how the rocks were tilted and compressed.",
+  "lat": 54.40788,
+  "lon": -2.6062,
+  "source": {
+   "kind": "heritage",
+   "title": "Tebay geological field excursion",
+   "url": "https://geologyglasgow.org.uk/docs/017_070__gsgproceedings146_1489096616.pdf#page=28"
+  }
+ },
+ {
+  "id": "geo-gcr-106",
+  "name": "Midland Railway to Wye Valley — The shallow sea beside the Monsal Trail",
+  "subject": "Geology",
+  "text": "The old Midland Railway cut through successive limestones between Little Longstone and Wye Dale. In Carboniferous times this part of Derbyshire stood high beneath a shallow sea. While lime accumulated on that platform, much deeper basins around it filled with mud that became shale.",
+  "lat": 53.25505,
+  "lon": -1.72791,
+  "source": {
+   "kind": "heritage",
+   "title": "2000186",
+   "url": "https://ukfossils.co.uk/wp-content/uploads/2008/07/monsal-dale.pdf#page=4"
+  }
+ },
+ {
+  "id": "geo-gcr-2732",
+  "name": "Monstay Quarry — Two faces of a Silurian quarry",
+  "subject": "Geology",
+  "text": "At Monstay in Mortimer Forest, the lower quarry exposes thin limestone beds alternating with mudstone. Higher up, the limestone is harder and more nodular. Those contrasting textures help geologists follow changes in the Silurian sea even where the two exposures are separated by wooded ground.",
+  "lat": 52.35386,
+  "lon": -2.77591,
+  "source": {
+   "kind": "heritage",
+   "title": "Mortimer Forest - Fossil Collecting Guide (UK Fossils)",
+   "url": "https://ukfossils.co.uk/mortimer-forest/"
+  }
+ },
+ {
+  "id": "geo-gcr-1902",
+  "name": "Skipsea Withow — A lost lake in the Holderness coast",
+  "subject": "Geology",
+  "text": "At Skipsea Withow, lake deposits filled a hollow in sediment left by ice. Researchers sampled the buried peat and found remains of plants and small invertebrates. The coast now cuts through the deposits, exposing evidence of a freshwater landscape that once lay inland.",
+  "lat": 53.97438,
+  "lon": -0.19705,
+  "source": {
+   "kind": "heritage",
+   "title": "Microsoft Word - EAU94-37.doc",
+   "url": "https://www.york.ac.uk/inst/chumpal/EAU-reps/EAU94-37.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1580",
+  "name": "Winterbourne Railway Cutting — Which way did the ancient river run?",
+  "subject": "Geology",
+  "text": "Winterbourne Railway Cutting near Bristol exposes sandstone with sloping internal layers. These formed as sediment moved along the bed of a late Carboniferous river. Their orientation helped geologists work out something a modern map could never show on its own. The river flowed towards the north-west.",
+  "lat": 51.51739,
+  "lon": -2.50364,
+  "source": {
+   "kind": "heritage",
+   "title": "Strategic Environmental Assessment",
+   "url": "https://beta.southglos.gov.uk/static/4dbc361a60c6530e358a85d7b323de84/Strategic-Environmental-Assessment.pdf#page=37"
+  }
+ },
+ {
+  "id": "geo-gcr-1792",
+  "name": "South Stromness Coast Section — A lake bed that dried and cracked",
+  "subject": "Geology",
+  "text": "South of Stromness, Devonian rocks preserve ripples, mud cracks and mounds built by microbial communities. The ripples record moving water, while the cracks formed as wet sediment dried. Together the marks reveal a lake margin that was sometimes submerged and sometimes exposed to the air.",
+  "lat": 58.97234,
+  "lon": -3.35223,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 31. The Old Red Sandstone of Great Britain: Chapter 2 (The Orcadian Basin)",
+   "url": "https://data.jncc.gov.uk/data/d156c160-558d-4855-9927-6066e183045e/gcr-v31-old-red-sandstone-c2.pdf#page=35"
+  }
+ },
+ {
+  "id": "geo-gcr-2154",
+  "name": "Hafod y Calch — When a Welsh limestone rose above water",
+  "subject": "Geology",
+  "text": "At Hafod y Calch, an isolated patch of Carboniferous limestone records interruptions in a shallow sea. Some surfaces were exposed long enough for water to dissolve the limestone and for soil to begin forming. Later beds buried these short-lived landscapes and preserved their outlines.",
+  "lat": 52.97643,
+  "lon": -3.40955,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey",
+   "url": "https://nora.nerc.ac.uk/523612/1/CR03125N.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-823",
+  "name": "Clock House — Insects in the brick clay",
+  "subject": "Geology",
+  "text": "At Clock House Brickworks near Capel, working the Weald Clay brought thousands of fossil insects to light. Their fine structures can be much harder to recognise than a large shell or bone. Close study of the clay added a whole population of small land animals to Surrey’s fossil record.",
+  "lat": 51.13235,
+  "lon": -0.31994,
+  "source": {
+   "kind": "heritage",
+   "title": "EN GEO HANDBOOK inside (4157)",
+   "url": "https://storage.googleapis.com/natural-england-a2e-prod.appspot.com/AMIfv94vF8IjicfebuVhPGRAa_UzxuTy_NQg0ZfXwRj51GGd8NbpdkeglEYlBVk9O0VHrulSgNn2hGymffWZljOGja63bFUSJkTFwsFsI4QlQOkWpZW6KtjYdBGxW8VP3IaAcaYzVk-H-ng6oFg-QGnQnxoMKNGXNQ?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=natural-england-a2e-prod%40appspot.gserviceaccount.com%2F20261213%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261213T090504Z&X-Goog-Expires=600&X-Goog-Signature=07aad97f707e63e40779044dccf5e01fe04f4cef944f8c086c03cb6972c0ff9419fca6e3d897b9eeeaa6813ba9da398329834bafecf8b32c05ee22550fc66395b041abb96f1003b84deca16e3f3cebe3a066b0579da3954cec8eabac74c3a1d18e486f42604a8fdbe4f57134c9e95c82ce74e89240643d7167864536936d9dd305ce53a31b0b4ce8ba613579def73ff143963c88a80dce92fdc7d61c60b55fd42ed1ae4e0c1aa5eed2506f921d074315dd369620bcc303651481398fa567a452d7f0b35d0d39bab2391b3b709114b87cb6d9a265fce79b8e18c84ca284b3123dca648d5d9296fb5ff7011013aca7108a3c465935a6b22a8eda1de5cd238dfaba&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B+filename%3D%22st11.8_part_2%5B1%5D.pdf%22#page=42"
+  }
+ },
+ {
+  "id": "geo-gcr-1324",
+  "name": "Wolston Sand Pit — The fine lines in Wolston clay",
+  "subject": "Geology",
+  "text": "At Wolston, clay that looks almost uniform can contain delicate layers of silt and sand. The layers record changes in the sediment settling out of water. Nearby beds of sand and gravel tell of stronger currents, helping reconstruct how water moved through glacial Warwickshire.",
+  "lat": 52.36926,
+  "lon": -1.39704,
+  "source": {
+   "kind": "heritage",
+   "title": "Warwick, sheet 184, memoir for 1:50 000 geological map",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/B01616.html"
+  }
+ },
+ {
+  "id": "geo-gcr-849",
+  "name": "Halls Quarry — Ice and water in an Essex quarry",
+  "subject": "Geology",
+  "text": "Hall’s Quarry near Ugley exposed gravel and boulder clay from the Ice Age. Flowing water sorts the pebbles it carries, while ice can leave fine clay and much coarser debris mixed together. The contrast helps reconstruct the passage of ice and meltwater through this part of Essex.",
+  "lat": 51.92851,
+  "lon": 0.20416,
+  "source": {
+   "kind": "heritage",
+   "title": "Geology Site Account: Hall's Quarry SSSI",
+   "url": "https://www.essexfieldclub.org.uk/portal.php/p/Geology%2BSite%2BAccount/s/Hall%27s%2BQuarry%2BSSSI/o/Hall%27s%2BQuarry%2BSSSI"
+  }
+ },
+ {
+  "id": "geo-gcr-792",
+  "name": "Cow Gap — A cold valley cut open by the sea",
+  "subject": "Geology",
+  "text": "At Cow Gap near Beachy Head, the cliff cuts across a hollow filled during cold conditions. Some material crept downhill as frozen ground thawed, while meltwater deposited other layers. Coastal erosion has opened a cross-section through the fill of an older inland landscape.",
+  "lat": 50.74127,
+  "lon": 0.25849,
+  "source": {
+   "kind": "heritage",
+   "title": "Microsoft Word - 1002008.doc",
+   "url": "https://ukfossils.co.uk/wp-content/uploads/2012/01/eastbourne.pdf#page=4"
+  }
+ },
+ {
+  "id": "geo-gcr-2672",
+  "name": "Loch Avich — Sediment beneath the story of Loch Avich",
+  "subject": "Geology",
+  "text": "The grits named after Loch Avich began as sediment deposited late in Precambrian time. Although burial and heat changed the original rocks, geologists can still recognise differences between their layers. Those differences help reconstruct the environment in which the upper Dalradian succession accumulated.",
+  "lat": 56.30534,
+  "lon": -5.3032,
+  "source": {
+   "kind": "heritage",
+   "title": "The Loch Avich Grit Formation exhibits a range of metasedimentary rocks, which are valuable for the interpretation of the depositional environments in latest Neoproterozoic time. The Loch Avich Lavas Formation is well exposed and displays good pillow forms with many relict igneous features. These lavas are the subject of current geochemical studies associated with research into the origin of the widespread volcaniclastics Green Beds with which they have been correlated stratigraphically. The section is critical for studies of Dalradian stratigraphy and in reconstructing the depositional environment and tectono-magmatic setting of the uppermost part of the Dalradian Supergroup.",
+   "url": "https://nora.nerc.ac.uk/id/eprint/501939/1/PGEOLA-D-11-00070R3.pdf#page=83"
+  }
+ },
+ {
+  "id": "geo-gcr-2698",
+  "name": "Little Glenshee — How to tell a fold is upside down",
+  "subject": "Geology",
+  "text": "In Little Glenshee, one bed about half a metre thick changes grain size from one side to the other. Sorting like this records which way was originally up. Here it reveals that the bed overturned, helping geologists read the much larger folds of the Highland Border.",
+  "lat": 56.49019,
+  "lon": -3.65569,
+  "source": {
+   "kind": "heritage",
+   "title": "LITTLE GLENSHEE SSSI",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/947/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2370",
+  "name": "Elton Lane — A lane lined with drifting colonies",
+  "subject": "Geology",
+  "text": "The old section along Elton Lane near Ludlow became known for shales rich in graptolites. These fossils are the remains of colonies that drifted in Silurian seas. Following their changing forms along the lane helped geologists distinguish beds that otherwise look remarkably similar.",
+  "lat": 52.32862,
+  "lon": -2.78574,
+  "source": {
+   "kind": "heritage",
+   "title": "Wood, 1900 - The Lower Ludlow formation and its graptolite-fauna.pdf",
+   "url": "https://etheses.bham.ac.uk/id/eprint/8442/1/Wood_1906_DSc.pdf#page=14"
+  }
+ },
+ {
+  "id": "geo-gcr-3018",
+  "name": "Quarry Moor — Why the grass changes at Quarry Moor",
+  "subject": "Geology",
+  "text": "South of Ripon, an old quarry exposes the Magnesian Limestone beneath Quarry Moor. The rock also influences the soil, supporting an unusual patch of lime-loving grassland. The quarry face and the plants growing above it are two ways of recognising the same geological foundation.",
+  "lat": 54.1173,
+  "lon": -1.52954,
+  "source": {
+   "kind": "heritage",
+   "title": "Quarry Moor Nature Reserve - Harrogate & District Naturalists Society",
+   "url": "https://www.hdns.org.uk/wildlife-locations/quarry-moor-nature-reserve/"
+  }
+ },
+ {
+  "id": "geo-gcr-1064",
+  "name": "Smallmouth Sands — Marine reptiles in Portland Harbour",
+  "subject": "Geology",
+  "text": "At Smallmouth Sands near Weymouth, the Kimmeridge Clay yielded an exceptionally varied collection of fossil reptiles. The clay began as mud in a Jurassic sea. Finds from this one part of Portland Harbour helped establish how many different reptiles shared those waters.",
+  "lat": 50.58684,
+  "lon": -2.46821,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 10. Fossil Reptiles of Great Britain: Chapter 7 (British Late Jurassic fossil reptile sites)",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c7.pdf#page=11"
+  }
+ },
+ {
+  "id": "geo-gcr-2009",
+  "name": "Eye Gravel Pit — A meeting of river and ice in the Fens",
+  "subject": "Geology",
+  "text": "At Eye Green near Peterborough, a small gravel pit exposed the March Gravel close to the junction of river and glacial deposits. Their relationship helps geologists separate the work of flowing water from the effects of ice in a landscape that now looks almost level.",
+  "lat": 52.61667,
+  "lon": -0.18244,
+  "source": {
+   "kind": "heritage",
+   "title": "# Environment",
+   "url": "https://assets.publishing.service.gov.uk/media/69caa92bb66990e31f67e9e6/Fens_2100%2B_Lower_Nene_Baseline_Evidence_Report.pdf#page=28"
+  }
+ },
+ {
+  "id": "geo-gcr-2018",
+  "name": "Thorpe Bulmer — A buried pollen record near Hartlepool",
+  "subject": "Geology",
+  "text": "Researchers took a sediment core at Thorpe Bulmer and counted pollen grains at successive depths. Each layer trapped a sample of the plants shedding pollen around it. Read from bottom to top, the core gives a history of changing vegetation from a single narrow column of ground.",
+  "lat": 54.71202,
+  "lon": -1.29763,
+  "source": {
+   "kind": "heritage",
+   "title": "Pollen profile THORPE, Thorpe Bulmer, United Kingdom",
+   "url": "https://doi.pangaea.de/10.1594/PANGAEA.739892"
+  }
+ },
+ {
+  "id": "geo-gcr-723",
+  "name": "Perryfield Quarry — Shells in Portland’s building stone",
+  "subject": "Geology",
+  "text": "Perryfield Quarry on Portland supplies limestone from thick beds, including a variety known for its shells. What became a workable building stone began as sediment on a Jurassic seabed. Shell fragments trapped in the stone preserve something of that origin even after a block has been squared and dressed.",
+  "lat": 50.54022,
+  "lon": -2.43247,
+  "source": {
+   "kind": "heritage",
+   "title": "Portland Perryfield Shelly Limestone",
+   "url": "https://bregroup.com/documents/311572/1309416/Portland%2BPerryfield%2BShelly%2BLimestone.pdf/8eda9d94-511a-d51d-532e-5ef098c2c3c6?t=1708410104118#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-372",
+  "name": "Sgurr Mor (Fannichs) — Slow steps on a Highland mountain",
+  "subject": "Geology",
+  "text": "On Sgurr Mor in the Fannichs, frost-broken debris forms a series of steps across the slope. The terraces grew as wet ground moved slowly downhill under cold conditions. Their broad treads preserve a kind of slope movement easily overlooked beside the more dramatic scars left by glaciers.",
+  "lat": 57.6978,
+  "lon": -5.01443,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 372: SGURR MOR",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-372.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-79",
+  "name": "Meall a' Mhaoil - Maol na Gainmhich — Two magmas on one Skye headland",
+  "subject": "Geology",
+  "text": "On the headland between Loch Ainort and Loch Sligachan, different molten rocks met beneath Skye’s volcanoes. Their mixing produced rocks with compositions between the two starting magmas. At Maol na Gainmhich the range includes a variety called glamaigite, missing even from the better-known exposures at Marsco.",
+  "lat": 57.30615,
+  "lon": -6.06032,
+  "source": {
+   "kind": "heritage",
+   "title": "SITE OF SPECIAL SCIEN",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1134/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1483",
+  "name": "Priest’s Hill, Nettlebed — Was this the early Thames?",
+  "subject": "Geology",
+  "text": "Gravel high at Nettlebed was long discussed as a possible trace of an early Thames. A later study challenged its interpretation as a river terrace. The deposit and the pollen-bearing sediments at Priest’s Hill show why the history of a river cannot be read from elevation alone.",
+  "lat": 51.57978,
+  "lon": -0.99191,
+  "source": {
+   "kind": "heritage",
+   "title": "A reconsideration of the origin of the early Pleistocene ‘Pebble Gravel Formation’ at Nettlebed, Oxfordshire, south central England",
+   "url": "https://www.researchgate.net/publication/305112517_A_reconsideration_of_the_origin_of_the_early_Pleistocene_%27Pebble_Gravel_Formation%27_at_Nettlebed_Oxfordshire_south_central_England"
+  }
+ },
+ {
+  "id": "geo-gcr-2489",
+  "name": "Fraserburgh to Rosehearty — Reading the pebbles at Sandhaven",
+  "subject": "Geology",
+  "text": "West of Sandhaven harbour, some beds contain pebbles graded by size. That sorting gives geologists a clue to which side of a bed was originally uppermost. It is especially valuable on the Fraserburgh coast, where folding and metamorphism have transformed the ancient sediments.",
+  "lat": 57.69141,
+  "lon": -2.13669,
+  "source": {
+   "kind": "heritage",
+   "title": "ROSEHEARTY TO FRASERBURGH COAST",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1375/sssi-citation.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-1768",
+  "name": "Craigyfulfran — Underwater currents off Aberystwyth",
+  "subject": "Geology",
+  "text": "The alternating beds at Craigyfulfran belong to the Aberystwyth Grits. Sediment-laden currents once travelled across the floor of the Welsh Basin, spreading their load in underwater lobes. Later folding bent the beds, leaving evidence of both their deposition and their deformation along the coast.",
+  "lat": 52.42698,
+  "lon": -4.08765,
+  "source": {
+   "kind": "heritage",
+   "title": "Craigyfulfran & Clarach SMS confirmed",
+   "url": "https://naturalresources.wales/media/636664/SSSI_0153_SMS_EN001b806.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-2826",
+  "name": "Louse Hill Quarry — A pause on a Dorset seabed",
+  "subject": "Geology",
+  "text": "At Louse Hill Quarry, one Jurassic limestone bed holds large bivalve shells and has a flat, eroded top. The shells record animals on the seabed. The worn surface records a different event, when material was removed before another layer could settle over it.",
+  "lat": 50.94346,
+  "lon": -2.55577,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 2 (The Middle Jurassic stratigraphy of Wessex)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c2.pdf#page=57"
+  }
+ },
+ {
+  "id": "geo-gcr-1177",
+  "name": "South Threave — Starfish from an Ordovician seabed",
+  "subject": "Geology",
+  "text": "The Ladyburn Starfish Beds at South Threave in Ayrshire contain starfish and relatives of sea urchins and sea cucumbers. Delicate animals like these usually fall apart after death. Their preservation here gives an unusually detailed view of the community living on a late Ordovician seabed.",
+  "lat": 55.29761,
+  "lon": -4.75563,
+  "source": {
+   "kind": "heritage",
+   "title": "CITATION",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1457/sssi-citation.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2178",
+  "name": "Skelghyll Beck — Black shale in a Lake District beck",
+  "subject": "Geology",
+  "text": "Skelghyll Beck cuts through pale mudstone and much darker shale. Some of the black beds are crowded with graptolites, the fossil remains of drifting colonies. Following them along the stream banks lets geologists track changes through the early Silurian seas of the Lake District.",
+  "lat": 54.42109,
+  "lon": -2.93158,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 19. British Silurian Stratigraphy: Chapter 3 (The Llandovery Series)",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c3.pdf#page=76"
+  }
+ },
+ {
+  "id": "geo-gcr-2500",
+  "name": "Millour and Airdrie Hill — Fragments caught in the Criffel intrusion",
+  "subject": "Geology",
+  "text": "Near the summit country of Criffel, the outcrops at Millour reveal the edge of a great body of once-molten rock. Pieces of the surrounding rock became enclosed within it. Their alignment follows the grain of the intrusion, preserving clues to movement as the magma settled into place.",
+  "lat": 54.91958,
+  "lon": -3.63893,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR site account 2500: MILLOUR AND AIRDRIE HILL",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2500.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-504",
+  "name": "Upper Dentdale caves — A flood outlet in Dentdale",
+  "subject": "Geology",
+  "text": "Streams that sink in upper Dentdale continue through passages in the Great Scar Limestone. At Tub Hole, the cave system has an outlet that comes into its own during floods. Water disappearing higher in the dale belongs to the same drainage system beneath the valley floor.",
+  "lat": 54.27303,
+  "lon": -2.40152,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 12. Karst and Caves of Great Britain: Chapter 3 (Outlying karst areas of the northern Pennines)",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c3.pdf#page=17"
+  }
  }
 ]
