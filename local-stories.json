@@ -39315,5 +39315,265 @@
    "title": "WorcsSite Woodbury Quarry - Earth Heritage Trust",
    "url": "https://earthheritagetrust.org/worcssite-woodbury-quarry/"
   }
+ },
+ {
+  "id": "geo-gcr-1283",
+  "name": "Bucklands Windy Pit — A cave pulled apart by gravity",
+  "text": "A ledge on one wall of Buckland’s Windypit matches a recess on the other. Blocks of bedrock slid towards the Rye valley and pulled apart along a joint. The gap became a roofed passage, with boulders still wedged between its sides.",
+  "subject": "Geology",
+  "lat": 54.23798,
+  "lon": -1.09856,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 33. Mass Movements in Great Britain: Chapter 6 (Mass-movement sites in Jurassic strata)",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c6.pdf#page=69"
+  }
+ },
+ {
+  "id": "geo-gcr-2004",
+  "name": "Gullet Quarry — Boulders on an ancient Malvern shore",
+  "text": "Some of the boulders in Gullet Quarry’s Silurian conglomerate measure eighty centimetres across. Their granite, dolerite and diorite match the much older Malvern rock underneath. Even after hundreds of millions of years, the stones still point back to the shore that supplied them.",
+  "subject": "Geology",
+  "lat": 52.04123,
+  "lon": -2.34768,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 19. British Silurian Stratigraphy: Chapter 3 (The Llandovery Series)",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c3.pdf#page=15"
+  }
+ },
+ {
+  "id": "geo-gcr-749",
+  "name": "Hewan Bank — Ice from two directions",
+  "text": "The North Esk has cut through two layers of stony glacial sediment at Hewan Bank near Polton. One records ice arriving from the Highlands, the other ice from the Southern Uplands. Stacked one above the other, they show how the direction of ice movement changed.",
+  "subject": "Geology",
+  "lat": 55.8706,
+  "lon": -3.14338,
+  "source": {
+   "kind": "heritage",
+   "title": "Volume 6: Quaternary of Scotland",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-749.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1363",
+  "name": "Craig Cerrig-gleisiad — The glacier’s last ridge",
+  "text": "Under the cliffs of Craig Cerrig-gleisiad, a ridge of debris sits near the back of the glacial hollow. It dates to the Younger Dryas, a late return to cold conditions. Farther out lie softer-looking mounds, whose ages have proved harder to pin down.",
+  "subject": "Geology",
+  "lat": 51.89005,
+  "lon": -3.50608,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 2. Quaternary of Wales: Chapter 5 (The Quaternary of South Wales)",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c5.pdf#page=27"
+  }
+ },
+ {
+  "id": "geo-gcr-3099",
+  "name": "Creag Bhocan — Chromium in the mica",
+  "text": "Heat and pressure transformed rocks unusually rich in iron and magnesium at Creag Bhocan near Tyndrum. One product was a rare chromium-bearing variety of muscovite, a kind of mica. Its chemistry preserves a clue to what the rock contained before mountain building changed it.",
+  "subject": "Geology",
+  "lat": 56.41357,
+  "lon": -4.7353,
+  "source": {
+   "kind": "heritage",
+   "title": "Chapter 7 Scottish mineral Geological Conservation Review sites – Metamorphic minerals - ScienceDirect",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0016787822000396"
+  }
+ },
+ {
+  "id": "geo-gcr-720",
+  "name": "Dipple Brae — Fish inside the lime workings",
+  "text": "Near Fochabers, Dipple Brae was quarried for lime, but the rock also held fish. Fossils reported here in the 1830s were among the earliest fish finds from Scotland’s Old Red Sandstone. Several species turned up inside hard nodules in the bed worked beside the stream.",
+  "subject": "Geology",
+  "lat": 57.61464,
+  "lon": -3.12229,
+  "source": {
+   "kind": "heritage",
+   "title": "Volume 16: Fossil Fishes of Great Britain",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-720.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1398",
+  "name": "Dun Skudiburgh, Isle of Skye — A red mudflat on Jurassic Skye",
+  "text": "At Dun Skudiburgh, a low cliff beneath a ledge of younger igneous rock exposes red Jurassic beds. They record mudflats on a river plain. Freshwater shells and scraps of plants help bring that landscape into focus before the sea spread over this part of Skye.",
+  "subject": "Geology",
+  "lat": 57.59704,
+  "lon": -6.39591,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 6 (The Middle Jurassic stratigraphy of Scotland)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c6.pdf#page=35"
+  }
+ },
+ {
+  "id": "geo-gcr-2323",
+  "name": "Kildale Hall — A hollow full of moss",
+  "text": "Beneath the wet ground at Kildale Hall lies a steep-sided hollow more than six metres deep. Its lower clay contains few plant remains. Above it, a pale, shell-rich deposit holds abundant moss, preserving fragments of the plants that lived here as the hollow filled.",
+  "subject": "Geology",
+  "lat": 54.47855,
+  "lon": -1.06087,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 25. Quaternary of Northern England: Chapter 6 (The Late glacial record of northern England)",
+   "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c6.pdf#page=57"
+  }
+ },
+ {
+  "id": "geo-gcr-236",
+  "name": "Elliscales Quarry — Mounds in a Carboniferous sea",
+  "text": "On the edge of Dalton-in-Furness, quarry faces cut through limestone laid down around 345 million years ago. Within its layers are mounds that look strikingly like reefs. Their shape is clear at Elliscales, even though what built them in that early Carboniferous sea is still uncertain.",
+  "subject": "Geology",
+  "lat": 54.16267,
+  "lon": -3.1892,
+  "source": {
+   "kind": "heritage",
+   "title": "Mappp.co - Elliscales Quarry",
+   "url": "https://mappp.co.uk/site/1002881/"
+  }
+ },
+ {
+  "id": "geo-gcr-1094",
+  "name": "Keisley Quarry — The quarry that names a limestone",
+  "text": "Keisley Quarry gives geologists their reference section for the Keisley Limestone. Dark, knobbly beds with seams of silt give way to more massive limestone containing broken skeletal material. Black Silurian mudstone follows the limestone, preserving another change on the ancient seabed.",
+  "subject": "Geology",
+  "lat": 54.609,
+  "lon": -2.44353,
+  "source": {
+   "kind": "heritage",
+   "title": "BGS Lexicon of Named Rock Units - Result Details",
+   "url": "https://africangroundwateratlas.org/lexicon/lexicon.cfm?pub=KYL"
+  }
+ },
+ {
+  "id": "geo-gcr-267",
+  "name": "Hawsker Bottoms — Sand grains with sharp edges",
+  "text": "At Hawsker Bottoms the bed known as the Dogger looks brown, flecked with white and a few bright green grains. Under a microscope another feature stands out: unusually sharp-edged quartz. Researchers studying this coast suggested that the material around the grains had eaten into their edges.",
+  "subject": "Geology",
+  "lat": 54.45919,
+  "lon": -0.55532,
+  "source": {
+   "kind": "heritage",
+   "title": "The Yorkshire Dogger: I. The Coastal Region",
+   "url": "https://www.cambridge.org/core/journals/geological-magazine/article/abs/yorkshire-dogger/393C3BF114C0C07690E0A1F1E378CF5C"
+  }
+ },
+ {
+  "id": "geo-gcr-615",
+  "name": "Histon Road — The Cam’s buried terrace",
+  "text": "At Histon Road in Cambridge, an earlier River Cam left beds of silt and marl threaded with gravel. Trapped pollen records plants that grew around the river, while fossil shells record animal life in and alongside the water. Both survive in the deposits of an old river terrace.",
+  "subject": "Geology",
+  "lat": 52.22871,
+  "lon": 0.11357,
+  "source": {
+   "kind": "heritage",
+   "title": "Cambridge City Council",
+   "url": "https://www.greatercambridge.org.uk/asset-library/Sustainable-Transport/Other-Transport-Schemes/Histon-Road/Ecology-Report-Histon-and-Milton-Road.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-163",
+  "name": "Hawkesbury Quarry — A missing layer in the Cotswolds",
+  "text": "At Hawkesbury Quarry the Birdlip Limestone is cut short, and the younger Salperton Limestone rests above it. The middle part of the succession familiar elsewhere in the Cotswolds is missing. The surface where the rocks meet marks an interval that left no surviving layer here.",
+  "subject": "Geology",
+  "lat": 51.58454,
+  "lon": -2.33119,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 26. British Middle Jurassic Stratigraphy: Chapter 3 (The Middle Jurassic stratigraphy of the Cotswolds)",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=27"
+  }
+ },
+ {
+  "id": "geo-gcr-2969",
+  "name": "Morroch Bay and Port of Spittal Bay — The rocks that shaped two bays",
+  "text": "Morroch Bay and the smaller Port of Spittal Bay follow bands of shale between tougher sandstones. The beds stand almost on end, and some have tipped right over. The shape of the shore picks out strips of ancient seabed that were tilted long before the waves reached them.",
+  "subject": "Geology",
+  "lat": 54.82746,
+  "lon": -5.091,
+  "source": {
+   "kind": "heritage",
+   "title": "Graptolites: Ordovician and Silurian biostratigraphy - an excursion - MediaWiki",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Graptolites%3A_Ordovician_and_Silurian_biostratigraphy_-_an_excursion"
+  }
+ },
+ {
+  "id": "geo-gcr-3216",
+  "name": "Wootton Basset Mud Spring — A mound built by mud",
+  "text": "Near Royal Wootton Bassett, mud rises through small openings in a patch of boggy ground. As it dries around a vent, the surface builds up a little at a time. The material feeding the mound comes from the clay below: this is a spring that delivers part of the ground itself.",
+  "subject": "Geology",
+  "lat": 51.5328,
+  "lon": -1.88822,
+  "source": {
+   "kind": "heritage",
+   "title": "Microfossils from the Wootton Bassett Mud Springs (Wiltshire, UK)",
+   "url": "https://www.researchgate.net/publication/228534717_Microfossils_from_the_Wootton_Bassett_Mud_Springs_Wiltshire_UK"
+  }
+ },
+ {
+  "id": "geo-gcr-3199",
+  "name": "Nantiago Mine — Two metals in the same vein",
+  "text": "In the uplands of mid Wales, the workings at Nantiago follow mineral veins through Ordovician mudstone. One vein running north to south contains calcite alongside galena and sphalerite. Those last two minerals carry different metals, lead and zinc, concentrated along the same narrow fracture.",
+  "subject": "Geology",
+  "lat": 52.46114,
+  "lon": -3.72856,
+  "source": {
+   "kind": "heritage",
+   "title": "MOUNTAINS AND OREFIELDS",
+   "url": "https://woolmerforest.org.uk/E-Library/M/MOUNTAINS%20AND%20OREFIELDS%20-%20METAL%20MINING%20LANDSCAPES%20OF%20MID%20AND%20NORTH-EAST%20WALES.pdf#page=90"
+  }
+ },
+ {
+  "id": "geo-gcr-694",
+  "name": "Queyhouse Talc Quarry — A soft seam on Unst",
+  "text": "At Queyhouse on Unst, quarrying followed a belt of talc along the western edge of a large mass of serpentine rock. Talc is soft enough to scratch with a fingernail. The position of the quarry marks where this unusually soft mineral became concentrated within Shetland’s rocky landscape.",
+  "subject": "Geology",
+  "lat": 60.7885,
+  "lon": -0.87685,
+  "source": {
+   "kind": "heritage",
+   "title": "Economic geology of Orkney and Shetland - MediaWiki",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Economic_geology_of_Orkney_and_Shetland"
+  }
+ },
+ {
+  "id": "geo-gcr-2528",
+  "name": "Wiggenhall St Germans — Measuring a vanished sea",
+  "text": "At Wiggenhall St Germans, researchers used two kinds of microscopic remains to investigate past sea levels. Pollen records vegetation, while the shells of single-celled organisms called foraminifera record conditions in the water. The site was among the first in Britain where both were used together for this purpose.",
+  "subject": "Geology",
+  "lat": 52.69992,
+  "lon": 0.3494,
+  "source": {
+   "kind": "heritage",
+   "title": "F124 - GTTS HRA Report October 2024",
+   "url": "https://www.west-norfolk.gov.uk/download/downloads/id/8960/f124_-_gtts_hra_report_october_2024.pdf#page=40"
+  }
+ },
+ {
+  "id": "geo-gcr-1544",
+  "name": "Rouken Glen — A delta under the park",
+  "text": "The sandstone and neighbouring beds in Rouken Glen record a landscape around 325 million years old. River deltas, swamps and the sea all left deposits here. The rocks beneath this Glasgow park bring together environments you would now have to travel between to see.",
+  "subject": "Geology",
+  "lat": 55.79391,
+  "lon": -4.31516,
+  "source": {
+   "kind": "heritage",
+   "title": "Microsoft Word - A5 trial.docx",
+   "url": "https://geologyglasgow.org.uk/wp-content/uploads/2022/11/Rouken-Glen.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1656",
+  "name": "Stackpole Quay — The broken heart of a fault",
+  "text": "At Stackpole Quay, a fault has done more than split the rock along a line. In its core the stone has been broken apart. Beside it, blocks are cracked but have barely moved. The change across the fault shows where movement was concentrated and how far the damage spread.",
+  "subject": "Geology",
+  "lat": 51.62563,
+  "lon": -4.89881,
+  "source": {
+   "kind": "heritage",
+   "title": "The Geological  Society\n - Barafundle Bay & Stackpole Quay",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/coastal/barrafundle/"
+  }
  }
 ]
