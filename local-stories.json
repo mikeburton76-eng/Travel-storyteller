@@ -41091,5 +41091,57 @@
    "title": "Geological site account — Bradgate Park",
    "url": "https://www.charnwoodforest.org/location/bradgate-park-old-john/"
   }
+ },
+ {
+  "id": "geo-gcr-577",
+  "name": "Bouldnor Cliff — An early cousin of the ostrich",
+  "subject": "Geology",
+  "text": "Among the fossil birds from the Bouldnor coast are fragmentary bones assigned to a bird called Proceriavis martini. They suggest a link to the group that includes ostriches and cassowaries today. The fragments leave its exact relationships uncertain, but they give a glimpse of a time when relatives of those birds lived in Europe.",
+  "lat": 50.70978,
+  "lon": -1.46956,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bouldnor Cliff",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c4.pdf#page=37"
+  }
+ },
+ {
+  "id": "geo-gcr-807",
+  "name": "Bouldnor Cliff — Flies in the ironstone",
+  "subject": "Geology",
+  "text": "A thin band in the Hamstead beds preserves flies, beetles and other insects. They occur alongside tiny freshwater crustaceans. Together those fossils record a freshwater setting and the small creatures that lived in and around it.",
+  "lat": 50.71513,
+  "lon": -1.45958,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bouldnor Cliff",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c5.pdf#page=35"
+  }
+ },
+ {
+  "id": "geo-gcr-1251",
+  "name": "Bouldnor Cliff — Small teeth record a change in mammals",
+  "subject": "Geology",
+  "text": "By washing sediment through sieves, palaeontologists recovered tiny mammal fossils from several levels at Bouldnor. Comparing the layers showed that a major turnover in European mammals falls within the Hamstead beds. The small fossils let geologists place that change much more precisely in the succession.",
+  "lat": 50.71068,
+  "lon": -1.46955,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bouldnor Cliff",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c3.pdf#page=57"
+  }
+ },
+ {
+  "id": "geo-gcr-1596",
+  "name": "Bouldnor Cliff — Seeds from the waters of ancient Bouldnor",
+  "subject": "Geology",
+  "text": "Among the fossils from the Hamstead beds at Bouldnor are seeds of water plants. Some are from water shields, whose living relatives have floating leaves. Seeds and leaves add detail to the picture of shallow freshwater habitats that shells and sediment alone cannot give.",
+  "lat": 50.70978,
+  "lon": -1.46956,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bouldnor Cliff",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c9.pdf#page=42"
+  }
  }
 ]
