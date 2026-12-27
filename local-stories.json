@@ -40258,5 +40258,157 @@
    "title": "British Geological Survey — Lower Glen Dibidil excursion",
    "url": "https://earthwise.bgs.ac.uk/index.php/Kinloch_%E2%80%93_Allt_nam_B%C3%A0_%E2%80%93_Beinn_nan_Stac_%E2%80%93_Lower_Glen_Dibidil%2C_Rum_-_an_excursion"
   }
+ },
+ {
+  "id": "geo-gcr-327",
+  "name": "Alport Castles — Three layers in the valley wall",
+  "subject": "Geology",
+  "text": "At Alport Castles the valley cuts into a stack of Carboniferous rocks. Shale Grit caps the moor, sandstone from the Mam Tor Beds sits beneath it, and darker Edale Shales lie lower down. From the rim you can read the hillside as a cross-section through three different layers of the Peak District’s past.",
+  "lat": 53.419213,
+  "lon": -1.787805,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Alport Castles",
+   "url": "https://data.jncc.gov.uk/data/c9bdfe0b-ca6f-4a90-87a6-d03f64e8124c/gcr-v33-mass-movements-c5.pdf#page=14"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Exposure location and geology",
+    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeozoic-stratigraphy-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-797",
+  "name": "Ardtun — A caddisfly case between lava flows",
+  "subject": "Geology",
+  "text": "At Ardtun on Mull, one of the fossils looks like a little bundle of leaves. It is a case made by a caddisfly larva. The same fine sediments preserved beetle wings and traces of dragonflies, a glimpse of the insects that lived here during a lull in the island’s volcanic eruptions.",
+  "lat": 56.342653,
+  "lon": -6.246284,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Ardtun",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c5.pdf#page=15"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Exposure location and geology",
+    "url": "https://data.jncc.gov.uk/data/4d4cae50-042e-4115-835c-ea8106dbe1a0/gcr-v4-british-tertiary-volcanic-province-c5.pdf#page=13"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-799",
+  "name": "Aust Cliff — A midge in the lagoon limestone",
+  "subject": "Geology",
+  "text": "At Aust Cliff, a limestone called Cotham Marble preserves delicate insects from the end of the Triassic. One was a tiny non-biting midge, among the earliest known of its family. Its remains tell a different part of the story from the much larger teeth and bones in the cliff’s famous bone bed.",
+  "lat": 51.602649,
+  "lon": -2.629478,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Aust Cliff",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c4.pdf#page=22"
+  }
+ },
+ {
+  "id": "geo-gcr-1621",
+  "name": "Aust Cliff — Salt and cracks in the red cliffs",
+  "subject": "Geology",
+  "text": "Look at the red mudstones low in Aust Cliff and you are looking at a dry Triassic landscape. As wet mud dried and shrank, it cracked into polygons. Pale gypsum now fills some of those cracks. The red beds preserve repeated spells of wetting and drying before the sea laid down the darker rocks above.",
+  "lat": 51.604447,
+  "lon": -2.629503,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Aust Cliff",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c4.pdf#page=29"
+  }
+ },
+ {
+  "id": "geo-gcr-303",
+  "name": "Balnakeil — Tiny fossils that date a vanished sea",
+  "subject": "Geology",
+  "text": "South of the road from Balnakeil to Durness, old marine rock holds fossils far smaller than a snail shell. They are tooth-like pieces from extinct animals called conodonts. Different species appear in different beds, giving geologists a way to date the rocks and link them to other shores of a vanished Ordovician sea.",
+  "lat": 58.570335,
+  "lon": -4.759721,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Balnakeil",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c12.pdf#page=10"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Exposure location and geology",
+    "url": "https://doi.org/10.1017/S0016756824000372"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2246",
+  "name": "Bedruthan Steps — An armoured fish in the slate",
+  "subject": "Geology",
+  "text": "The slate at Bedruthan Steps has yielded fragments that may belong to an armoured, jawless fish. The rock was deformed after it formed, leaving the fossils distorted and hard to identify. If the identification is right, this Cornish cliff holds a rare glimpse of a group of fishes that was already dying out in Devonian seas.",
+  "lat": 50.485734,
+  "lon": -5.033573,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bedruthan Steps",
+   "url": "https://data.jncc.gov.uk/data/f722dcd3-4cf1-46d8-9624-56abff537c8d/gcr-v16-fossil-fishes-of-great-britain-c7.pdf#page=6"
+  }
+ },
+ {
+  "id": "geo-gcr-3122",
+  "name": "Birk Knowes — Three windows into a Silurian basin",
+  "subject": "Geology",
+  "text": "Beside Logan Water at Birk Knowes, faults separate three small exposures of Silurian rock. The oldest visible beds include dark siltstone with very fine layers, interrupted by coarser sandstone. The sequence records changes in how sediment reached this basin and helps geologists place the local beds in the late Llandovery part of the Silurian.",
+  "lat": 55.588606,
+  "lon": -4.005497,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Birk Knowes",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c3.pdf#page=109"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Exposure location and geology",
+    "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=PKB"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-58",
+  "name": "Blockley Station Quarry — Ammonites that link Blockley to Dorset",
+  "subject": "Geology",
+  "text": "At Blockley Station Quarry, ammonites turn a thick stack of Jurassic mudstone into a kind of clock. Their species change from one layer to the next. Geologists used that sequence to match the Gloucestershire beds with rocks on the Dorset coast, where part of the same interval is much harder to read.",
+  "lat": 52.031121,
+  "lon": -1.73904,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Blockley Station Quarry",
+   "url": "https://data.jncc.gov.uk/data/cab38052-3314-4b62-80f7-5cc15b020617/gcr-v30-british-lower-jurassic-c4.pdf#page=16"
+  }
+ },
+ {
+  "id": "geo-gcr-1161",
+  "name": "Bramerton — A vole tooth among the shells",
+  "subject": "Geology",
+  "text": "Among the old sea shells at Blake’s Pit near Bramerton, researchers found tiny teeth from an extinct vole. Vole teeth changed through time, so the shape of one tooth can help date an entire layer. The Bramerton fossils are evidence for an early chapter in the story of Norfolk’s Ice Age mammals.",
+  "lat": 52.603278,
+  "lon": 1.387743,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bramerton",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10097420/1/Preece%20et%20al%202020%20Weybourne%20Crag%20plus%20SD%20for%20RPS.pdf#page=19"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Exposure location and geology",
+    "url": "https://natuurtijdschriften.nl/pub/523097/CRAN1985002002011.pdf#page=1"
+   }
+  ]
  }
 ]
