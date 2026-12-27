@@ -41026,5 +41026,70 @@
    "title": "Geological site account — Beinn na Leac, Isle of Raasay",
    "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c6.pdf#page=64"
   }
+ },
+ {
+  "id": "geo-gcr-578",
+  "name": "Bognor Regis — A bird bone among the fish teeth",
+  "subject": "Geology",
+  "text": "The Fish-tooth Beds at Bognor Regis preserved a small piece of an early bird. It is the end of a humerus, the bone that supports the upper wing. It was used to describe a species called Lithornis bookeri. A single bone is a rare clue to the birds that lived near this sea in the early Eocene.",
+  "lat": 50.77384,
+  "lon": -0.6959,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bognor Regis",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c4.pdf#page=15"
+  }
+ },
+ {
+  "id": "geo-gcr-2904",
+  "name": "Bognor Regis — The little stones inside fossil fish",
+  "subject": "Geology",
+  "text": "Some of the smallest fossils from the Bognor foreshore once sat inside the ears of fish. These hard structures are called otoliths, and their shapes can help identify the fish they came from. They give palaeontologists another way to work out what lived in this Eocene sea, even when all that remains of a fish is a handful of fragments.",
+  "lat": 50.77384,
+  "lon": -0.6959,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bognor Regis",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2904.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1318",
+  "name": "Bosco's Den — Reindeer bones in a Gower cliff",
+  "subject": "Geology",
+  "text": "Bones of reindeer survived in deposits inside Bosco’s Den, a cave in the limestone cliffs of Gower. Reindeer are adapted to cold conditions. Their remains help geologists distinguish a cold episode in the history of the coast, long before today’s shoreline took shape.",
+  "lat": 51.56208,
+  "lon": -4.07953,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bosco's Den",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c3.pdf#page=11"
+  }
+ },
+ {
+  "id": "geo-gcr-1669",
+  "name": "Bracelet Bay — When the limestone at Bracelet Bay buckled",
+  "subject": "Geology",
+  "text": "At Bracelet Bay, the limestone beds record a chapter that came after their formation on the seafloor. Pressure during the Variscan mountain-building episode bent and fractured the already solid rock. The folds and breaks are a record of the forces that reshaped this part of Gower.",
+  "lat": 51.56742,
+  "lon": -3.97877,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bracelet Bay",
+   "url": "https://www.geolsoc.org.uk/education-and-resources/16-18-education/fieldwork-resources/gower/gower-structure-tours/gower-tour-1/"
+  }
+ },
+ {
+  "id": "geo-gcr-1061",
+  "name": "Bradgate Park — Underwater avalanches beneath Old John",
+  "subject": "Geology",
+  "text": "The crags around Old John tower in Bradgate Park are striped with thin layers of sandstone, siltstone and mudstone. In some beds, the sediment gets finer from bottom to top. The layers record underwater flows that dropped their heavier grains first, then left finer sediment to settle as the flow slowed.",
+  "lat": 52.69728,
+  "lon": -1.22392,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bradgate Park",
+   "url": "https://www.charnwoodforest.org/location/bradgate-park-old-john/"
+  }
  }
 ]
