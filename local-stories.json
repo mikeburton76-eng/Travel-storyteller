@@ -40410,5 +40410,203 @@
     "url": "https://natuurtijdschriften.nl/pub/523097/CRAN1985002002011.pdf#page=1"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-1706",
+  "name": "Brean Down — Ice Age sand below the limestone",
+  "subject": "Geology",
+  "text": "At Sand Cliff on Brean Down, layers of sand and sharp limestone rubble record a time when this coast was much colder. Wind piled up the sand, while rock fragments moved down the slope. Bones of reindeer and Arctic fox from some of the lower beds give a sense of the landscape outside.",
+  "lat": 51.323914,
+  "lon": -3.013137,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Brean Down",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c9.pdf#page=39"
+  }
+ },
+ {
+  "id": "geo-gcr-1826",
+  "name": "Cadair Idris — The glacier that hollowed out Llyn Cau",
+  "subject": "Geology",
+  "text": "Llyn Cau sits in a bowl high on Cadair Idris. It looks like a crater from above, but ice made the hollow. A small glacier ground away at the floor and wore back the steep walls around it. The lake now fills part of that hollow, with water nearly fifty metres deep.",
+  "lat": 52.693091,
+  "lon": -3.902775,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Cadair Idris",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c6.pdf#page=4"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting evidence and location",
+    "url": "https://www.geograph.org.uk/photo/9787"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1306",
+  "name": "Cat Hole Cave — Mammoths beneath the cave mouth",
+  "subject": "Geology",
+  "text": "At the mouth of Cat Hole Cave on Gower, broken stone collected on the slope in a cold spell near the end of the last Ice Age. The deposits held bones of mammoth, woolly rhinoceros and Arctic fox. Those animals tell us how cold this corner of Wales once was.",
+  "lat": 51.58983,
+  "lon": -4.111835,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Cat Hole Cave",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c3.pdf#page=20"
+  }
+ },
+ {
+  "id": "geo-gcr-2962",
+  "name": "Culbin — The beach ridges that curl inland",
+  "subject": "Geology",
+  "text": "At the west end of Culbin Bar, a series of old gravel ridges curls back towards the land. Waves piled up each ridge when it was the outer beach. As the bar grew west towards Nairn, the earlier ridges were left inland, tracing the shapes of former shorelines.",
+  "lat": 57.617875,
+  "lon": -3.811316,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Culbin",
+   "url": "https://data.jncc.gov.uk/data/118b87ed-d7dd-4ea0-99ad-36ed62d2eab0/gcr-v28-coastal-geomorphology-c11.pdf#page=10"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting evidence and location",
+    "url": "https://www.geograph.org.uk/photo/1329381"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2856",
+  "name": "Dovedale — The alder buried under river gravel",
+  "subject": "Geology",
+  "text": "In North Yorkshire’s Dovedale, a bend in the beck exposed old wood beneath a thick layer of river gravel. One buried alder stump dated back more than six thousand years. The wood shows that a wet, wooded surface was here before the stream buried it under gravel.",
+  "lat": 54.302306,
+  "lon": -0.660716,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Dovedale",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c6.pdf#page=55"
+  }
+ },
+ {
+  "id": "geo-gcr-1662",
+  "name": "Druidston Haven — The fault block that brought older rocks up",
+  "subject": "Geology",
+  "text": "At Druidston Haven, faults mark the sides of a block of rock that stayed high relative to its neighbours. That is why much older Ordovician rocks crop out here. They preserve signs of two episodes of mountain building, while the younger rocks farther south record only the later one.",
+  "lat": 51.812397,
+  "lon": -5.104496,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Druidston Haven",
+   "url": "https://geologistsassociation.org.uk/newgawpsite/wp-content/uploads/2017/06/Geotrials-BS-walks-May-2016.pdf#page=75"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting evidence and location",
+    "url": "https://www.jncc.defra.gov.uk/our-work/gcr-site-lists-precambrian-and-structural-geology-blocks/"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-182",
+  "name": "Dunbar — A staircase of former shores",
+  "subject": "Geology",
+  "text": "Near Belhaven, the shore at Dunbar has more than one step cut into solid rock. One platform lies in the modern tidal zone. A higher step carries the shingle, sand and shells of an old beach. Together they show how waves have worked the same coast at different levels.",
+  "lat": 56.002664,
+  "lon": -2.541465,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Dunbar",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-182.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-211",
+  "name": "Flamborough Head — The dark seams in white chalk",
+  "subject": "Geology",
+  "text": "At High Stacks on Flamborough Head, thin darker bands interrupt the white chalk. They contain more clay than the layers above and below. Similar bands can be followed between exposures, giving geologists markers for matching stretches of cliff even where the white beds look much the same.",
+  "lat": 54.114094,
+  "lon": -0.077014,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Flamborough Head",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Chalk_Group_Lithostratigraphy%3A_Northern_England_-_Flamborough_Chalk_Formation"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting evidence and location",
+    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-211.pdf#page=2"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2758",
+  "name": "Glencartholm — The fish that kept its outline",
+  "subject": "Geology",
+  "text": "The fossil beds at Glencartholm on the River Esk are famous for their variety of Carboniferous fishes. One find preserved almost the whole outline of an early ray-finned fish. Rapid burial and very little oxygen may help explain why such delicate remains survived at this spot.",
+  "lat": 55.105964,
+  "lon": -2.979584,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Glencartholm",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2758.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-3049",
+  "name": "Glen Feshie — The fan built by glacial meltwater",
+  "subject": "Geology",
+  "text": "Where the Allt Lorgaidh reaches Glen Feshie, it has left a fan of sediment at the mouth of the side valley. The fan is so large that geologists think meltwater from a tongue of the Gaick ice cap supplied much of its material. The shape of the valley floor still shows where that load spread out.",
+  "lat": 57.002885,
+  "lon": -3.901515,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Glen Feshie",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-3049.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-2880",
+  "name": "Hawes Water — A lake that kept a record of returning cold",
+  "subject": "Geology",
+  "text": "At Hawes Water near Silverdale, mud at the edge of the lake holds pollen from the closing stages of the last Ice Age. After a warmer spell, the pollen changes from birch woodland to open grassland and then tundra. Layer by layer, the lake kept a record of the cold returning.",
+  "lat": 54.184304,
+  "lon": -2.801363,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Hawes Water",
+   "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c6.pdf#page=65"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting evidence and location",
+    "url": "https://www.geograph.org.uk/photo/701121"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2911",
+  "name": "Herne Bay — The fish that left a dental plate",
+  "subject": "Geology",
+  "text": "At Beltinge, the foreshore east of Herne Bay has yielded the hard toothplates of ancient fish related to modern chimaeras. These plates were used to crush food. Several kinds of chimaera are known from the same bed, giving a glimpse of a surprisingly varied fish community in this shallow sea.",
+  "lat": 51.375113,
+  "lon": 1.164718,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Herne Bay",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2911.pdf#page=1"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting evidence and location",
+    "url": "https://savage-seas.weebly.com/uploads/6/1/5/8/61584151/ward_herne_bay_incl_map.pdf#page=8"
+   }
+  ]
  }
 ]
