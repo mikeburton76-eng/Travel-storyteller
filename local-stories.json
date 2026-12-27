@@ -40608,5 +40608,254 @@
     "url": "https://savage-seas.weebly.com/uploads/6/1/5/8/61584151/ward_herne_bay_incl_map.pdf#page=8"
    }
   ]
+ },
+ {
+  "id": "geo-gcr-62",
+  "name": "Holwell Quarries — Seashells inside old limestone",
+  "subject": "Geology",
+  "text": "At Holwell near Frome, the rock inside a crack can be much younger than the rock on either side. Sediment carrying Jurassic shells filled fissures in limestone that was already ancient. The shells help identify when the cracks were open and show that seawater reached parts of the fractured Mendip landscape.",
+  "lat": 51.203563,
+  "lon": -2.389278,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Holwell Quarries",
+   "url": "https://data.jncc.gov.uk/data/cab38052-3314-4b62-80f7-5cc15b020617/gcr-v30-british-lower-jurassic-c3.pdf#page=43"
+  }
+ },
+ {
+  "id": "geo-gcr-1165",
+  "name": "Hoxne — Deer and voles beside an ancient lake",
+  "subject": "Geology",
+  "text": "At Hoxne, river deposits that formed after an ancient lake had filled contain remains of fallow deer and pine voles. These woodland animals point to a return of milder conditions after a cold interval. The bones help piece together a changing climate at the site made famous by its early stone tools.",
+  "lat": 52.345215,
+  "lon": 1.191738,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Hoxne",
+   "url": "https://webapps.bgs.ac.uk/memoirs/docs/B07313.html"
+  }
+ },
+ {
+  "id": "geo-gcr-579",
+  "name": "Lee-on-Solent — Rare bird bones on the Solent shore",
+  "subject": "Geology",
+  "text": "At Lee-on-the-Solent, a few small bird bones turned up in a fossil bed far better known for sharks. One fragment came from the lower part of a bird's leg and was originally described as belonging to a bird of prey. Finds like this are unusually rare in British rocks of this age.",
+  "lat": 50.811339,
+  "lon": -1.219313,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Lee-on-Solent",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c4.pdf#page=31"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting geological evidence",
+    "url": "https://www.biologicaldiversity.org/campaigns/global_owl_project/descriptions/Fossil_owls/Mlikovski%202002%20Cenozoic%20birds%20of%20the%20world.pdf#page=264"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-585",
+  "name": "Lydford Gorge — A Devonian sea inside the gorge",
+  "subject": "Geology",
+  "text": "Fossils from the lower end of Lydford Gorge include early relatives of ammonites. They lived in the Devonian sea, long before the River Lyd cut its way through these rocks. The fossils give geologists a way to date part of the gorge even where folding has made the order of the rock layers hard to follow.",
+  "lat": 50.629561,
+  "lon": -4.119401,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Lydford Gorge",
+   "url": "https://ussher.org.uk/wp-content/uploads/journal/1981/Isaac_1981.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2716",
+  "name": "Lydford Gorge — The rocks squeezed past one another",
+  "subject": "Geology",
+  "text": "Around White Lady Waterfall at Lydford Gorge, the rocks bear the marks of ancient mountain building. One sheet of rock moved over another along a fault. In the rock from that fault zone, even individual crystals show signs of having been turned as the two sides slid past each other.",
+  "lat": 50.631423,
+  "lon": -4.120898,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Lydford Gorge",
+   "url": "https://ussher.org.uk/wp-content/uploads/journal/1981/Isaac_1981.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-311",
+  "name": "Marros Sands — The grit at the foot of an ancient delta",
+  "subject": "Geology",
+  "text": "At Telpyn Point near Marros Sands, coarse grit sits above older Carboniferous limestone. Look up through the coastal section and the grit gives way to darker, finer beds. These changing sediments help geologists trace where river-borne sand reached the edge of an ancient sea.",
+  "lat": 51.73488,
+  "lon": -4.632761,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Marros Sands",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c4.pdf#page=14"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting geological evidence",
+    "url": "https://citations.lercwales.org.uk/sssi/1093.pdf#page=1"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-1994",
+  "name": "Milton Ness — Where an old shore passes under glacial debris",
+  "subject": "Geology",
+  "text": "Around the north side of Milton Ness, a low platform of rock reaches out under the tide. Parts of it also run underneath deposits left by ice. The platform must therefore pre-date the ice that laid those deposits down, although geologists still debate how the platform was originally cut.",
+  "lat": 56.775105,
+  "lon": -2.377953,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Milton Ness",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1994.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-536",
+  "name": "Moel Tryfan — Pebbles at the beginning of the Cambrian",
+  "subject": "Geology",
+  "text": "Near the top of Moel Tryfan, a coarse rock holds pebbles and larger stones cemented together. This is the Cilgwyn Conglomerate, part of the early Cambrian sequence. It records the transport of debris from older rocks, long before the glaciers that later brought seashells to the same hill.",
+  "lat": 53.080571,
+  "lon": -4.215456,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Moel Tryfan",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c3.pdf#page=27"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting geological evidence",
+    "url": "https://nora.nerc.ac.uk/id/eprint/500083/1/BGS%20Report_IR11019_Final.pdf#page=18"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-2349",
+  "name": "Papa Stour — The fish bed between eruptions",
+  "subject": "Geology",
+  "text": "At Housa Voe on Papa Stour, a thin band of black shale contains fragments of Devonian fish. A lake had formed after a period of volcanic activity. Its mud buried the fish along with ash and pieces of older lava. The fossils record an interval when water occupied part of this volcanic landscape.",
+  "lat": 60.328149,
+  "lon": -1.665018,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Papa Stour",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2349.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1329",
+  "name": "Stonesfield — The same tilestone in three layers",
+  "subject": "Geology",
+  "text": "The thin stone once split for roofs at Stonesfield looks much the same wherever it was worked. Geologists long treated it as a single layer. Borehole cores and old shafts showed the tilestone actually came from three different levels. The same kind of sediment formed more than once in this Jurassic sea.",
+  "lat": 51.852023,
+  "lon": -1.432286,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Stonesfield",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0016787808800144"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Supporting geological evidence",
+    "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c3.pdf#page=109"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-937",
+  "name": "Stonesfield — Fossil leaves that reached the sea",
+  "subject": "Geology",
+  "text": "The tilestone at Stonesfield formed in a Jurassic sea, yet it also preserves plants that grew on land. Among the fossils is a distinctive kind of foliage called Pelourdea, known in Britain from this locality. Plant material washed in from nearby land gives a glimpse of the vegetation beyond the ancient shore.",
+  "lat": 51.852023,
+  "lon": -1.432286,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Stonesfield",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c4.pdf#page=10"
+  }
+ },
+ {
+  "id": "geo-gcr-1486",
+  "name": "Stonesfield — Beetle wing cases in roofing stone",
+  "subject": "Geology",
+  "text": "When people split the old roofing stone at Stonesfield, some pieces opened onto tiny Jurassic fossils. Many of the insect remains are the hard wing cases of beetles. The softer wings usually disappeared, but the cases sometimes kept enough of their surface detail for researchers to distinguish one kind of beetle from another.",
+  "lat": 51.852023,
+  "lon": -1.432286,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Stonesfield",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c4.pdf#page=33"
+  }
+ },
+ {
+  "id": "geo-gcr-1821",
+  "name": "Tarbat Ness — Where Devonian rivers laid down red sand",
+  "subject": "Geology",
+  "text": "At Tarbat Ness, rounded quartz pebbles sit in pockets within the red sandstone. The sandstone itself has sloping layers inside it. Those layers built up as currents moved sand across the bed of a Devonian river. The pebbles mark times when the flow was strong enough to carry a heavier load.",
+  "lat": 57.862307,
+  "lon": -3.806726,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Tarbat Ness",
+   "url": "https://data.jncc.gov.uk/data/d156c160-558d-4855-9927-6066e183045e/gcr-v31-old-red-sandstone-c2.pdf#page=83"
+  }
+ },
+ {
+  "id": "geo-gcr-71",
+  "name": "The Storr — Red pauses between Skye's lava flows",
+  "subject": "Geology",
+  "text": "The cliffs at the Storr are stacked with lava flows. Look between some of the dark layers and there are much thinner bands of red rock. These are weathered surfaces that formed while the older lava stood exposed. The red bands preserve some of the pauses in the eruptions that built this part of Skye.",
+  "lat": 57.507582,
+  "lon": -6.183787,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — The Storr",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-71.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-3327",
+  "name": "Aberlemno Quarry — From a muddy lake to a sandy river",
+  "subject": "Geology",
+  "text": "At Aberlemno Quarry, thin beds of mud sit under much thicker red sandstone. The mud accumulated in quiet water. Up above, sloping layers within the sandstone show where changing currents piled up sand in a braided river. The quarry face lets you see both settings in the same slice of Devonian rock.",
+  "lat": 56.685225,
+  "lon": -2.775352,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Aberlemno Quarry",
+   "url": "https://data.jncc.gov.uk/data/f722dcd3-4cf1-46d8-9624-56abff537c8d/gcr-v16-fossil-fishes-of-great-britain-c5.pdf#page=17"
+  }
+ },
+ {
+  "id": "geo-gcr-947",
+  "name": "Aberlemno Quarry — A quarry full of bony head shields",
+  "subject": "Geology",
+  "text": "Some of the fish fossils from Aberlemno Quarry look like little shields. They belonged to jawless fish with broad bony armour over their heads. These fish are especially common at Aberlemno, while a nearby quarry at Tillywhandland preserves many more of the small, free-swimming fish with spines.",
+  "lat": 56.685225,
+  "lon": -2.775352,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Aberlemno Quarry",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-947.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-582",
+  "name": "Abbey Woods — A rare trace of birds in the shell bed",
+  "subject": "Geology",
+  "text": "At Lesnes Abbey Wood, a bed full of shells has also yielded fragments of bird bones. They are rare even among the thousands of small fossils recovered from the sediment. Researchers have suggested a seabird identification for some of the material, but the bones are too incomplete to tell the whole story.",
+  "lat": 51.486989,
+  "lon": 0.130222,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Abbey Woods",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c4.pdf#page=5"
+  }
  }
 ]
