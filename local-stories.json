@@ -40935,5 +40935,96 @@
    "title": "Geological site account — Auchensail Quarry",
    "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c4.pdf#page=28"
   }
+ },
+ {
+  "id": "geo-gcr-1833",
+  "name": "Barnhill Quarry — The older limestone beneath Barnhill",
+  "subject": "Geology",
+  "text": "At Barnhill Quarry, the Clifton Down Limestone records a Carboniferous sea. Its top is an erosion surface. Much younger Triassic rocks lie above it, so the meeting of the two layers marks a long gap in the local record.",
+  "lat": 51.54342,
+  "lon": -2.39794,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Barnhill Quarry",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c9.pdf#page=14"
+  }
+ },
+ {
+  "id": "geo-gcr-1267",
+  "name": "Barnhill Quarry — Shark teeth from a returning sea",
+  "subject": "Geology",
+  "text": "Tiny shark teeth from Barnhill Quarry show that seawater returned here near the end of the Triassic. The teeth came from a younger deposit above the old Carboniferous limestone. Some are only a few millimetres across, yet their different shapes let researchers identify several kinds of fish.",
+  "lat": 51.541807,
+  "lon": -2.396427,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Barnhill Quarry",
+   "url": "https://bpb-eu-w2.wpmucdn.com/blogs.bristol.ac.uk/dist/5/537/files/2019/07/2016Lakin.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-1343",
+  "name": "Barton Cliff — Turtles in the Barton Clay",
+  "subject": "Geology",
+  "text": "Fossils from Barton Cliff include several kinds of turtle, along with rarer reptile remains. Their bones and shells were buried in sediments laid down during the Eocene. The cliff preserves a record of reptiles from a time when the sea covered this part of Hampshire.",
+  "lat": 50.736185,
+  "lon": -1.683944,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Barton Cliff",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c9.pdf#page=12"
+  }
+ },
+ {
+  "id": "geo-gcr-3119",
+  "name": "Beacon Hill — One of Britain's last graptolites",
+  "subject": "Geology",
+  "text": "At Beacon Hill near Felindre, an old quarry in the Welsh hills yielded one of the youngest graptolites known from Britain's Silurian rocks. This tiny fossil helps geologists match layers of late Silurian rock here with others far away, even when the rocks themselves look quite different.",
+  "lat": 52.382362,
+  "lon": -3.204983,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Beacon Hill",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c5.pdf#page=77"
+  }
+ },
+ {
+  "id": "geo-gcr-2817",
+  "name": "Beacon Hill — Volcanic ash in the Charnwood hills",
+  "subject": "Geology",
+  "text": "At Beacon Hill in Charnwood Forest, fine bands of rock contain material from ancient volcanic eruptions. The layers show that the volcanic debris settled in successive deposits. They preserve a glimpse of the landscape of late Precambrian Britain, long before the first forests.",
+  "lat": 52.728446,
+  "lon": -1.246242,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Beacon Hill",
+   "url": "https://data.jncc.gov.uk/data/9c466e51-66be-454f-b253-bb9bef176de3/gcr-v20-precambrian-rocks-of-england-and-wales-c2.pdf#page=13"
+  }
+ },
+ {
+  "id": "geo-gcr-268",
+  "name": "Bearreraig Bay, Isle of Skye — Ammonites that date Skye's sandstone",
+  "subject": "Geology",
+  "text": "At Bearreraig Bay on Skye, ammonites mark different levels in the Jurassic sandstone. As the species changed over time, the shells left behind changed too. Finding them in order lets geologists compare the bay's layers with rocks laid down in other parts of the Jurassic sea.",
+  "lat": 57.512541,
+  "lon": -6.142581,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bearreraig Bay, Isle of Skye",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c6.pdf#page=60"
+  }
+ },
+ {
+  "id": "geo-gcr-305",
+  "name": "Beinn na Leac, Isle of Raasay — A fault beneath a Jurassic sea",
+  "subject": "Geology",
+  "text": "At Beinn na Leac on Raasay, the Jurassic shale changes thickness across an old fault. Geologists interpret this as evidence that the seabed was moving while the mud was still accumulating. Parts on either side of the fault preserved different thicknesses of sediment.",
+  "lat": 57.376641,
+  "lon": -6.007363,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Beinn na Leac, Isle of Raasay",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c6.pdf#page=64"
+  }
  }
 ]
