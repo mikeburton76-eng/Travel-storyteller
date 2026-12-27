@@ -40225,5 +40225,38 @@
    "title": "Heneb Historic Environment Record: DAT30898",
    "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=DAT30898"
   }
+ },
+ {
+  "id": "geo-gcr-1571",
+  "name": "Queensferry Shore — A shell bed that connects the Lothians",
+  "subject": "Geology",
+  "text": "On the shore at South Queensferry, a band of fossil shells known as the Pumpherston Shell Bed gives geologists a marker they can follow across the eastern Midland Valley. The rocks here also preserve microscopic spores. Together, shells and spores help put scattered exposures of Scotland’s oil-shale country back into order.",
+  "lat": 55.991299,
+  "lon": -3.37811,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Conservation Review — Queensferry Shore",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c2.pdf#page=40"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Higher Geology field guide, locality 8",
+    "url": "https://geowalks.scot/downloads/ESO-QueensferryTeachersGuideHigher.pdf#page=18"
+   }
+  ]
+ },
+ {
+  "id": "geo-gcr-6",
+  "name": "Dibidil to Southern Mountains — The narrow fault at the mouth of the river",
+  "subject": "Geology",
+  "text": "Where the Dibidil river meets the sea on Rum, banded gneiss meets siltstone that has been folded and broken. The crushed strip between them is less than thirty centimetres wide. It marks the great ring fault of Rum’s ancient volcano, or one of its branches, at a spot where the break itself is exposed.",
+  "lat": 56.961295,
+  "lon": -6.287451,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey — Lower Glen Dibidil excursion",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Kinloch_%E2%80%93_Allt_nam_B%C3%A0_%E2%80%93_Beinn_nan_Stac_%E2%80%93_Lower_Glen_Dibidil%2C_Rum_-_an_excursion"
+  }
  }
 ]
