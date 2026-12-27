@@ -40043,5 +40043,187 @@
    "title": "Aberfoyle District | Geological Society of Glasgow",
    "url": "https://geologyglasgow.org.uk/sites/aberfoyle-district/"
   }
+ },
+ {
+  "id": "geo-gcr-3283",
+  "name": "Foinaven — A mountain built from repeated beds",
+  "text": "On Foinaven’s north-facing cliff, the same quartz-rich rock appears again and again. During mountain building, one slice was pushed up over the next along a series of faults. Part of the height of the cliff comes from stacking the same beds, rather than from an exceptionally deep original pile of sand.",
+  "subject": "Geology",
+  "lat": 58.40121,
+  "lon": -4.87059,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 34. Lewisian, Torridonian and Moine Rocks of Scotland: Chapter 5 (Moine Thrust Belt)",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c5.pdf#page=35"
+  }
+ },
+ {
+  "id": "geo-gcr-2693",
+  "name": "Gilberts Bridge, Glen Tilt — Where two successions meet in the Tilt",
+  "text": "The River Tilt exposes the meeting of two great Highland rock sequences at Gilbert’s Bridge. The junction might seem an obvious place to read their original order. But the rocks here were squeezed and stretched so intensely that geologists have had to disentangle the boundary from the deformation that followed.",
+  "subject": "Geology",
+  "lat": 56.80937,
+  "lon": -3.83355,
+  "source": {
+   "kind": "heritage",
+   "title": "3.4 Conclusions",
+   "url": "https://nora.nerc.ac.uk/id/eprint/501936/1/PGEOLA-D-11-00074R2.pdf#page=29"
+  }
+ },
+ {
+  "id": "geo-gcr-2332",
+  "name": "Glandford (Letheringsett Road) — Two ways to make a gravel hill",
+  "text": "The gravel mounds by Letheringsett Road pose a question about Norfolk’s ice-age landscape. Did meltwater pile gravel into separate hills beside the ice? Or did erosion carve away a once continuous spread, leaving isolated remnants? The deposits at Glandford let geologists compare those explanations with evidence from neighbouring pits.",
+  "subject": "Geology",
+  "lat": 52.92885,
+  "lon": 1.03884,
+  "source": {
+   "kind": "heritage",
+   "title": "Microsoft Word - Glaven catchment report 2a.doc",
+   "url": "https://norfolkcoast.org/app/uploads/2024/11/Glaven-River-Catchment.pdf#page=17"
+  }
+ },
+ {
+  "id": "geo-gcr-2706",
+  "name": "Portincaple, Dumbarton — Where the Highland beds turn over",
+  "text": "At Portincaple, the steep belt of Highland rocks bends around a great fold. Smaller folds in the shore exposures give geologists a way to trace that much larger turn. What looks like a local wrinkle in one bed helps establish the shape of a structure extending well beyond the shore.",
+  "subject": "Geology",
+  "lat": 56.10006,
+  "lon": -4.8465,
+  "source": {
+   "kind": "heritage",
+   "title": "Revised Manuscript 8/7/12",
+   "url": "https://nora.nerc.ac.uk/id/eprint/501960/1/PGEOLA-D-11-00072R2.pdf#page=24"
+  }
+ },
+ {
+  "id": "geo-gcr-2867",
+  "name": "River Itchen near Knightcote — A river inside its predecessor",
+  "text": "Near Knightcote in Warwickshire, the River Itchen flows entirely inside an older, larger channel. Sediment filled the old watercourse, then the smaller river cut a fresh course into that filling. The mismatch between today’s stream and the broad bends around it is evidence of an earlier river landscape.",
+  "subject": "Geology",
+  "lat": 52.1994,
+  "lon": -1.40958,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 13. Fluvial Geomorphology of Great Britain: Chapter 6 (Fluvial geomorphology of central and southern England)",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c6.pdf#page=31"
+  }
+ },
+ {
+  "id": "geo-gcr-2555",
+  "name": "Shap Fell Road Cutting — Nine folds beside the A6",
+  "text": "Across about three hundred metres of the Shap Fell road cutting, geologists mapped nine folds. Belts of sharply bent rock alternate with beds that lean steeply but evenly. The contrast shows how the same episode of compression could buckle one stretch of strata while leaving the next comparatively straight.",
+  "subject": "Geology",
+  "lat": 54.4407,
+  "lon": -2.68687,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 3. Caledonian Structures in Britain: South of the Midland Valley: Chapter 3 (Lake District)",
+   "url": "https://data.jncc.gov.uk/data/d95bc7bf-7b9b-4bd9-a18e-ab877058dd7b/gcr-v3-caledonian-structures-c3.pdf#page=43"
+  }
+ },
+ {
+  "id": "geo-gcr-1073",
+  "name": "Shoalshook — A railway slice through an Ordovician sea",
+  "text": "The railway cutting at Sholeshook gave geologists the reference section for the limestone named after it. Its beds preserve trilobites alongside relatives of modern starfish and sea urchins. That mixture of seabed animals helps match the cutting with other patches of ancient marine limestone across South Wales.",
+  "subject": "Geology",
+  "lat": 51.81589,
+  "lon": -4.95164,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 18. British Cambrian to Ordovician Stratigraphy: Chapter 8 (Arenig to Ashgill in South Wales)",
+   "url": "https://data.jncc.gov.uk/data/56c357e8-4c4c-4214-b036-3be3395a146b/gcr-v18-british-cambrian-to-ordovician-stratigraphy-c8.pdf#page=38"
+  }
+ },
+ {
+  "id": "geo-gcr-407",
+  "name": "Southwick Needles Eye — A pocket of almost pure bismuth",
+  "text": "In 1970 a trench at Southwick’s Needle’s Eye uncovered a pocket of native bismuth about a metre long. The metal lay in a mineral vein cutting rock already baked beside the Criffel granite. The granite and the minerals look closely connected on the ground, yet the vein formed much later.",
+  "subject": "Geology",
+  "lat": 54.88829,
+  "lon": -3.69223,
+  "source": {
+   "kind": "heritage",
+   "title": "test",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1583/sssi-citation.pdf#page=3"
+  }
+ },
+ {
+  "id": "geo-gcr-1658",
+  "name": "St Ann’s Head — A cliff that bent unevenly",
+  "text": "At Cobbler’s Hole on St Ann’s Head, layers of sandstone sweep through folds roughly ten metres across. Researchers found that closely spaced planes along which the rock tends to split are best developed on the flanks of a fold. The sharp-looking bend at its centre tells only part of the story of the strain.",
+  "subject": "Geology",
+  "lat": 51.68232,
+  "lon": -5.17589,
+  "source": {
+   "kind": "heritage",
+   "title": "Deflection of magnetic remanence during progressive cleavage development in the Pembrokeshire Old Red Sandstone",
+   "url": "https://watermark02.silverchair.com/130-1-240.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAA1swggNXBgkqhkiG9w0BBwagggNIMIIDRAIBADCCAz0GCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMdF-yShJPDRsiXNIcAgEQgIIDDkzvH-JvJn7r9vuEDYlfsOJUUQe9UzKGbfp6mpXB4hw5sqxMnPLYLAuUpPLTtYUn-5vZEO6-vNmT7GeGD0WOAOKR7P-C4xZl99iadMS0wivtBZmF5jlJpsR7L-uiQGHZXiL1b7sbLeUhkPv7MbHnCo6ac5n6ZXCBZZxCvFdn2Iyi20NR-QXmP4XA_85qN1TqLYPWXMHdv4jw10TIMH-UY3yLo35yWcj-QXYL1iZ2g5-jo9gq0ArwNImbp5lKWoBcmgMLkVD4hM9AmEzejTi8NerdJJmSdxOYK91DmGaJi7dPgvzYv1XBfBVFvyZD2d4EoE0H3d98on_ZVCjL7Q8sXNIcnWQ_3KlYsal0d7Wjr1Br_ZzrS8BP2hj5xiYx4PvWxAymxTpk2AU9NceOtSSTx-nNu6d-yPfzDgV5THZ6k78slS2FK-Ap-7ueRCQnYU2dxg_ZShO-Ci5ju7JBc5oRzJfP4WoZNsaQTSG1tGfeWlg1CkRvxO9JYrfFfv95kjuUIXCF9PYg5o6zlX0NAXmRENs19e7gqOPwjkPry_RZHhAJEqM074WpfJNiu0qa4pSaKI7JySg2xX3q9EBhQ--bokCe5Flh8x9rMc7J6y9Erf6xrhVOci10bS3U-1tDHxhY4wL-EA_MwuG5-8sX55Acqyyl-0ZI9iMARNCMhQiQOKv9ICvlIjtwDrSpsfw1TTdtEvayYG2mAw4TrR7Y2PCJobGqjeXa0oRxbw5uALaCdnl4724K_pLBh74kTbHhe479MNfbInfg0GAkbUEQO9FiaeN8kHgtSRbue56VnJX20H7yATp-6f3X2qIAGmn6j_M4Jr5I_VyE-GqnsbCueoc8lTQy1yQizS12oq0D4gmPhBW0WUWMLvX05Mf5RU9G2WtFb5pez-iwMqoiW6_Au4h9uWSpT1rrf_MrcDHWWyc8RR-id_h9pjMxiWCPWsXrAf8GjsWkjstWQPMSZ7JYFbqAtCq2ySa9ozaXPU2kZjHMPp0SS-ZWJXrXKVYjR88bIBv-Au-EbAiszjFqpuoKHJNn#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-2553",
+  "name": "Throstle Shaw — Reading the direction of a vanished flow",
+  "text": "At Throstle Shaw, researchers measured the orientation of twenty-five elongated stones in a deposit left by a flow of debris. One stone could have settled at almost any angle. Taken together, their directions provide a way to investigate how material moved down this Lake District slope.",
+  "subject": "Geology",
+  "lat": 54.63459,
+  "lon": -3.18279,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 25. Quaternary of Northern England: Chapter 7 (Periglacial landforms and slope deposits of northern England)",
+   "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c7.pdf#page=40"
+  }
+ },
+ {
+  "id": "geo-gcr-3207",
+  "name": "Ton Mawr Quarry — Crystals that grew on other crystals",
+  "text": "A specimen from Ton Mawr Quarry near Pentyrch preserves its own order of events. Dark, needle-shaped goethite and tiny calcite crystals coat the limestone. Pink blades of baryte sit above them, themselves dusted with calcite. The overlaps show which minerals already existed when the next crystals began growing.",
+  "subject": "Geology",
+  "lat": 51.53402,
+  "lon": -3.27515,
+  "source": {
+   "kind": "heritage",
+   "title": "ENF-2AD - Calcite, Baryte, Goethite",
+   "url": "https://www.mindat.org/ENF-2AD"
+  }
+ },
+ {
+  "id": "geo-gcr-2094",
+  "name": "Woodland Point — Eight degrees and a missing sea floor",
+  "text": "At Woodland Point near Girvan, Silurian beds meet older Ordovician rocks at an angle of only about eight degrees. The modest tilt disguises a substantial gap: a whole group of beds known elsewhere around Girvan is absent here. The contact records time that the local rock column cannot account for.",
+  "subject": "Geology",
+  "lat": 55.21835,
+  "lon": -4.87909,
+  "source": {
+   "kind": "heritage",
+   "title": "Silurian sedimentary succession, Girvan–Ballantrae district - MediaWiki",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Silurian_sedimentary_succession%2C_Girvan%E2%80%93Ballantrae_district"
+  }
+ },
+ {
+  "id": "geo-gcr-2113",
+  "name": "Yewdale Beck — A change of fossils in the beck",
+  "text": "At Yewdale Beck near Coniston, grey beds contain abundant brachiopod shells and some trilobites. Above them lies just thirty centimetres of blue-grey shale rich in graptolites, the remains of colonial animals. That thin bed helps geologists place the stream section very precisely near the end of Ordovician time.",
+  "subject": "Geology",
+  "lat": 54.37863,
+  "lon": -3.06611,
+  "source": {
+   "kind": "heritage",
+   "title": "GCR Series No. 19. British Silurian Stratigraphy: Chapter 3 (The Llandovery Series)",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c3.pdf#page=71"
+  }
+ },
+ {
+  "id": "geo-gcr-1352",
+  "name": "Ynyslas and Borth Bog — The forest beneath the beach",
+  "text": "Tree stumps preserved along the beach between Borth and Ynyslas mark ground where a forest once grew. As the ground became waterlogged, peat began to accumulate. Oaks survived longer at the southern end, so the change from woodland to wetland happened at different times along the same stretch of coast.",
+  "subject": "Geology",
+  "lat": 52.5019,
+  "lon": -4.019,
+  "source": {
+   "kind": "heritage",
+   "title": "Heneb Historic Environment Record: DAT30898",
+   "url": "https://archwilio.org.uk/her/chi3/report/page.php?watprn=DAT30898"
+  }
  }
 ]
