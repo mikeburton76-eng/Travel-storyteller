@@ -40857,5 +40857,83 @@
    "title": "Geological site account — Abbey Woods",
    "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c4.pdf#page=5"
   }
+ },
+ {
+  "id": "geo-gcr-576",
+  "name": "Walton-on-the-Naze — A seabird larger than a frigatebird",
+  "subject": "Geology",
+  "text": "A small part of a seabird’s leg from the London Clay at Walton-on-the-Naze resembles the bones of a frigatebird. Its size suggests an animal larger than any living frigatebird. The fossil gives researchers another clue to the kinds of birds that flew over this Eocene sea.",
+  "lat": 51.859669,
+  "lon": 1.285063,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Walton-on-the-Naze",
+   "url": "https://www.app.pan.pl/archive/published/app69/app011692024.html"
+  }
+ },
+ {
+  "id": "geo-gcr-581",
+  "name": "Warden Point — Bird bones in hard nodules",
+  "subject": "Geology",
+  "text": "Most fossil birds from the London Clay of Sheppey are known from isolated bones. Sometimes minerals hardened around the remains to form a nodule, and a much larger part of a bird survived inside. Finds along the Warden Point coast help reveal the birds that lived around an Eocene sea.",
+  "lat": 51.415484,
+  "lon": 0.904998,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Warden Point",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c4.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-1338",
+  "name": "Warden Point — Ancient relatives of the leatherback",
+  "subject": "Geology",
+  "text": "The London Clay around Warden Point has yielded several kinds of fossil turtle. Among them is an early member of the leatherback family, known from pieces of skull and limb. These bones help show how varied the marine reptiles of the Eocene sea around Sheppey once were.",
+  "lat": 51.415484,
+  "lon": 0.904998,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Warden Point",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c9.pdf#page=9"
+  }
+ },
+ {
+  "id": "geo-gcr-2360",
+  "name": "Wren`s Nest — Where limestone gives way to younger mud",
+  "subject": "Geology",
+  "text": "At Wren’s Nest in Dudley, the limestone gives way upwards to muddier beds called the Lower Elton Formation. That change records a shift in the sediment reaching this part of the Silurian seabed. It also marks the passage from the Wenlock into the younger Ludlow interval.",
+  "lat": 52.528534,
+  "lon": -2.09282,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Wren`s Nest",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c4.pdf#page=16"
+  }
+ },
+ {
+  "id": "geo-gcr-3330",
+  "name": "Auchensail Quarry — Sandbanks of a Devonian river",
+  "subject": "Geology",
+  "text": "At Auchensail Quarry near Cardross, layers of sandstone record the shifting bends of a Devonian river. As a bend migrated, sand collected on its inner bank. Finer sediment settled on the floodplain. Both deposits survive together in the quarry face, preserving parts of a landscape without modern trees or grasses.",
+  "lat": 55.983346,
+  "lon": -4.659136,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Auchensail Quarry",
+   "url": "https://data.jncc.gov.uk/data/d156c160-558d-4855-9927-6066e183045e/gcr-v31-old-red-sandstone-c3.pdf#page=56"
+  }
+ },
+ {
+  "id": "geo-gcr-90",
+  "name": "Auchensail Quarry — Early plants beside the river",
+  "subject": "Geology",
+  "text": "The sandstone at Auchensail Quarry preserves remains of plants that grew in the Early Devonian. They occur in beds laid down by a river, suggesting some may have grown close to the channel. The fossils record a time when early land plants were becoming established along the banks.",
+  "lat": 55.982449,
+  "lon": -4.659074,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Auchensail Quarry",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c4.pdf#page=28"
+  }
  }
 ]
