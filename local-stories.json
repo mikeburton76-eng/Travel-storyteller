@@ -41221,5 +41221,44 @@
    "title": "Geological site account — Brora",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2007.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-2720",
+  "name": "Carmel Head — Older rocks pushed over younger ones",
+  "subject": "Geology",
+  "text": "At Carmel Head on Anglesey, older rocks sit on top of younger Ordovician shale. The order was reversed by movement on a gently inclined break called a thrust fault. As the crust shortened during mountain building, a slice of older rock was pushed over the younger beds.",
+  "lat": 53.40645,
+  "lon": -4.56635,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/d95bc7bf-7b9b-4bd9-a18e-ab877058dd7b/gcr-v3-caledonian-structures-c4.pdf#page=55"
+  }
+ },
+ {
+  "id": "geo-gcr-2386",
+  "name": "Cattybrook Brickpit — Plant fossils in the Cattybrook claypit",
+  "subject": "Geology",
+  "text": "At the former Cattybrook claypit near Almondsbury, plant fossils survived in rocks from the Carboniferous. The mudstones mostly preserve scraps, while the sandstone bodies yielded better-preserved plants. The difference shows how the sediment that buries a plant can shape what is left of it millions of years later.",
+  "lat": 51.54756,
+  "lon": -2.58906,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/a2ed7572-87e2-40b9-93cf-2f3af82d8797/gcr-v9-palaeozoic-palaeobotany-of-great-britain-c6.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-1616",
+  "name": "Church Hill Quarry — An early fish from Church Hill Quarry",
+  "subject": "Geology",
+  "text": "Church Hill Quarry near Leintwardine yielded a fossil fish called Archaeogonaspis ludensis. It belongs to the Silurian, when the rocks here were forming beneath the sea. The find gives us a glimpse of early vertebrate life from the same quarry that preserved other traces of ancient sea-floor communities.",
+  "lat": 52.35954,
+  "lon": -2.86412,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1616.pdf#page=1"
+  }
  }
 ]
