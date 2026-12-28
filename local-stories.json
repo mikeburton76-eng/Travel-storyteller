@@ -41338,5 +41338,31 @@
    "title": "Geological site account",
    "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c5.pdf#page=28"
   }
+ },
+ {
+  "id": "geo-gcr-2348",
+  "name": "Bradgate Park — Why the River Lin bends through hard rock",
+  "subject": "Geology",
+  "text": "At Little Matlock in Bradgate Park, the River Lin turns east and cuts through a ridge of hard diorite. Geologists have offered several explanations for that unexpected route. One is that the river inherited a channel used by glacial meltwater. Another is that a zone of fractured rock gave the river a line to follow.",
+  "lat": 52.6856,
+  "lon": -1.22405,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://www.charnwoodforest.org/location/bradgate-park-little-matlock/"
+  }
+ },
+ {
+  "id": "geo-gcr-1487",
+  "name": "Dinton — Insects in the old Dinton railway cutting",
+  "subject": "Geology",
+  "text": "The Purbeck beds in the old railway cutting at Dinton yielded fossil insects. The finds helped researchers describe a range of insects alive around the beginning of the Cretaceous. It is a rare glimpse of small animals that often leave very little trace in the rocks.",
+  "lat": 51.07607,
+  "lon": -1.9921,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c0-c1.pdf#page=52"
+  }
  }
 ]
