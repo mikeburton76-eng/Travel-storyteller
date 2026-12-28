@@ -41260,5 +41260,44 @@
    "title": "Geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1616.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-1429",
+  "name": "Cattybrook Brickpit — Buried soils in the Coal Measures",
+  "subject": "Geology",
+  "text": "The old Cattybrook claypit exposed thin coal seams with layers known as seat earths. A seat earth is the old soil beneath a seam, where the plants that helped form the coal once grew. The seams and soils interrupt beds of sand and mud, recording intervals when vegetation took hold on the Carboniferous landscape.",
+  "lat": 51.54756,
+  "lon": -2.58906,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c6.pdf#page=7"
+  }
+ },
+ {
+  "id": "geo-gcr-1269",
+  "name": "Cefn and Galltfaenan Caves — When hippos lived in North Wales",
+  "subject": "Geology",
+  "text": "Among the bones recovered from Cefn Cave were remains of hippopotamus. They point to a time when the local climate was warmer. Cave deposits can preserve bones from very different times, so the place a bone was found within the sediment matters when scientists try to work out which animals lived together.",
+  "lat": 53.22295,
+  "lon": -3.46707,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://coflein.gov.uk/media/301/485/652235.pdf#page=32"
+  }
+ },
+ {
+  "id": "geo-gcr-541",
+  "name": "Cliff End — Tiny mammal teeth in the Cliff End Bone Bed",
+  "subject": "Geology",
+  "text": "Small, isolated teeth are the mammal fossils known from the Cliff End Bone Bed near Fairlight. The same bed holds remains of fish and reptiles. Mammal finds of this age are scarce, and even a single tooth can give palaeontologists clues to how these early mammals were related.",
+  "lat": 50.88344,
+  "lon": 0.68052,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c2.pdf#page=42"
+  }
  }
 ]
