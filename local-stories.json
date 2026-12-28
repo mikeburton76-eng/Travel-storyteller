@@ -41143,5 +41143,31 @@
    "title": "Geological site account — Bouldnor Cliff",
    "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c9.pdf#page=42"
   }
+ },
+ {
+  "id": "geo-gcr-764",
+  "name": "Bognor Regis — The fruit that turned to fool’s gold",
+  "subject": "Geology",
+  "text": "The London Clay at Bognor holds fruits and seeds from plants that grew on land in the early Eocene. Some were partly mineralised by pyrite, the mineral often called fool’s gold. The tiny fossils record vegetation from a time when warm forests grew in southern Britain.",
+  "lat": 50.77384,
+  "lon": -0.6959,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bognor Regis",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c8.pdf#page=29"
+  }
+ },
+ {
+  "id": "geo-gcr-1341",
+  "name": "Bouldnor Cliff — Crocodile teeth on the Bouldnor shore",
+  "subject": "Geology",
+  "text": "Small fossil teeth from the Bouldnor coast belonged to a crocodilian called Diplocynodon. Pieces of fossil turtle shell have also come from these beds. Together they give a glimpse of the reptiles that lived around the ancient waterways now recorded in the rocks of the Isle of Wight.",
+  "lat": 50.71068,
+  "lon": -1.46955,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Bouldnor Cliff",
+   "url": "https://ukfossils.co.uk/bouldnor/"
+  }
  }
 ]
