@@ -41169,5 +41169,57 @@
    "title": "Geological site account — Bouldnor Cliff",
    "url": "https://ukfossils.co.uk/bouldnor/"
   }
+ },
+ {
+  "id": "geo-gcr-2061",
+  "name": "Brora — A seam of Jurassic coal",
+  "subject": "Geology",
+  "text": "South of Brora, a seam of coal lies above dark Jurassic mudstones. It formed from plant material that accumulated before the sea laid down the beds above it. The same seam later supplied the local salt works with fuel.",
+  "lat": 58.00302,
+  "lon": -3.86204,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Brora",
+   "url": "https://data.jncc.gov.uk/data/abaa3317-381d-4e7b-a7bd-e86f99cde193/gcr-v26-british-middle-jurassic-c6.pdf#page=7"
+  }
+ },
+ {
+  "id": "geo-gcr-2381",
+  "name": "Brora — Dark mud above the Brora coal",
+  "subject": "Geology",
+  "text": "On the Brora foreshore, dark shale overlies the old coal-bearing rocks. The shale began as fine mud rich in organic material. Marine fossils in the sequence help date the arrival of the sea over a landscape where plant material had built up.",
+  "lat": 58.00396,
+  "lon": -3.85533,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Brora",
+   "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=BROR"
+  }
+ },
+ {
+  "id": "geo-gcr-2355",
+  "name": "Brora — Leaves carried into the Brora beds",
+  "subject": "Geology",
+  "text": "The Jurassic rocks at Brora preserve fragments of plants that were carried away from where they grew. They settled with the sediment, and the rock kept some of their shapes. These scraps give palaeobotanists evidence of the vegetation on nearby land long before the modern coast took shape.",
+  "lat": 58.00308,
+  "lon": -3.85697,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Brora",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c5.pdf#page=6"
+  }
+ },
+ {
+  "id": "geo-gcr-2007",
+  "name": "Brora — Ammonites at Ardassie Point",
+  "subject": "Geology",
+  "text": "South of Ardassie Point, beds of sandy limestone alternate with darker sandstone. The limestone contains ammonites that help date the beds to the middle part of the Oxfordian, a stage of the Jurassic. Their shells let geologists compare this small stretch of coast with rocks laid down far away at about the same time.",
+  "lat": 58.0118,
+  "lon": -3.84215,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account — Brora",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2007.pdf#page=1"
+  }
  }
 ]
