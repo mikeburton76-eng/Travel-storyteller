@@ -41299,5 +41299,44 @@
    "title": "Geological site account",
    "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c2.pdf#page=42"
   }
+ },
+ {
+  "id": "geo-gcr-2738",
+  "name": "Colwell Bay — Oysters in an ancient tidal channel",
+  "subject": "Geology",
+  "text": "At Colwell Bay, a lens of muddy sand is packed with fossil oyster shells. Geologists interpret it as sediment that filled a tidal channel. Its shape preserves a small piece of the shoreline geography from when these late Eocene beds were laid down.",
+  "lat": 50.68938,
+  "lon": -1.53774,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c5.pdf#page=53"
+  }
+ },
+ {
+  "id": "geo-gcr-1591",
+  "name": "Colwell Bay — Rare plant fossils at Linstone Chine",
+  "subject": "Geology",
+  "text": "The beds at Linstone Chine in Colwell Bay occasionally preserved pieces of ancient plants. The finds are rare, but they give a glimpse of vegetation from the late Eocene in a part of the Isle of Wight better known for its fossil shells. Colwell Bay is the only British site known to have yielded plant fossils from this particular layer.",
+  "lat": 50.69476,
+  "lon": -1.53344,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c9.pdf#page=28"
+  }
+ },
+ {
+  "id": "geo-gcr-1860",
+  "name": "Cwm Nash — Snail shells record a changing valley",
+  "subject": "Geology",
+  "text": "Small snail shells in the deposits at Cwm Nash record a change in the valley after the last ice age. Shells from the lower scree point to open, fairly dry ground. The limestone deposit above it contains snails associated with shade and damp ground, a sign that woodland and marshy patches had developed.",
+  "lat": 51.41976,
+  "lon": -3.57542,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c5.pdf#page=28"
+  }
  }
 ]
