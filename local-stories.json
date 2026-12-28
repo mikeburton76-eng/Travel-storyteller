@@ -41364,5 +41364,44 @@
    "title": "Geological site account",
    "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c0-c1.pdf#page=52"
   }
+ },
+ {
+  "id": "geo-gcr-1803",
+  "name": "Chipley Quarries — Fossil shells above the Chipley lavas",
+  "subject": "Geology",
+  "text": "At one of the old Chipley quarries, grey slate near the top of the face yielded small fossil shells. Geologists can compare these fossils with ones from other Devonian rocks to work out when the mud was deposited. The shells also record a marine setting for the sediments associated with the quarry’s lavas.",
+  "lat": 50.53765,
+  "lon": -3.68413,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/B01725.html"
+  }
+ },
+ {
+  "id": "geo-gcr-2569",
+  "name": "Dead Maid Quarry — The fault that shaped the chalk escarpment",
+  "subject": "Geology",
+  "text": "Dead Maid Quarry sits just north of a notch in the chalk escarpment associated with the Mere Fault. Geologists compare the beds exposed on either side to see how movement on the fault influenced where sediment accumulated. The quarry is one point in that comparison, on the north side of the break.",
+  "lat": 51.09102,
+  "lon": -2.28195,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-201.pdf#page=6"
+  }
+ },
+ {
+  "id": "geo-gcr-2460",
+  "name": "Diabaig — A buried landscape in the Lewisian gneiss",
+  "subject": "Geology",
+  "text": "Near Loch Diabaigas Airde, younger sedimentary rock rests on the much older Lewisian gneiss. At one roadside exposure the younger rock contains large, angular fragments. The contact shows how coarse debris accumulated against the uneven surface of the old gneiss landscape.",
+  "lat": 57.57898,
+  "lon": -5.64482,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c4.pdf#page=24"
+  }
  }
 ]
