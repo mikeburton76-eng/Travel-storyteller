@@ -41403,5 +41403,44 @@
    "title": "Geological site account",
    "url": "https://data.jncc.gov.uk/data/17c34755-15be-4bf6-b132-6a2ab8eeb10b/gcr-v34-lewisian-torridonian-moine-c4.pdf#page=24"
   }
+ },
+ {
+  "id": "geo-gcr-914",
+  "name": "Durlston Bay — A fossil turtle skull from the Purbeck beds",
+  "subject": "Geology",
+  "text": "The Purbeck rocks at Durlston Bay have yielded fossil turtles, including a skull of Dorsetochelys delairi. A skull can preserve details that a broken shell cannot, such as the shape of the jaws. Those details help palaeontologists compare this turtle with other ancient species.",
+  "lat": 50.59497,
+  "lon": -1.95121,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c7.pdf#page=42"
+  }
+ },
+ {
+  "id": "geo-gcr-547",
+  "name": "Durlston Bay — The mammal bed at Durlston Bay",
+  "subject": "Geology",
+  "text": "Among the many layers at Durlston Bay is a bed famous for its tiny mammal fossils. Nineteenth-century excavations brought some of those finds to light. Teeth and jaws from the Purbeck rocks have given palaeontologists a record of early mammals from a time when dinosaurs were still abundant.",
+  "lat": 50.59497,
+  "lon": -1.95121,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c2.pdf#page=33"
+  }
+ },
+ {
+  "id": "geo-gcr-724",
+  "name": "Durlston Bay — The oyster layer that looks like cinders",
+  "subject": "Geology",
+  "text": "An oyster-rich limestone in Durlston Bay is known as the Cinder Bed. It makes a useful marker among the many Purbeck beds along the Dorset coast. The oysters give a clue to a change in the waters that once covered this spot.",
+  "lat": 50.6009,
+  "lon": -1.95275,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://pubs.geoscienceworld.org/gsl/jgs/article/183/4/jgs2025-232/729246/A-comprehensive-review-of-the-tetrapod-fauna-of"
+  }
  }
 ]
