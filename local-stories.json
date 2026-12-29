@@ -41395,5 +41395,18 @@
    "title": "Geological Society",
    "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/folding-and-faulting/broadhaven/"
   }
+ },
+ {
+  "id": "geo-gcr-1936",
+  "name": "Gribun — A woodland told by pollen",
+  "subject": "Geology",
+  "text": "When a glacier retreated at Gribun on Mull, it left a hollow where sediment collected. The oldest pollen in those layers comes mainly from plants of open ground. Higher up, pollen from heathland and then trees appears. The buried grains show how vegetation returned to this part of Mull after the ice.",
+  "lat": 56.41701,
+  "lon": -6.13532,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC — Gribun geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1936.pdf#page=2"
+  }
  }
 ]
