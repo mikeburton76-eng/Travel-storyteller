@@ -41454,5 +41454,31 @@
     "url": "https://www.wgcg.co.uk/wp-content/uploads/2026/05/WGCG-Newsletter-51-Spring-2026.pdf#page=38"
    }
   ]
+ },
+ {
+  "id": "geo-bath-kings-spring",
+  "name": "Bath Spa — Rain that comes back hot",
+  "subject": "Geology",
+  "text": "The King’s Spring rises inside Bath’s Roman Baths at about forty-six degrees Celsius. The water began as rain and sank into limestone. It warmed deep underground before finding a way back to the surface. The spring brings some of that underground heat right into the middle of the city.",
+  "lat": 51.381157,
+  "lon": -2.359747,
+  "source": {
+   "kind": "heritage",
+   "title": "Bath Spa geology account",
+   "url": "https://www.bathnes.gov.uk/learn-about-bath-hot-springs"
+  }
+ },
+ {
+  "id": "geo-channel-tunnel-chalk",
+  "name": "Shakespeare Cliff — The chalk the Channel Tunnel followed",
+  "subject": "Geology",
+  "text": "Beneath the Channel, engineers aimed for a layer called Marly Chalk. It has more clay than the bright white chalk above it, and generally lets less water through. An exploratory passage from Shakespeare Cliff helped engineers investigate the rocks before the main tunnels were built.",
+  "lat": 51.109053,
+  "lon": 1.281813,
+  "source": {
+   "kind": "heritage",
+   "title": "Shakespeare Cliff geology account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/industrial-and-economic-importance/channel-tunnel/"
+  }
  }
 ]
