@@ -41636,5 +41636,57 @@
    "title": "Mynydd Penarfynydd geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-273.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-755",
+  "name": "Carmel Head — The ancient rock in the headland",
+  "subject": "Geology",
+  "text": "Look for the pale and dark minerals in the coarse rock at Carmel Head. This is gneiss, one of the rarer rock types in North Wales. Its minerals recrystallised deep in the crust under heat and pressure. The pale bands make that older history visible in the rock itself.",
+  "lat": 53.40434,
+  "lon": -4.56926,
+  "source": {
+   "kind": "heritage",
+   "title": "Carmel Head geological site account",
+   "url": "https://angleseynature.co.uk/webmaps/carmelheaddesc.htm"
+  }
+ },
+ {
+  "id": "geo-gcr-1830",
+  "name": "Middle Hope — Lava that cooled in seawater",
+  "subject": "Geology",
+  "text": "In the limestone at Swallow Cliff, some of the volcanic rock has the shape of rounded cushions. When lava entered water, its surface chilled quickly. More lava pushed into and through that skin, building the rounded shapes geologists call pillows. They show that eruptions interrupted life in this Carboniferous sea.",
+  "lat": 51.38945,
+  "lon": -2.97219,
+  "source": {
+   "kind": "heritage",
+   "title": "Middle Hope geological site account",
+   "url": "https://www.somerc.com/wp-content/uploads/2019/06/Somerset-Good-Rock-Guide-.pdf#page=23"
+  }
+ },
+ {
+  "id": "geo-gcr-1222",
+  "name": "Glen Oykel — The red stripe across the riverbed",
+  "subject": "Geology",
+  "text": "A reddish band cuts across the paler rock in slabs in the River Oykel. Molten rock forced its way through a crack and cooled there, leaving a sheet geologists call a dyke. Since it cuts across the older syenite, the order is clear even without a date: the paler rock was already in place when the red stripe formed.",
+  "lat": 58.08066,
+  "lon": -4.83885,
+  "source": {
+   "kind": "heritage",
+   "title": "Glen Oykel geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1222.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-clashach-fault",
+  "name": "Clashach Cove — A fault changes how water seeps through rock",
+  "subject": "Geology",
+  "text": "The sandstone at Clashach Cove started as desert dunes. Much later, movement on a fault crushed grains into narrow bands. The bands can make it harder for water to move across them than along them. This little cove shows how faulting can change where fluids go deep underground.",
+  "lat": 57.71369,
+  "lon": -3.41323,
+  "source": {
+   "kind": "heritage",
+   "title": "Clashach Cove geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/folding-and-faulting/clashach/"
+  }
  }
 ]
