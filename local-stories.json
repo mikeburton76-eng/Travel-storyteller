@@ -41831,5 +41831,31 @@
    "title": "North Clarach geological site account",
    "url": "https://data.jncc.gov.uk/data/d95bc7bf-7b9b-4bd9-a18e-ab877058dd7b/gcr-v3-caledonian-structures-c4.pdf#page=40"
   }
+ },
+ {
+  "id": "geo-gcr-1514",
+  "name": "Fremington Quay — A shoreline spanning two ages",
+  "subject": "Geology",
+  "text": "On the south bank of the Taw, the rocks at Fremington Quay span the end of the Devonian and the beginning of the Carboniferous. The rocks themselves can look similar. Fossils of shellfish and trilobites help geologists compare these layers with rocks elsewhere and place this stretch of ancient seabed in time.",
+  "lat": 51.0834,
+  "lon": -4.11867,
+  "source": {
+   "kind": "heritage",
+   "title": "Fremington Quay geological site account",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-c10.pdf#page=9"
+  }
+ },
+ {
+  "id": "geo-gcr-2387",
+  "name": "Jockie’s Syke — The fossil leaves in a border stream",
+  "subject": "Geology",
+  "text": "In the rocks beside this little stream near Longtown, fossil plants preserve fragments of a landscape from the age of the Coal Measures. One kind of fossil leaf is especially useful. Its shape helps geologists compare these red beds with coalfield rocks elsewhere, even where the layers look quite different.",
+  "lat": 55.0715,
+  "lon": -2.90357,
+  "source": {
+   "kind": "heritage",
+   "title": "Jockie’s Syke geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c11.pdf#page=21"
+  }
  }
 ]
