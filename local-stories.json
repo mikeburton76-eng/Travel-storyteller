@@ -41480,5 +41480,31 @@
    "title": "Shakespeare Cliff geology account",
    "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/industrial-and-economic-importance/channel-tunnel/"
   }
+ },
+ {
+  "id": "geo-gcr-1873",
+  "name": "Porth Nanven — An old beach in the cliff",
+  "subject": "Geology",
+  "text": "At Porth Nanven, rounded boulders sit in a layer partway up the cliff. Waves rounded them when the shoreline stood at a different level. Above them lies debris that crept downhill in colder conditions. The two layers put an old beach and a later cold landscape one above the other.",
+  "lat": 50.11963,
+  "lon": -5.69946,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC geological site account",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c6.pdf#page=25"
+  }
+ },
+ {
+  "id": "geo-gcr-917",
+  "name": "Whitby–Saltwick — Sea reptiles in the alum shale",
+  "subject": "Geology",
+  "text": "In the early eighteen hundreds, collectors found ichthyosaur skeletons in the shales around Whitby. These reptiles breathed air and swam through the Jurassic sea. The dark mud that later hardened into shale buried some of their skeletons, leaving a record of the animals that lived above the seabed.",
+  "lat": 54.49128,
+  "lon": -0.60977,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC geological site account",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c5.pdf#page=19"
+  }
  }
 ]
