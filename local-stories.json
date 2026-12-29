@@ -41369,5 +41369,31 @@
    "title": "Smoo Cave geological site account",
    "url": "https://registry.gsg.org.uk/sr/sitedetails.php?id=2346"
   }
+ },
+ {
+  "id": "geo-achmelvich-loch-roe",
+  "name": "Achmelvich — A piece of Scotland’s oldest crust",
+  "subject": "Geology",
+  "text": "On the rock platform above Loch Roe, bands run through the grey gneiss. These rocks began as magma that cooled underground about three billion years ago. Later heat and pressure reshaped them. The banded shore gives you a close look at some of the oldest surviving crust in Scotland.",
+  "lat": 58.16516,
+  "lon": -5.30391,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/coastal/achmelvich/"
+  }
+ },
+ {
+  "id": "geo-broad-haven-sleek-stone",
+  "name": "Broad Haven — A fold that looks like a whale",
+  "subject": "Geology",
+  "text": "North of Broad Haven beach, a long hump of rock called Sleek Stone projects into the sea. Its sandstone and shale began as layers of sediment. As an ancient mountain chain grew, the rocks were squeezed and bent upwards. Waves have since exposed the curve, giving the headland its whale-like shape.",
+  "lat": 51.7872,
+  "lon": -5.10508,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological Society",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/folding-and-faulting/broadhaven/"
+  }
  }
 ]
