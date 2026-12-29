@@ -41727,5 +41727,70 @@
    "title": "Puddlebrook Quarry geological site account",
    "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c5.pdf#page=10"
   }
+ },
+ {
+  "id": "geo-headon-vertebrates",
+  "name": "Headon Hill — A fossil bed full of small animals",
+  "subject": "Geology",
+  "text": "A seam at Headon Hill has yielded tiny bones and teeth from mammals, snakes, lizards and frogs. It takes close study to tell which animal left each fragment. Together the finds give a glimpse of the small vertebrates living around this part of the Isle of Wight late in the Eocene.",
+  "lat": 50.66927,
+  "lon": -1.56977,
+  "source": {
+   "kind": "heritage",
+   "title": "Headon Hill geological site account",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c9.pdf#page=23"
+  }
+ },
+ {
+  "id": "geo-gcr-857",
+  "name": "Weak Law — Plants preserved in volcanic ash",
+  "subject": "Geology",
+  "text": "At Weak Law, volcanic deposits on the foreshore have preserved the remains of ancient plants. Some were flattened into impressions. In others, minerals filled in the plant tissues and preserved details inside. Ferns and relatives of clubmosses are among the plants that left their traces in the ash.",
+  "lat": 56.06241,
+  "lon": -2.80616,
+  "source": {
+   "kind": "heritage",
+   "title": "Weak Law geological site account",
+   "url": "https://pure.royalholloway.ac.uk/en/publications/a-late-dinantian-flora-from-weaklaw-east-lothian-scotland/"
+  }
+ },
+ {
+  "id": "geo-laxford-brae-folds",
+  "name": "Laxford Brae — The pale veins that resisted the squeeze",
+  "subject": "Geology",
+  "text": "At Laxford Brae, pale granite veins cross dark bands in the roadside rocks. Deep underground, sideways movement stretched the darker rock. Next to the stiffer granite, the dark bands bent into folds. The two rocks responded differently to the same movement, and the cutting lets you see both responses together.",
+  "lat": 58.33947,
+  "lon": -5.06057,
+  "source": {
+   "kind": "heritage",
+   "title": "Laxford Brae geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/educational/laxford-brae/"
+  }
+ },
+ {
+  "id": "geo-gcr-1346",
+  "name": "Loch Cleat — The woodland hidden below the water",
+  "subject": "Geology",
+  "text": "The slopes around Loch Cleat are largely open today. Yet pollen stored in the loch’s sediment shows that trees once grew nearby, including pine. The mud built up layer by layer, keeping a record of the changing woodland long after the trees themselves had gone.",
+  "lat": 57.68318,
+  "lon": -6.33667,
+  "source": {
+   "kind": "heritage",
+   "title": "Loch Cleat geological site account",
+   "url": "https://data.jncc.gov.uk/data/30518938-6ada-4033-8174-f4ed52026e7c/gcr-v6-quaternary-of-scotland-c11.pdf#page=45"
+  }
+ },
+ {
+  "id": "geo-uyea-gneiss",
+  "name": "Uyea — The granite that became gneiss",
+  "subject": "Geology",
+  "text": "On the rough coast by Uyea, some of Shetland’s oldest rock is exposed. It began as granite that cooled deep underground. Later burial and immense heat and pressure changed its minerals and texture, turning it into gneiss. The old rock forms the foundation beneath much of northern Shetland.",
+  "lat": 60.61918,
+  "lon": -1.43545,
+  "source": {
+   "kind": "heritage",
+   "title": "Uyea geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/adventurous/uyea/"
+  }
  }
 ]
