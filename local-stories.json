@@ -9767,26 +9767,6 @@
   ]
  },
  {
-  "id": "geo-gcr-1465",
-  "name": "The paired hollows of Cwm Ystwyth",
-  "subject": "Geology",
-  "text": "Two side valleys above the Ystwyth give geologists a useful comparison. Cwm Du and Cwm Tinwen each preserve traces of ice. Reading them together helps researchers work out how glaciers fitted into the smaller folds of these Welsh hills.",
-  "lat": 52.35339,
-  "lon": -3.74645,
-  "source": {
-   "kind": "heritage",
-   "title": "naturalresources.wales — Cwm Ystwyth (Cwm-du and Cwm Tinwen)",
-   "url": "https://naturalresources.wales/media/661192/SSSI_1172_SMS_EN001ed6b.pdf#page=4"
-  },
-  "supportingSources": [
-   {
-    "kind": "heritage",
-    "title": "JNCC GCR 1465",
-    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-quaternary-geology-and-geomorphology-blocks/"
-   }
-  ]
- },
- {
   "id": "geo-gcr-1477",
   "name": "Two clocks at Druidston Haven",
   "subject": "Geology",
@@ -15232,26 +15212,6 @@
   ]
  },
  {
-  "id": "geo-gcr-809",
-  "name": "The reptiles by the River Lossie",
-  "subject": "Geology",
-  "text": "Near the mouth of the Lossie an old quarry opened a window into the Triassic period. The sandstone at East Quarry preserved an unusual variety of reptiles. The harbour town of Lossiemouth stands on the remains of a landscape those animals once crossed.",
-  "lat": 57.72001,
-  "lon": -3.28336,
-  "source": {
-   "kind": "heritage",
-   "title": "www.nature.scot — Lossiemouth, East Quarry",
-   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/1100/sssi-citation.pdf#page=1"
-  },
-  "supportingSources": [
-   {
-    "kind": "heritage",
-    "title": "JNCC GCR 809",
-    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
-   }
-  ]
- },
- {
   "id": "geo-gcr-388",
   "name": "The travelling fossil bed at Runswick Bay",
   "subject": "Geology",
@@ -15368,26 +15328,6 @@
     "kind": "heritage",
     "title": "JNCC GCR 1837",
     "url": "https://jncc.gov.uk/our-work/gcr-site-lists-geomorphology/"
-   }
-  ]
- },
- {
-  "id": "geo-gcr-1585",
-  "name": "The lost vegetation of Bracklesham",
-  "subject": "Geology",
-  "text": "To picture the south coast of England during the Eocene, start with the plant fossils at Bracklesham. The beds here span parts of both the early and middle Eocene. Comparing them gives researchers a way to follow the changing vegetation across millions of years.",
-  "lat": 50.77236,
-  "lon": -0.90158,
-  "source": {
-   "kind": "heritage",
-   "title": "data.jncc.gov.uk — Bracklesham",
-   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c8.pdf#page=40"
-  },
-  "supportingSources": [
-   {
-    "kind": "heritage",
-    "title": "JNCC GCR 1585",
-    "url": "https://jncc.gov.uk/our-work/gcr-site-lists-palaeontology-blocks/"
    }
   ]
  },
@@ -21156,19 +21096,6 @@
   }
  },
  {
-  "id": "geo-gcr-517",
-  "name": "Aldeburgh Hall’s buried sea life",
-  "subject": "Geology",
-  "text": "A shallow pit near Aldeburgh Hall opens a window into the Pliocene sea. Its deposit belongs to the Coralline Crag, a formation rich in the remains of marine animals. The concentration of fossils here lets researchers piece together a whole community of sea life from a small patch of Suffolk ground.",
-  "lat": 52.15357,
-  "lon": 1.58524,
-  "source": {
-   "kind": "heritage",
-   "title": "Aldeburgh Hall — geological site account",
-   "url": "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010012-001845-SZC_Bk6_ES_V2_Ch14_Terrestrial_Ecology_Ornithology_Appx14A2_Designated_Sites.pdf#page=165"
-  }
- },
- {
   "id": "geo-gcr-2225",
   "name": "A burn with a stop-start history",
   "subject": "Geology",
@@ -24835,19 +24762,6 @@
   }
  },
  {
-  "id": "geo-gcr-1412",
-  "name": "Where the coal measures change at Coed-y-Darren",
-  "subject": "Geology",
-  "text": "At Coed-y-Darren the Productive Coal rocks meet the beds known as the South Wales Pennant Formation. Seeing the junction matters because isolated sandstone or coal tells only part of the story. The exposure shows how the pattern of sedimentation changed on the eastern side of the coalfield.",
-  "lat": 51.62302,
-  "lon": -3.09852,
-  "source": {
-   "kind": "heritage",
-   "title": "Coed-y-Darren — geological site account",
-   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c4.pdf#page=51"
-  }
- },
- {
   "id": "geo-gcr-2973",
   "name": "Two landscapes in the cliffs at Coldbackie",
   "subject": "Geology",
@@ -26278,19 +26192,6 @@
   }
  },
  {
-  "id": "geo-gcr-1935",
-  "name": "An ancient sea-level gauge at Silver Moss",
-  "subject": "Geology",
-  "text": "Silver Moss in Fife holds a record of shifting sea level since the last ice age. Sediments accumulate differently when the sea reaches a site and when it retreats. Those changes make a low-lying moss a record of a moving shoreline.",
-  "lat": 56.39919,
-  "lon": -2.89185,
-  "source": {
-   "kind": "heritage",
-   "title": "Silver Moss — geological site account",
-   "url": "https://data.jncc.gov.uk/data/30518938-6ada-4033-8174-f4ed52026e7c/gcr-v6-quaternary-of-scotland-c15.pdf#page=12"
-  }
- },
- {
   "id": "geo-gcr-1664",
   "name": "Three chapters on Musselwick Sands",
   "subject": "Geology",
@@ -27344,19 +27245,6 @@
   }
  },
  {
-  "id": "geo-gcr-2392",
-  "name": "Millions of years on the shore at Joppa",
-  "subject": "Geology",
-  "text": "The rock layers on Joppa Shore record sediment accumulating over millions of years. Along the Firth of Forth, tides now wash across those buried and hardened deposits. The beach is continually working on the exposed edges of an older landscape.",
-  "lat": 55.94927,
-  "lon": -3.08805,
-  "source": {
-   "kind": "heritage",
-   "title": "Joppa Shore — geological site account",
-   "url": "https://edinburghgeolsoc.org/geological-site/joppa-shore/"
-  }
- },
- {
   "id": "geo-gcr-2098",
   "name": "The marl band in Wells Chalk Pit",
   "subject": "Geology",
@@ -27549,19 +27437,6 @@
    "kind": "heritage",
    "title": "Low Wray Bay, Windermere — geological site account",
    "url": "https://data.jncc.gov.uk/data/903fd1b7-ebe2-45b8-a69e-8f37934c5560/gcr-v25-quaternary-northern-england-c6.pdf#page=13"
-  }
- },
- {
-  "id": "geo-gcr-354",
-  "name": "Devonian fish in Westerdale stone",
-  "subject": "Geology",
-  "text": "Westerdale Quarry preserves remains of fish from the Middle Devonian. Stone cut on land in Caithness carries evidence of an aquatic world hundreds of millions of years old. Fossils supply details about its inhabitants that the sediment alone could never reveal.",
-  "lat": 58.44426,
-  "lon": -3.50837,
-  "source": {
-   "kind": "heritage",
-   "title": "Westerdale Quarry — geological site account",
-   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-354.pdf#page=2"
   }
  },
  {
@@ -28771,19 +28646,6 @@
    "kind": "heritage",
    "title": "Tynemouth to Seaton Sluice — geological site account",
    "url": "https://ukfossils.co.uk/wp-content/uploads/2008/03/seaton-sluice.pdf#page=1"
-  }
- },
- {
-  "id": "geo-gcr-179",
-  "name": "Deep weathering at Pittodrie",
-  "subject": "Geology",
-  "text": "At Pittodrie in north-east Scotland, weathering reaches well down into the bedrock. The altered material records changes taking place beneath the ground surface. The visible shape of a hill is only part of the story of how its rock breaks down.",
-  "lat": 57.30958,
-  "lon": -2.51207,
-  "source": {
-   "kind": "heritage",
-   "title": "Pittodrie — geological site account",
-   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-179.pdf#page=3"
   }
  },
  {
