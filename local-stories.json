@@ -41304,5 +41304,70 @@
    "title": "Geological site account",
    "url": "https://pubs.geoscienceworld.org/gsl/jgs/article/183/4/jgs2025-232/729246/A-comprehensive-review-of-the-tetrapod-fauna-of"
   }
+ },
+ {
+  "id": "geo-gcr-1162",
+  "name": "East Runton — Comb-antlered deer at East Runton",
+  "subject": "Geology",
+  "text": "Among the fossils found in the early Ice Age beds at East Runton are remains of deer with branching antlers shaped rather like combs. The same deposits yielded remains of horses and rhinoceroses. These land animals add another part of the story to the marine shells in the Norfolk foreshore beds.",
+  "lat": 52.93995,
+  "lon": 1.2644,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://ukfossils.co.uk/wp-content/uploads/2008/01/east-runton.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-954",
+  "name": "Freshwater East South — A shrinking sea at Freshwater East South",
+  "subject": "Geology",
+  "text": "On the south side of Freshwater East, Silurian rocks record water becoming shallower. Red mudstones higher in the sequence preserve cracks left as wet sediment dried. The changing beds trace a shoreline giving way to ground that was exposed to the air.",
+  "lat": 51.64172,
+  "lon": -4.86659,
+  "source": {
+   "kind": "heritage",
+   "title": "Geological site account",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c4.pdf#page=51"
+  }
+ },
+ {
+  "id": "geo-gcr-3303",
+  "name": "Caol Ila — The rocks left by Snowball Earth",
+  "subject": "Geology",
+  "text": "On the shore north of Caol Ila, rocks packed with stones preserve evidence of an ice age more than 660 million years ago. Above them lies dolomite. Some geologists interpret that change as a sign of what happened as the ice retreated: carbonate sediment began to build up over the old glacial deposits.",
+  "lat": 55.85581,
+  "lon": -6.10899,
+  "source": {
+   "kind": "heritage",
+   "title": "Caol Ila geological site account",
+   "url": "https://nora.nerc.ac.uk/id/eprint/501939/1/PGEOLA-D-11-00070R3.pdf#page=17"
+  }
+ },
+ {
+  "id": "geo-glen-tilt-hutton",
+  "name": "Glen Tilt — The veins that changed Hutton’s mind",
+  "subject": "Geology",
+  "text": "At Dail-an-eas Bridge, pink granite threads into older rock. James Hutton visited Glen Tilt in 1785 and saw that granite had forced its way through cracks before hardening. The veins gave him evidence that granite could form from molten rock deep underground.",
+  "lat": 56.851089,
+  "lon": -3.741869,
+  "source": {
+   "kind": "heritage",
+   "title": "Glen Tilt geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/historical-scientific-importance/glen-tilt/"
+  }
+ },
+ {
+  "id": "geo-smoo-cave-waterfall",
+  "name": "Smoo Cave — Two kinds of water carved this cave",
+  "subject": "Geology",
+  "text": "Waves opened the great entrance chamber of Smoo Cave. Farther inside, fresh water found its own way through the soluble rock. After rain, a stream can plunge down a shaft into the inner chamber. The cave brings two very different kinds of erosion together under one roof.",
+  "lat": 58.56346,
+  "lon": -4.71997,
+  "source": {
+   "kind": "heritage",
+   "title": "Smoo Cave geological site account",
+   "url": "https://registry.gsg.org.uk/sr/sitedetails.php?id=2346"
+  }
  }
 ]
