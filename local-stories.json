@@ -41857,5 +41857,83 @@
    "title": "Jockie’s Syke geological site account",
    "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c11.pdf#page=21"
   }
+ },
+ {
+  "id": "geo-gcr-2766",
+  "name": "Gill Beck — Lava between layers of sediment",
+  "subject": "Geology",
+  "text": "In Gill Beck near Blindcrake, the stream cuts through lava flows that spread here early in the Carboniferous. Gravel had already accumulated below them. Later, mud, sand and limestone built up above. The stack of rocks places the eruptions between two chapters when sediment was settling in the area.",
+  "lat": 54.69561,
+  "lon": -3.32188,
+  "source": {
+   "kind": "heritage",
+   "title": "Gill Beck geological site account",
+   "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c3.pdf#page=8"
+  }
+ },
+ {
+  "id": "geo-gcr-879",
+  "name": "Stonehead Beck — Fossils that mark a boundary",
+  "subject": "Geology",
+  "text": "At Stonehead Beck, a layer of shale contains a distinctive fossil relative of the ammonites. Geologists use the first appearance of that animal here to mark the start of an interval called the Chokierian. A bed in a small Yorkshire stream became a reference point for comparing Carboniferous rocks far beyond the valley.",
+  "lat": 53.88586,
+  "lon": -2.08151,
+  "source": {
+   "kind": "heritage",
+   "title": "Stonehead Beck geological site account",
+   "url": "https://nora.nerc.ac.uk/id/eprint/16655/1/Ch2_Chronostratigraphy_geochronology_v5_edited.pdf#page=5"
+  }
+ },
+ {
+  "id": "geo-haresfield-cephalopod-bed",
+  "name": "Haresfield Hill — A thin bed with a long history",
+  "subject": "Geology",
+  "text": "In the crags at Haresfield Beacon, a thin Jurassic layer contains fossils from several different intervals. Sediment accumulated slowly enough for the remains of successive kinds of ammonite to end up close together. That makes a short stretch of rock face a surprisingly long record of life in the sea.",
+  "lat": 51.77757,
+  "lon": -2.26375,
+  "source": {
+   "kind": "heritage",
+   "title": "Haresfield Hill geological site account",
+   "url": "https://data.jncc.gov.uk/data/cab38052-3314-4b62-80f7-5cc15b020617/gcr-v30-british-lower-jurassic-c4.pdf#page=43"
+  }
+ },
+ {
+  "id": "geo-gcr-1593",
+  "name": "Headon Hill — Water plants in a fossil lake",
+  "subject": "Geology",
+  "text": "Among the fossils from Headon Hill are fruits of plants related to water soldier, a plant that lives in ponds and slow water today. The little fruits help recreate the fresh waters that once lay here. Alongside the animal fossils, they give a view of the vegetation as well as the creatures that lived around it.",
+  "lat": 50.67017,
+  "lon": -1.56977,
+  "source": {
+   "kind": "heritage",
+   "title": "Headon Hill geological site account",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c9.pdf#page=31"
+  }
+ },
+ {
+  "id": "geo-gcr-1704",
+  "name": "Swallow Cliff — A beach left above the shore",
+  "subject": "Geology",
+  "text": "At Swallow Cliff a layer of old beach material sits above the water’s reach today. Above it, broken pieces of local limestone record debris moving down the slope. The two layers preserve different events at the same spot: waves laid down one deposit, and material coming off the land covered it later.",
+  "lat": 51.38973,
+  "lon": -2.97147,
+  "source": {
+   "kind": "heritage",
+   "title": "Swallow Cliff geological site account",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/B01667.html"
+  }
+ },
+ {
+  "id": "geo-gcr-587",
+  "name": "Pegwell Bay — When the sea returned over the chalk",
+  "subject": "Geology",
+  "text": "At Pegwell Bay, younger sands rest on an older chalk surface. The break between them records a gap in the local rock record. Fossils in the younger beds show that the sea returned and deposited sand over the chalk near the start of the Palaeogene.",
+  "lat": 51.3266,
+  "lon": 1.36883,
+  "source": {
+   "kind": "heritage",
+   "title": "Pegwell Bay geological site account",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c3.pdf#page=11"
+  }
  }
 ]
