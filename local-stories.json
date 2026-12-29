@@ -41792,5 +41792,44 @@
    "title": "Uyea geological site account",
    "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/adventurous/uyea/"
   }
+ },
+ {
+  "id": "geo-allenheads-lead-veins",
+  "name": "Allenheads — The buried heat behind the lead mine",
+  "subject": "Geology",
+  "text": "At the old washing floor in Allenheads, miners separated lead ore from waste rock. The ore formed underground, where hot water moved through cracks. Heat from buried granite helped drive that circulation. As the water cooled, minerals crystallised in the cracks, leaving veins rich enough to mine.",
+  "lat": 54.80372,
+  "lon": -2.21947,
+  "source": {
+   "kind": "heritage",
+   "title": "Allenheads geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/industrial-and-economic-importance/allenhead/"
+  }
+ },
+ {
+  "id": "geo-arran-granite-catacol",
+  "name": "Glen Catacol — Where Arran’s granite baked older rock",
+  "subject": "Geology",
+  "text": "In the Allt Gobhlach, Arran’s granite meets much older rock along a steep boundary. When the granite was still molten, heat spread into the rocks around it. New minerals grew in those older rocks. The stream exposes a little of the place where the heat from a body of magma left its mark.",
+  "lat": 55.64262,
+  "lon": -5.35762,
+  "source": {
+   "kind": "heritage",
+   "title": "Glen Catacol geological site account",
+   "url": "https://data.jncc.gov.uk/data/4d4cae50-042e-4115-835c-ea8106dbe1a0/gcr-v4-british-tertiary-volcanic-province-c6.pdf#page=11"
+  }
+ },
+ {
+  "id": "geo-gcr-2316",
+  "name": "North Clarach — Rock folded more than once",
+  "subject": "Geology",
+  "text": "On the rock platform north of Clarach Bay, old beds bend into folds. The rock also splits along a newer set of surfaces, which cut across some of those bends. In places the surfaces themselves appear to be folded. That is one clue that the rocks were squeezed and reshaped more than once.",
+  "lat": 52.4383,
+  "lon": -4.08304,
+  "source": {
+   "kind": "heritage",
+   "title": "North Clarach geological site account",
+   "url": "https://data.jncc.gov.uk/data/d95bc7bf-7b9b-4bd9-a18e-ab877058dd7b/gcr-v3-caledonian-structures-c4.pdf#page=40"
+  }
  }
 ]
