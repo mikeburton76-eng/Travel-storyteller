@@ -41532,5 +41532,57 @@
    "title": "Speeton geological site account",
    "url": "https://earthwise.bgs.ac.uk/index.php/Jurassic%2C_Cretaceous_and_Quaternary_rocks_of_Filey_Bay_and_Speeton_-_an_excursion"
   }
+ },
+ {
+  "id": "geo-gcr-2352",
+  "name": "Cliff End — A plant found where it grew",
+  "subject": "Geology",
+  "text": "A fossil leaf can wash a long way before it settles. At Cliff End, geologists found something rarer: remains of a small plant preserved where it grew. It may have resembled a modern quillwort. Finding it in place gives us a glimpse of the vegetation that actually grew here in the Early Cretaceous.",
+  "lat": 50.88297,
+  "lon": 0.68121,
+  "source": {
+   "kind": "heritage",
+   "title": "Cliff End geological site account",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c6.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-2056",
+  "name": "Portishead — Armoured fish in the red rocks",
+  "subject": "Geology",
+  "text": "In the red rocks at Kilkenny Bay, fossil hunters found pieces of armoured fish. One was Coccosteus, a fish with bony plates around its head and shoulders and a tail free to move. Fossils from this thin bed have helped geologists compare the rocks here with Devonian rocks elsewhere.",
+  "lat": 51.48937,
+  "lon": -2.77771,
+  "source": {
+   "kind": "heritage",
+   "title": "Portishead geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2056.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-arnaboll-mylonite",
+  "name": "Arnaboll — The cliff where older rock rode over younger",
+  "subject": "Geology",
+  "text": "At Ben Arnaboll, ancient gneiss sits on top of younger quartzite. In the 1880s Charles Lapworth recognised that a great fault had pushed the older rock into place. The movement had also deformed rock along the fault into a fine-grained material. Lapworth called it mylonite, a name geologists still use.",
+  "lat": 58.49826,
+  "lon": -4.64077,
+  "source": {
+   "kind": "heritage",
+   "title": "Arnaboll geological site account",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/GCR34_Eriboll.html"
+  }
+ },
+ {
+  "id": "geo-calanais-gneiss",
+  "name": "Calanais — Stones with a history older than the circle",
+  "subject": "Geology",
+  "text": "Look at the pale and dark bands in the Calanais standing stones. The people who raised them about five thousand years ago used Lewisian gneiss, a rock with a history stretching back billions of years. Heat and pressure deep in the crust reshaped its minerals into bands long before anyone set the slabs upright.",
+  "lat": 58.19742,
+  "lon": -6.74509,
+  "source": {
+   "kind": "heritage",
+   "title": "Calanais geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/human-habitation/callanish-stones/"
+  }
  }
 ]
