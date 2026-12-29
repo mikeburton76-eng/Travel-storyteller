@@ -41688,5 +41688,44 @@
    "title": "Clashach Cove geological site account",
    "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/folding-and-faulting/clashach/"
   }
+ },
+ {
+  "id": "geo-gcr-1201",
+  "name": "Selsey — The mammoth from a buried channel",
+  "subject": "Geology",
+  "text": "In 1909, a mammoth find near Selsey’s lifeboat station drew attention to an old channel buried at East Beach. That channel also held seeds, pollen and the shells of tiny animals. Read together, those traces record a warming climate and the sea advancing into the channel.",
+  "lat": 50.72577,
+  "lon": -0.78295,
+  "source": {
+   "kind": "heritage",
+   "title": "Selsey geological site account",
+   "url": "https://gala.gre.ac.uk/id/eprint/37550/7/37750_HAGGART_Quaternary_sea_level_landforms_and_sediments_in_southern_England.pdf#page=45"
+  }
+ },
+ {
+  "id": "geo-gcr-1197",
+  "name": "Sidestrand — The tiny teeth in an Ice Age cliff",
+  "subject": "Geology",
+  "text": "Among the fossils from the sediments at Sidestrand are teeth from small mammals, including voles. Their shapes help specialists tell the species apart and compare deposits from different places. The finds also include desmans, relatives of moles that live in and around water.",
+  "lat": 52.91456,
+  "lon": 1.3525,
+  "source": {
+   "kind": "heritage",
+   "title": "Sidestrand geological site account",
+   "url": "https://ukfossils.co.uk/wp-content/uploads/2011/01/sidestrand.pdf#page=2"
+  }
+ },
+ {
+  "id": "geo-gcr-1423",
+  "name": "Puddlebrook Quarry — A river strong enough to roll pebbles",
+  "subject": "Geology",
+  "text": "At Puddlebrook Quarry, pebbles are cemented together in the rock at the base of the Trenchard Formation. A river carried them here around the time the Forest of Dean’s Coal Measures began to accumulate. Farther south the deposits at this level are different. The coarse rock at Puddlebrook puts this spot nearer the source of the river’s load.",
+  "lat": 51.86215,
+  "lon": -2.51547,
+  "source": {
+   "kind": "heritage",
+   "title": "Puddlebrook Quarry geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c5.pdf#page=10"
+  }
  }
 ]
