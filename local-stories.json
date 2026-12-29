@@ -41506,5 +41506,31 @@
    "title": "JNCC geological site account",
    "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c5.pdf#page=19"
   }
+ },
+ {
+  "id": "geo-gcr-778",
+  "name": "Sheppey — The palm fruits that washed into an ancient sea",
+  "subject": "Geology",
+  "text": "In the clay along Sheppey’s north coast, fossil fruits preserve a clue to a much warmer Kent. They came from a relative of today’s nipa palm, which grows along tropical tidal rivers. Fruits and seeds from coastal vegetation drifted into the sea and settled in the mud. Geologists have found hundreds of plant species in that mud, and the chunky palm fruits are among the most distinctive.",
+  "lat": 51.42947,
+  "lon": 0.81093,
+  "source": {
+   "kind": "heritage",
+   "title": "Sheppey geological site account",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c8.pdf#page=9"
+  }
+ },
+ {
+  "id": "geo-gcr-1929",
+  "name": "Speeton — The estuary beneath the ice",
+  "subject": "Geology",
+  "text": "Partway up New Closes Cliff, a band of sediment holds shells from an old estuary. The shells record a milder interval, when the sea reached this part of Filey Bay. Above them lies debris left by a later ice sheet. The two layers tell the story of a coast that went from tidal waters to being buried under ice.",
+  "lat": 54.16563,
+  "lon": -0.24389,
+  "source": {
+   "kind": "heritage",
+   "title": "Speeton geological site account",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Jurassic%2C_Cretaceous_and_Quaternary_rocks_of_Filey_Bay_and_Speeton_-_an_excursion"
+  }
  }
 ]
