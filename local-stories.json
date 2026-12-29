@@ -41434,5 +41434,25 @@
    "title": "JNCC geological site account",
    "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c9.pdf#page=17"
   }
+ },
+ {
+  "id": "geo-gcr-1448",
+  "name": "Lindisfarne — Bubbles in a hidden arm of the Whin Sill",
+  "subject": "Geology",
+  "text": "Along Lindisfarne’s south shore, an offshoot of the Whin Sill cuts through sandstone. The magma baked the sandstone beside it. Near the top of the dark rock, little cavities mark where gas bubbles were trapped as the magma cooled. You can read two effects of the same intrusion just metres apart.",
+  "lat": 55.668177,
+  "lon": -1.789332,
+  "source": {
+   "kind": "heritage",
+   "title": "British Geological Survey — Holy Island",
+   "url": "https://www.bgs.ac.uk/discovering-geology/maps-and-resources/office-geology/the-farne-islands-and-holy-island-northumberland/"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Warwickshire Geological Conservation Group — Lindisfarne south shore",
+    "url": "https://www.wgcg.co.uk/wp-content/uploads/2026/05/WGCG-Newsletter-51-Spring-2026.pdf#page=38"
+   }
+  ]
  }
 ]
