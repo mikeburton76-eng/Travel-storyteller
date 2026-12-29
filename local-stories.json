@@ -41584,5 +41584,57 @@
    "title": "Calanais geological site account",
    "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/human-habitation/callanish-stones/"
   }
+ },
+ {
+  "id": "geo-gcr-2339",
+  "name": "Calshot Cliffs — A river channel written in gravel",
+  "subject": "Geology",
+  "text": "Look at where the gravel meets the sand in Calshot Cliffs. In places the boundary dips into hollows. These are cuts made by flowing water, later filled with sand and stones. They preserve part of the course of an Ice Age river above the shore of the modern Solent.",
+  "lat": 50.80034,
+  "lon": -1.33018,
+  "source": {
+   "kind": "heritage",
+   "title": "Calshot Cliffs geological site account",
+   "url": "https://eprints.soton.ac.uk/496867/1/1-s2.0-S0016787824000646-main.pdf#page=14"
+  }
+ },
+ {
+  "id": "geo-gcr-1530",
+  "name": "Fremington Quay — The stones that came from elsewhere",
+  "subject": "Geology",
+  "text": "In the low cliff by the Taw, some pebbles are foreign to the local bedrock. Others bear scratches. Those clues helped geologists ask whether ice carried material to this stretch of north Devon. The deposits vary along the shore, so the position of each stone in the layers matters as much as the stone itself.",
+  "lat": 51.07785,
+  "lon": -4.12698,
+  "source": {
+   "kind": "heritage",
+   "title": "Fremington Quay geological site account",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c7.pdf#page=21"
+  }
+ },
+ {
+  "id": "geo-gcr-1452",
+  "name": "Hunts Bay — A beach with an Ice Age roof",
+  "subject": "Geology",
+  "text": "At Deep Slade, an old beach lies above the modern shore. Above its marine deposits sit layers of debris moved down the slope in freezing conditions. In one cliff, the coast records a time when waves reached the former beach and a later cold spell when frost reshaped the land.",
+  "lat": 51.56087,
+  "lon": -4.07154,
+  "source": {
+   "kind": "heritage",
+   "title": "Hunts Bay geological site account",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c3.pdf#page=8"
+  }
+ },
+ {
+  "id": "geo-gcr-273",
+  "name": "Mynydd Penarfynydd — The layers inside a sheet of magma",
+  "subject": "Geology",
+  "text": "At Mynydd Penarfynydd, molten rock forced its way between older rocks and cooled underground. The exposed sheet has layers rich in different minerals. Those layers give geologists a way to trace how crystals formed and accumulated inside the magma as it cooled.",
+  "lat": 52.80101,
+  "lon": -4.65074,
+  "source": {
+   "kind": "heritage",
+   "title": "Mynydd Penarfynydd geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-273.pdf#page=1"
+  }
  }
 ]
