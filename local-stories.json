@@ -41408,5 +41408,31 @@
    "title": "JNCC — Gribun geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1936.pdf#page=2"
   }
+ },
+ {
+  "id": "geo-gcr-1725",
+  "name": "Hope’s Nose — Gold that grew like branches",
+  "subject": "Geology",
+  "text": "At Hope’s Nose near Torquay, some native gold grew in shapes that look like tiny branches. The gold occurs in veins of pale calcite. Minerals deposited inside cracks as fluids moved through the rock. The delicate shapes record gold growing in place inside a vein.",
+  "lat": 50.46324,
+  "lon": -3.48142,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC geological site account",
+   "url": "https://data.jncc.gov.uk/data/b007d9e3-a803-4464-bc61-85f4a1d5dd3f/gcr-v36-mineralization-england-wales-c7.pdf#page=94"
+  }
+ },
+ {
+  "id": "geo-gcr-1342",
+  "name": "Hordle Cliff — Turtles in the crocodile beds",
+  "subject": "Geology",
+  "text": "Long before the cliffs at Hordle faced the sea, their sediments buried turtles and crocodilians. Nineteenth-century collectors including the Marchioness of Hastings recovered remains of both. Some of the turtles were soft-shelled, adding another clue to the animals that lived around these Eocene waters.",
+  "lat": 50.73201,
+  "lon": -1.64076,
+  "source": {
+   "kind": "heritage",
+   "title": "JNCC geological site account",
+   "url": "https://data.jncc.gov.uk/data/574eac76-683c-47c6-a1de-b22439031f4c/gcr-v10-fossil-reptiles-of-great-britain-c9.pdf#page=17"
+  }
  }
 ]
