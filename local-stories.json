@@ -42221,5 +42221,31 @@
    "title": "Clashach to Covesea geological site account",
    "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/361/sssi-citation.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-900",
+  "name": "Dry Sandford Pit — A Jurassic beach inland from Oxford",
+  "subject": "Geology",
+  "text": "The sandy quarry faces at Dry Sandford contain shells and sloping layers. Those slopes formed as currents shifted sand, and the shells help show where it happened. Geologists interpret these beds as a Jurassic beach. The old quarry has exposed a shoreline in a place we now think of as inland.",
+  "lat": 51.69322,
+  "lon": -1.32577,
+  "source": {
+   "kind": "heritage",
+   "title": "Dry Sandford Pit geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-900.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1310",
+  "name": "Faraid Head — A piece of a Highland thrust left behind",
+  "subject": "Geology",
+  "text": "At Faraid Head, layers in the rock were stretched and flattened when a great sheet of rock moved through the Highlands. Later, faults dropped this piece of the sheet relative to the land around it. Erosion left an isolated remnant, so a headland near Durness preserves a clue to rocks that once stretched much farther.",
+  "lat": 58.58501,
+  "lon": -4.7669,
+  "source": {
+   "kind": "heritage",
+   "title": "Faraid Head geological site account",
+   "url": "https://earthwise.bgs.ac.uk/index.php/Balnakeil_Bay_and_Faraid_Head%2C_North-west_Highlands_-_an_excursion"
+  }
  }
 ]
