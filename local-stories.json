@@ -42000,5 +42000,70 @@
    "title": "Porth Ceiriad geological site account",
    "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c7.pdf#page=25"
   }
+ },
+ {
+  "id": "geo-gcr-1253",
+  "name": "Hordle Cliff — A browser the size of a tapir",
+  "subject": "Geology",
+  "text": "Hordle Cliff has yielded the remains of an animal called Palaeotherium. The largest species was about the size of a modern tapir. It was a browsing mammal, feeding on plants in the landscape that surrounded these late Eocene waters. Its fossils tell a different part of the story from the turtles and crocodilians found in the same cliffs.",
+  "lat": 50.73157,
+  "lon": -1.64288,
+  "source": {
+   "kind": "heritage",
+   "title": "Hordle Cliff geological site account",
+   "url": "https://data.jncc.gov.uk/data/a110a681-fb60-4cc1-ad7d-87cd7878ae4f/gcr-v32-mesozoic-tertiary-mammals-birds-c3.pdf#page=36"
+  }
+ },
+ {
+  "id": "geo-gcr-1294",
+  "name": "Pen-y-ghent Gill — Corals in a Dales stream",
+  "subject": "Geology",
+  "text": "Where two streams meet in Pen-y-ghent Gill, thick beds of limestone contain fossil corals. Some of the coral skeletons have been replaced by silica. The stream cuts through a record of a much older body of water, the Carboniferous sea that once covered this part of the Dales.",
+  "lat": 54.1589,
+  "lon": -2.22661,
+  "source": {
+   "kind": "heritage",
+   "title": "Pen-y-ghent Gill geological site account",
+   "url": "https://data.jncc.gov.uk/data/7e7342cf-658e-4141-a8a5-5d9df13e9951/gcr-v29-british-lower-carboniferous-stratigraphy-c5.pdf#page=50"
+  }
+ },
+ {
+  "id": "geo-gcr-1872",
+  "name": "Porthleven — A giant boulder far from home",
+  "subject": "Geology",
+  "text": "Below Tregear Point sits the Giant’s Rock, a boulder of garnet-bearing gneiss among quite different local rocks. Its journey is uncertain. Ice is one explanation for how a boulder of this size could have reached the coast. The puzzle starts with the contrast between the stray rock and the platform it rests on.",
+  "lat": 50.08388,
+  "lon": -5.32324,
+  "source": {
+   "kind": "heritage",
+   "title": "Porthleven geological site account",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c6.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-2383",
+  "name": "Red Cliff — Iron-rich grains in Jurassic sand",
+  "subject": "Geology",
+  "text": "At Red Cliff in Cayton Bay, reddish sandstone contains tiny rounded grains rich in iron minerals. They sit among ordinary sand grains, and the same rock also contains marine shells and occasional ammonites. Together they give geologists clues to the material settling on this Jurassic seabed.",
+  "lat": 54.2404,
+  "lon": -0.35044,
+  "source": {
+   "kind": "heritage",
+   "title": "Red Cliff geological site account",
+   "url": "https://nora.nerc.ac.uk/id/eprint/17079/1/RR11006.pdf#page=125"
+  }
+ },
+ {
+  "id": "geo-gcr-2907",
+  "name": "Sheppey — Sharks and bony fish in the London Clay",
+  "subject": "Geology",
+  "text": "The clay along Sheppey’s north shore has yielded fossils from sharks, rays and many kinds of bony fish. These animals fed in different ways. Together their remains show how varied the marine food web was in the Eocene sea that once covered this part of Kent.",
+  "lat": 51.42947,
+  "lon": 0.81093,
+  "source": {
+   "kind": "heritage",
+   "title": "Sheppey geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2907.pdf#page=1"
+  }
  }
 ]
