@@ -42065,5 +42065,44 @@
    "title": "Sheppey geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2907.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-2804",
+  "name": "Slot Burn — An early relative of the sea scorpions",
+  "subject": "Geology",
+  "text": "Fossils at Slot Burn include an early species of Eurypterus, one of the animals often called sea scorpions. It had a jointed body and belonged to the same broad group as spiders and horseshoe crabs. The find gives this small Ayrshire stream a place in the history of animals without backbones.",
+  "lat": 55.56467,
+  "lon": -4.09309,
+  "source": {
+   "kind": "heritage",
+   "title": "Slot Burn geological site account",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c2.pdf#page=21"
+  }
+ },
+ {
+  "id": "geo-gcr-2770",
+  "name": "Spring Cove — The fragments caught in a lava flow",
+  "subject": "Geology",
+  "text": "At Spring Cove, chunks of limestone are caught in dark volcanic rock. Hot lava met carbonate sediment on the sea floor, picking up fragments and altering them as it flowed. The pieces still stand out in the basalt, preserving a record of what happened where the lava met the seabed.",
+  "lat": 51.35735,
+  "lon": -2.99377,
+  "source": {
+   "kind": "heritage",
+   "title": "Spring Cove geological site account",
+   "url": "https://data.jncc.gov.uk/data/292bacf2-c9f3-474c-aa69-4ff9cdf805ae/gcr-v27-carboniferous-permian-igneous-c7.pdf#page=33"
+  }
+ },
+ {
+  "id": "geo-gcr-827",
+  "name": "Staffin — A Jurassic timeline in ammonite shells",
+  "subject": "Geology",
+  "text": "The shore at Staffin preserves an unusually complete set of Jurassic beds. Different ammonites appeared and disappeared as those sediments accumulated. By finding their shells in order, geologists can divide this stretch of the Jurassic into shorter intervals and compare the rocks with sections elsewhere.",
+  "lat": 57.66374,
+  "lon": -6.24709,
+  "source": {
+   "kind": "heritage",
+   "title": "Staffin geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-827.pdf#page=1"
+  }
  }
 ]
