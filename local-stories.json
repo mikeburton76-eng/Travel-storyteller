@@ -42533,5 +42533,44 @@
    "title": "Stonehenge geological site account",
    "url": "https://www.english-heritage.org.uk/about/search-news/research-reveals-origin-of-stonehenge-stones/"
   }
+ },
+ {
+  "id": "geo-durham-frosterley-marble",
+  "name": "Durham Cathedral — Fossil corals in the columns",
+  "subject": "Geology",
+  "text": "Some of the dark stone in the columns at Durham Cathedral’s crossing is called Frosterley Marble. It is actually limestone. When polished, it reveals pale fossil corals that lived in a Carboniferous sea. The contrast that made the stone attractive to builders comes from animals that lived hundreds of millions of years earlier.",
+  "lat": 54.77326,
+  "lon": -1.57653,
+  "source": {
+   "kind": "heritage",
+   "title": "Durham Cathedral geological site account",
+   "url": "https://www.durhamcathedral.co.uk/articles/work-begins-on-cleaning-and-restoring-the-gilbert-scott-screen"
+  }
+ },
+ {
+  "id": "geo-geevor-victory-shaft",
+  "name": "Geevor — The shaft that brought up ore from under the Atlantic",
+  "subject": "Geology",
+  "text": "The headframe at Geevor stands above Victory Shaft. Ore from workings beneath the Atlantic was carried along an underground conveyor to the shaft. From there it travelled to the surface in skips. The frame is the visible end of a journey that began in mineral veins well beyond the coast.",
+  "lat": 50.15205,
+  "lon": -5.67564,
+  "source": {
+   "kind": "heritage",
+   "title": "Geevor geological site account",
+   "url": "https://geevor.com/whats-here/victory-shaft/"
+  }
+ },
+ {
+  "id": "geo-skara-brae-flagstone",
+  "name": "Skara Brae — Stone that could be laid like boards",
+  "subject": "Geology",
+  "text": "At Skara Brae, flat slabs line the passages and make up parts of the houses. This sandstone splits along its bedding into broad plates. That made it a useful building material in Neolithic Orkney. The settlement’s walls show how a property of the local rock shaped the way people built.",
+  "lat": 59.04834,
+  "lon": -3.34214,
+  "source": {
+   "kind": "heritage",
+   "title": "Skara Brae geological site account",
+   "url": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/703982e8-be07-4f7a-9265-b11e0121c461#page=63"
+  }
  }
 ]
