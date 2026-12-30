@@ -42338,5 +42338,44 @@
    "title": "Marble Cliff geological site account",
    "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=MCLB"
   }
+ },
+ {
+  "id": "geo-gcr-1418",
+  "name": "Nolton Haven — Coal seams that ran beneath the sea",
+  "subject": "Geology",
+  "text": "At Nolton Haven, dark seams of coal are visible in places among the coastal rocks. The coal began as plant material long before the present coast took shape. Local mines followed the seams out beneath the sea, and the haven became a port for the same coal you can see traces of in the rocks.",
+  "lat": 51.81329,
+  "lon": -5.10456,
+  "source": {
+   "kind": "heritage",
+   "title": "Nolton Haven geological site account",
+   "url": "https://www.visitpembrokeshire.com/explore-pembrokeshire/towns-and-villages/nolton-and-nolton-haven"
+  }
+ },
+ {
+  "id": "geo-gcr-1572",
+  "name": "Petershill — A strip of sea between volcanic rocks",
+  "subject": "Geology",
+  "text": "At Petershill, a band of limestone rich in fossils lies among rocks from a largely volcanic landscape. The limestone formed while the sea covered this spot. Its fossils preserve life in the water between episodes when volcanic material built up around it.",
+  "lat": 55.90786,
+  "lon": -3.62519,
+  "source": {
+   "kind": "heritage",
+   "title": "Petershill geological site account",
+   "url": "https://www.westlothian.gov.uk/article/41312/26-Petershill-Quarries-north-east-Bathgate"
+  }
+ },
+ {
+  "id": "geo-gcr-2510",
+  "name": "St Abb’s Head — The lavas above an older landscape",
+  "subject": "Geology",
+  "text": "The coastal section between Pettico Wick and St Abb’s Harbour preserves part of an ancient lava field. The volcanic rocks rest on an uneven surface cut into older, tightly folded rocks. This coast gives a glimpse of the ground that was already here when the eruptions began.",
+  "lat": 55.91401,
+  "lon": -2.14716,
+  "source": {
+   "kind": "heritage",
+   "title": "St Abb’s Head geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2510.pdf#page=1"
+  }
  }
 ]
