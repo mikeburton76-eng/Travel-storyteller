@@ -42143,5 +42143,44 @@
    "title": "Bacon Hole geological site account",
    "url": "https://www.gowerbonecaves.org.uk/gazetteer/cave-records/bacon-hole-pennard"
   }
+ },
+ {
+  "id": "geo-gcr-1587",
+  "name": "Barton Cliff — Seeds caught behind a log",
+  "subject": "Geology",
+  "text": "At Barton Cliff, a loose pocket of sediment once trapped against a log held fossil shells and plant remains. The seeds include relatives of water lilies and sedges, clues to freshwater vegetation near an Eocene sea. The log helped gather a little sample of the landscape in one place.",
+  "lat": 50.73715,
+  "lon": -1.70803,
+  "source": {
+   "kind": "heritage",
+   "title": "Barton Cliff geological site account",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee917e/gcr-v22-mesozoic-tertiary-palaeobotany-c9.pdf#page=10"
+  }
+ },
+ {
+  "id": "geo-gcr-2149",
+  "name": "Bearreraig River — Forest scraps far out to sea",
+  "subject": "Geology",
+  "text": "The Jurassic sandstone at Bearreraig contains bits of conifer shoots and cones. These plants grew on land, but their fragments came to rest on a sea floor tens of kilometres from shore. Tides moved sand across that floor, and some of the drifting plant debris survived long enough to be buried.",
+  "lat": 57.49451,
+  "lon": -6.14388,
+  "source": {
+   "kind": "heritage",
+   "title": "Bearreraig River geological site account",
+   "url": "https://data.jncc.gov.uk/data/d249bbc2-220e-4e39-afa6-1019ee91917e/gcr-v22-mesozoic-tertiary-palaeobotany-c5.pdf#page=16"
+  }
+ },
+ {
+  "id": "geo-gcr-145",
+  "name": "Blue Anchor — The cliffs that repeat themselves",
+  "subject": "Geology",
+  "text": "Along this Somerset coast, bands of limestone and mudstone record an early Jurassic sea. Faults break the cliffs into blocks and repeat some of those layers. Geologists can recognise distinctive beds on either side of a break and use them to work out which blocks contain the same piece of the sequence.",
+  "lat": 51.18342,
+  "lon": -3.38492,
+  "source": {
+   "kind": "heritage",
+   "title": "Blue Anchor geological site account",
+   "url": "https://data.jncc.gov.uk/data/cab38052-3314-4b62-80f7-5cc15b020617/gcr-v30-british-lower-jurassic-c2.pdf#page=33"
+  }
  }
 ]
