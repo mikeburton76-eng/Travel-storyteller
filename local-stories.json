@@ -42104,5 +42104,44 @@
    "title": "Staffin geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-827.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-1166",
+  "name": "Stutton Ness — Lions by an ancient Suffolk river",
+  "subject": "Geology",
+  "text": "Bones from the low cliffs near Stutton Ness include remains of lions. They were buried in deposits left by an earlier version of the River Stour, during a warmer interval of the Ice Age. The river has changed since then, but the sediments on its shore still hold traces of animals that once lived in its valley.",
+  "lat": 51.95601,
+  "lon": 1.11596,
+  "source": {
+   "kind": "heritage",
+   "title": "Stutton Ness geological site account",
+   "url": "https://geosuffolk.co.uk/images/GeologySites/Stutton.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1595",
+  "name": "Whitecliff Bay — Small algae that help date a rock layer",
+  "subject": "Geology",
+  "text": "Whitecliff Bay has yielded tiny fossils from a group of algae called stoneworts. Different kinds lived at different times. Their remains help geologists recognise beds of similar age, even if the rocks look quite different. Some of the smallest fossils in the bay are among its most useful time markers.",
+  "lat": 50.66838,
+  "lon": -1.09858,
+  "source": {
+   "kind": "heritage",
+   "title": "Whitecliff Bay geological site account",
+   "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c5.pdf#page=19"
+  }
+ },
+ {
+  "id": "geo-gcr-1193",
+  "name": "Bacon Hole — Elephants on the Gower",
+  "subject": "Geology",
+  "text": "Sediment at Bacon Hole has yielded remains of straight-tusked elephants, as well as other mammals. The bones were buried long before the present coast took shape. Different layers in the cave record changes in the animals around it, making this opening in the cliff a record of past climates.",
+  "lat": 51.56167,
+  "lon": -4.07735,
+  "source": {
+   "kind": "heritage",
+   "title": "Bacon Hole geological site account",
+   "url": "https://www.gowerbonecaves.org.uk/gazetteer/cave-records/bacon-hole-pennard"
+  }
  }
 ]
