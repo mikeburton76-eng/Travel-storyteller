@@ -42429,5 +42429,57 @@
    "title": "Side Pike geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2608.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-2045",
+  "name": "Solent Cliffs West — The terraces of a vanished river",
+  "subject": "Geology",
+  "text": "The cliffs near Barton-on-Sea expose gravel left by an ancient river. Patches at different heights preserve former valley floors. As the river cut down, it left some of its earlier gravel stranded above the new channel. Today, waves cut across the old deposits and reveal that staircase in section.",
+  "lat": 50.73627,
+  "lon": -1.71795,
+  "source": {
+   "kind": "heritage",
+   "title": "Solent Cliffs West geological site account",
+   "url": "https://eprints.soton.ac.uk/496867/2/GCR_RTM_final_2024_AAM.pdf#page=17"
+  }
+ },
+ {
+  "id": "geo-gcr-294",
+  "name": "Sour Milk Gill — An eruption beside a volcanic lake",
+  "subject": "Geology",
+  "text": "At Sour Milk Gill in Borrowdale, layers of volcanic ash record a huge eruption. Magma met water near the vent, helping drive explosive activity. Ash fell over much of what is now the western Lake District. The beds in this gill preserve part of that eruption beside the old volcanic lake.",
+  "lat": 54.49933,
+  "lon": -3.18274,
+  "source": {
+   "kind": "heritage",
+   "title": "Sour Milk Gill geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-294.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2123",
+  "name": "Sully Island — Pebbles on a Triassic shore",
+  "subject": "Geology",
+  "text": "In the sea cliffs of Sully Island, beds laid down on a Triassic shore rest on much older limestone. Pebbles in the younger deposits record water working along the edge of that older rock. The two sets of beds meet at a surface worn away before the younger sediment settled.",
+  "lat": 51.3959,
+  "lon": -3.19871,
+  "source": {
+   "kind": "heritage",
+   "title": "Sully Island geological site account",
+   "url": "https://data.jncc.gov.uk/data/64d9db3f-284d-4a36-b67d-b91899fbb82c/gcr-v24-permian-triassic-red-beds-c3.pdf#page=98"
+  }
+ },
+ {
+  "id": "geo-gcr-1308",
+  "name": "Traligill Burn — A fault exposed by a river",
+  "subject": "Geology",
+  "text": "In the Traligill, the burn has worn away enough rock to expose the surface of a thrust. One mass of rock was pushed over another along that surface during mountain building. Faults like this are often traced from clues on either side. Here, erosion reveals the surface along which the rocks moved.",
+  "lat": 58.14566,
+  "lon": -4.9443,
+  "source": {
+   "kind": "heritage",
+   "title": "Traligill Burn geological site account",
+   "url": "https://webapps.bgs.ac.uk/Memoirs/docs/GCR34_TraligillBurn.html"
+  }
  }
 ]
