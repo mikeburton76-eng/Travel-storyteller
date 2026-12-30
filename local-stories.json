@@ -42572,5 +42572,44 @@
    "title": "Skara Brae geological site account",
    "url": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/703982e8-be07-4f7a-9265-b11e0121c461#page=63"
   }
+ },
+ {
+  "id": "geo-ironbridge-gorge",
+  "name": "Ironbridge Gorge — How the gorge gave ironmakers a head start",
+  "subject": "Geology",
+  "text": "The River Severn runs through a deep cut at Ironbridge. Water cutting the gorge exposed coal, limestone and iron ore in the same area. Later, ironmakers could draw on all three nearby. The bridge over the river is one result of an industry that grew where those raw materials were close together.",
+  "lat": 52.62727,
+  "lon": -2.48556,
+  "source": {
+   "kind": "heritage",
+   "title": "Ironbridge Gorge geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/industrial-and-economic-importance/ironbridge-gorge/"
+  }
+ },
+ {
+  "id": "geo-muidhe-folds",
+  "name": "The Muidhe — Rocks that folded and pulled apart",
+  "subject": "Geology",
+  "text": "The slabs at the Muidhe near Glenfinnan preserve both bends and gaps in their layers. Under stress, some bands folded while others stretched and parted into separate pieces. You can see both kinds of change on the same surface, in rocks that were reshaped long before glaciers scraped the slabs smooth.",
+  "lat": 56.8744,
+  "lon": -5.51662,
+  "source": {
+   "kind": "heritage",
+   "title": "The Muidhe geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/folding-and-faulting/the-muidhe/"
+  }
+ },
+ {
+  "id": "geo-gcr-658",
+  "name": "Atherfield — Lobsters in the first beds of a returning sea",
+  "subject": "Geology",
+  "text": "The cliffs near Atherfield expose early Cretaceous rocks with layers named for the fossils they contain. The Lobster Beds preserve crustaceans from the time the sea spread over what is now the Isle of Wight. Following the fossil beds helps geologists trace that change through the cliffs.",
+  "lat": 50.61078,
+  "lon": -1.36397,
+  "source": {
+   "kind": "heritage",
+   "title": "Atherfield geological site account",
+   "url": "https://cretaceous.ru/files/pub/cretaceous_england_1978.pdf#page=43"
+  }
  }
 ]
