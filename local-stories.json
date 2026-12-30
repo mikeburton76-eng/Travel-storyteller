@@ -42299,5 +42299,44 @@
    "title": "Hayes Point geological site account",
    "url": "https://naturalresources.wales/media/644948/SSSI_0510_Citation_EN0016488.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-2853",
+  "name": "Kingswood End — A Carboniferous flora in charcoal",
+  "subject": "Geology",
+  "text": "The fossil plants at Kingswood End include stems, fronds and pollen organs preserved as charcoal. Charring can leave plant fragments recognisable long after unburnt material would have decayed. The different parts give geologists clues to the plants growing in this part of Fife early in the Carboniferous.",
+  "lat": 56.06458,
+  "lon": -3.20131,
+  "source": {
+   "kind": "heritage",
+   "title": "Kingswood End geological site account",
+   "url": "https://www.sciencedirect.com/science/article/pii/0034666786900576"
+  }
+ },
+ {
+  "id": "geo-gcr-2899",
+  "name": "Kirtlington Quarry — A freshwater pocket in marine rock",
+  "subject": "Geology",
+  "text": "Most of the rocks in this part of Kirtlington Quarry were laid down in a Jurassic sea. But one fossil assemblage contains animals that lived in fresh water, including amphibians. The small remains are a reminder that a single bed can preserve a very different environment from the rocks around it.",
+  "lat": 51.87549,
+  "lon": -1.28383,
+  "source": {
+   "kind": "heritage",
+   "title": "Kirtlington Quarry geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2899.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-479",
+  "name": "Marble Cliff — Beds left by underwater flows",
+  "subject": "Geology",
+  "text": "At Marble Cliff near Trevone, limestone beds alternate with dark mudstone. The mud settled quietly, while underwater flows brought in pulses of carbonate sediment. The contrast between the beds records bursts of movement on a Devonian seabed.",
+  "lat": 50.5483,
+  "lon": -4.97971,
+  "source": {
+   "kind": "heritage",
+   "title": "Marble Cliff geological site account",
+   "url": "https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=MCLB"
+  }
  }
 ]
