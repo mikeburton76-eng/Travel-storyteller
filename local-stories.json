@@ -42377,5 +42377,57 @@
    "title": "St Abb’s Head geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2510.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-gcr-2276",
+  "name": "Porth Seal — An old beach beneath slope debris",
+  "subject": "Geology",
+  "text": "In a gully at Porth Seal, rounded beach cobbles lie beneath debris made from local granite. Waves rounded the cobbles. The overlying material moved down the slope in cold conditions. The layers show how the same patch of St Martin’s changed from a shore into ground covered by debris from the land above.",
+  "lat": 49.96979,
+  "lon": -6.29966,
+  "source": {
+   "kind": "heritage",
+   "title": "Porth Seal geological site account",
+   "url": "https://data.jncc.gov.uk/data/965f9190-c00b-4a6b-aa9f-8e3855492404/gcr-v14-quaternary-of-south-west-england-c8.pdf#page=18"
+  }
+ },
+ {
+  "id": "geo-gcr-2584",
+  "name": "Blagill — A river cuts into its old channels",
+  "subject": "Geology",
+  "text": "At Blagill, the River Nent once spread into several channels divided by gravel bars. The river now cuts down through those old deposits. The abandoned channels are still visible beside it, preserving a plan of the river from a time when it took up more of the valley floor.",
+  "lat": 54.8145,
+  "lon": -2.39987,
+  "source": {
+   "kind": "heritage",
+   "title": "Blagill geological site account",
+   "url": "https://data.jncc.gov.uk/data/8f95d26e-19cf-4b84-abd5-6f3e0df36354/gcr-v13-fluvial-geomorphology-of-great-britain-c5.pdf#page=11"
+  }
+ },
+ {
+  "id": "geo-gcr-77",
+  "name": "Rubha Hunish — Magma that changed levels",
+  "subject": "Geology",
+  "text": "At Rubha Hunish, dark igneous rock runs between older sedimentary layers. In places it cuts across those layers to a different level. That change shows how magma found its way through the existing rock before it cooled into the sheets that help shape this end of Skye.",
+  "lat": 57.68015,
+  "lon": -6.34638,
+  "source": {
+   "kind": "heritage",
+   "title": "Rubha Hunish geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-77.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2608",
+  "name": "Side Pike — A fragment of a collapsed volcano",
+  "subject": "Geology",
+  "text": "Side Pike is part of a much larger jumble of rock left by the collapse of an ancient volcanic basin. This one fragment is hundreds of metres across. Even a whole hill can be just one block when the floor and sides of a volcano break apart.",
+  "lat": 54.43817,
+  "lon": -3.09155,
+  "source": {
+   "kind": "heritage",
+   "title": "Side Pike geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2608.pdf#page=1"
+  }
  }
 ]
