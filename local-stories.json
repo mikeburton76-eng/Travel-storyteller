@@ -42481,5 +42481,31 @@
    "title": "Traligill Burn geological site account",
    "url": "https://webapps.bgs.ac.uk/Memoirs/docs/GCR34_TraligillBurn.html"
   }
+ },
+ {
+  "id": "geo-gcr-1458",
+  "name": "West Angle Bay — An Ice Age coast in layers",
+  "subject": "Geology",
+  "text": "At the head of West Angle Bay, sands, silts and peat lie in a sequence of Ice Age deposits. Higher up is debris attributed to ice that crossed the Irish Sea. The lower beds preserve signs of a different coastal environment, before the ice reached this part of Pembrokeshire.",
+  "lat": 51.6855,
+  "lon": -5.10738,
+  "source": {
+   "kind": "heritage",
+   "title": "West Angle Bay geological site account",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c4.pdf#page=24"
+  }
+ },
+ {
+  "id": "geo-gcr-197",
+  "name": "Whitecliff — Flint seams that let geologists match cliffs",
+  "subject": "Geology",
+  "text": "At Whitecliff Bay, dark seams of flint stand out against the pale chalk. Their patterns help geologists pick out particular layers and match them with chalk elsewhere. A cliff that looks almost uniformly white from a distance contains a set of guide marks through a long stretch of Cretaceous time.",
+  "lat": 50.66478,
+  "lon": -1.09865,
+  "source": {
+   "kind": "heritage",
+   "title": "Whitecliff geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-197.pdf#page=1"
+  }
  }
 ]
