@@ -41935,5 +41935,70 @@
    "title": "Pegwell Bay geological site account",
    "url": "https://data.jncc.gov.uk/data/94dbee01-ece8-4587-a874-bd697d797388/gcr-v15-british-tertiary-stratigraphy-c3.pdf#page=11"
   }
+ },
+ {
+  "id": "geo-gcr-426",
+  "name": "Hope’s Nose — Corals from a tropical Devonian sea",
+  "subject": "Geology",
+  "text": "The limestone at Hope’s Nose holds fossil corals. They grew when this part of Devon lay south of the equator beneath a shallow tropical sea. Now their skeletons are part of the headland. The stone underfoot records a time when Torbay lay in a very different part of the world.",
+  "lat": 50.46186,
+  "lon": -3.48349,
+  "source": {
+   "kind": "heritage",
+   "title": "Hope’s Nose geological site account",
+   "url": "https://www.exploredevon.info/activities/places/geology/hopes-nose-to-walls-hill/"
+  }
+ },
+ {
+  "id": "geo-gcr-2378",
+  "name": "Linton Quarry — A thin record of a Silurian sea",
+  "subject": "Geology",
+  "text": "At Linton Quarry a surprisingly thin stack of beds records much of the late Silurian. Geologists think this spot may have stood on a local high on the seabed, where less sediment accumulated. The thin layers give away the shape of a sea floor that disappeared hundreds of millions of years ago.",
+  "lat": 51.92887,
+  "lon": -2.47115,
+  "source": {
+   "kind": "heritage",
+   "title": "Linton Quarry geological site account",
+   "url": "https://data.jncc.gov.uk/data/40858749-02b0-4b7b-8fd8-e1fdfc30b643/gcr-v19-british-silurian-stratigraphy-c5.pdf#page=55"
+  }
+ },
+ {
+  "id": "geo-gcr-1008",
+  "name": "Ord Bay — A break where two rocks meet",
+  "subject": "Geology",
+  "text": "North of the river mouth at Ord, pale quartz-rich sandstone meets dolostone along a fault. The two rocks formed as sediments, but the break between them came later. Movement on the Ord Thrust brought them together here. Along the shore, that contact records a change in the rocks and the movement that put them side by side.",
+  "lat": 57.14053,
+  "lon": -5.93877,
+  "source": {
+   "kind": "heritage",
+   "title": "Ord Bay geological site account",
+   "url": "https://earthwise.bgs.ac.uk/index.php/The_areas_around_Ord_and_Tarskavaig,_Skye_-_an_excursion"
+  }
+ },
+ {
+  "id": "geo-gcr-783",
+  "name": "Pegwell Bay — Ice Age dust in the cliffs",
+  "subject": "Geology",
+  "text": "A layer of fine silt in the cliffs at Pegwell Bay was carried here by wind during the Ice Age. This dust, called loess, built up into a deposit several metres thick. Below it, broken chalk records the effects of frost. Together the layers preserve the work of cold and wind on this coast.",
+  "lat": 51.32994,
+  "lon": 1.37769,
+  "source": {
+   "kind": "heritage",
+   "title": "Pegwell Bay geological site account",
+   "url": "https://www.geoconservationkent.org.uk/index.php?Itemid=21&id=43&option=com_content&view=article"
+  }
+ },
+ {
+  "id": "geo-gcr-1472",
+  "name": "Porth Ceiriad — Before and after the glacier",
+  "subject": "Geology",
+  "text": "At Porth Ceiriad, debris carried by a glacier sits between layers that moved downhill in freezing conditions. The lower layer formed before the glacier arrived. The upper one shows that the cold continued after it withdrew. In one bay, the layers preserve what happened before, during and after the ice.",
+  "lat": 52.79528,
+  "lon": -4.50056,
+  "source": {
+   "kind": "heritage",
+   "title": "Porth Ceiriad geological site account",
+   "url": "https://data.jncc.gov.uk/data/3f2aa774-cd4b-4321-8589-ebcd3871f4e3/gcr-v2-quaternary-of-wales-c7.pdf#page=25"
+  }
  }
 ]
