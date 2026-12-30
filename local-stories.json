@@ -42247,5 +42247,57 @@
    "title": "Faraid Head geological site account",
    "url": "https://earthwise.bgs.ac.uk/index.php/Balnakeil_Bay_and_Faraid_Head%2C_North-west_Highlands_-_an_excursion"
   }
+ },
+ {
+  "id": "geo-gcr-1409",
+  "name": "Grainsgill — The edge of the Skiddaw granite",
+  "subject": "Geology",
+  "text": "In the Caldew valley, Grainsgill exposes a small window into the Skiddaw granite. The granite ends against older rocks that had already been strongly deformed. Seeing that boundary lets geologists put the events in order: the older rocks were shaped first, then magma forced its way into them and cooled.",
+  "lat": 54.68483,
+  "lon": -3.04542,
+  "source": {
+   "kind": "heritage",
+   "title": "Grainsgill geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1409.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-2805",
+  "name": "Granton Shore — Shrimp in the Carboniferous shallows",
+  "subject": "Geology",
+  "text": "In a bed on the shore at Granton, fossils preserve several kinds of shrimp-like animals that lived more than 300 million years ago. Their jointed bodies tell a different story from the early fish found here. The bed gives a rare view of small crustaceans that are easily missed in the fossil record.",
+  "lat": 55.98092,
+  "lon": -3.21154,
+  "source": {
+   "kind": "heritage",
+   "title": "Granton Shore geological site account",
+   "url": "https://data.jncc.gov.uk/data/6b9e4254-1fb9-41ef-acc4-caf6180a731c/gcr-v35-fossil-arthropods-c3.pdf#page=25"
+  }
+ },
+ {
+  "id": "geo-gcr-3205",
+  "name": "Great Orme — The green mineral the miners followed",
+  "subject": "Geology",
+  "text": "The copper veins at the Great Orme began when hot fluids moved through cracks in limestone. The fluids left copper minerals in the fractures. Near the surface, weathering changed some of that material into bright green malachite. The colour was a visible clue to where copper could be found.",
+  "lat": 53.3305,
+  "lon": -3.84693,
+  "source": {
+   "kind": "heritage",
+   "title": "Great Orme geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/100-great-geosites/industrial-and-economic-importance/great-orme/"
+  }
+ },
+ {
+  "id": "geo-gcr-2230",
+  "name": "Hayes Point — Where rivers reached a Triassic lake",
+  "subject": "Geology",
+  "text": "Along the coast between Hayes Point and Bendrick Rock, fine sediment lies beside much coarser beds. The fine material settled near the edge of a lake. River currents carried the coarser grains. The contrast records how different parts of the same Triassic landscape left different marks in the rock.",
+  "lat": 51.39636,
+  "lon": -3.24041,
+  "source": {
+   "kind": "heritage",
+   "title": "Hayes Point geological site account",
+   "url": "https://naturalresources.wales/media/644948/SSSI_0510_Citation_EN0016488.pdf#page=1"
+  }
  }
 ]
