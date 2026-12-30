@@ -42182,5 +42182,44 @@
    "title": "Blue Anchor geological site account",
    "url": "https://data.jncc.gov.uk/data/cab38052-3314-4b62-80f7-5cc15b020617/gcr-v30-british-lower-jurassic-c2.pdf#page=33"
   }
+ },
+ {
+  "id": "geo-gcr-456",
+  "name": "Peak Cavern — Where water returns to daylight",
+  "subject": "Geology",
+  "text": "Follow the stream towards the mouth of Peak Cavern and you reach the point where water comes back into the open. Much of it sank into the limestone plateau above Castleton. It travelled through passages enlarged by flowing water before emerging here. The stream links the landscape you can see to the caves beneath it.",
+  "lat": 53.33987,
+  "lon": -1.77821,
+  "source": {
+   "kind": "heritage",
+   "title": "Peak Cavern geological site account",
+   "url": "https://data.jncc.gov.uk/data/c144ac6d-f6d0-44e6-8356-62b6a9d62c96/gcr-v12-karst-and-caves-of-great-britain-c4.pdf#page=11"
+  }
+ },
+ {
+  "id": "geo-gcr-2916",
+  "name": "Cheese Bay — Scales from a giant Carboniferous fish",
+  "subject": "Geology",
+  "text": "At Cheese Bay, most of the fossil fish are much smaller than one remarkable exception. Large scales found just below a layer known as the Shrimp Bed came from Rhizodus, a giant predatory fish. Even without a complete skeleton, the scales show that this stretch of the Carboniferous coast preserves traces of very different animals.",
+  "lat": 56.06053,
+  "lon": -2.81737,
+  "source": {
+   "kind": "heritage",
+   "title": "Cheese Bay geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-2916.pdf#page=1"
+  }
+ },
+ {
+  "id": "geo-gcr-1500",
+  "name": "Clashach to Covesea — Which way did the desert wind blow?",
+  "subject": "Geology",
+  "text": "The sandstone along this Moray coast contains long, sloping lines. Sand built up on dunes and slipped down their sheltered sides, leaving those slopes inside the rock. Many of the preserved layers dip west. That gives geologists a clue that the winds driving the dunes often blew from the east.",
+  "lat": 57.71563,
+  "lon": -3.39987,
+  "source": {
+   "kind": "heritage",
+   "title": "Clashach to Covesea geological site account",
+   "url": "https://www.nature.scot/sites/default/files/site-special-scientific-interest/361/sssi-citation.pdf#page=1"
+  }
  }
 ]
