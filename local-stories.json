@@ -42507,5 +42507,31 @@
    "title": "Whitecliff geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-197.pdf#page=1"
   }
+ },
+ {
+  "id": "geo-geosite-rotunda",
+  "name": "Rotunda Museum — A gallery arranged like the rocks",
+  "subject": "Geology",
+  "text": "William Smith realised that the fossils in a rock layer can help you match it with a layer miles away. Scarborough’s Rotunda put that idea on display. Its fossils were arranged in the order of the beds they came from, so visitors could read a geological sequence inside the museum.",
+  "lat": 54.27881,
+  "lon": -0.3996,
+  "source": {
+   "kind": "heritage",
+   "title": "Rotunda Museum geological site account",
+   "url": "https://scarboroughmuseumsandgalleries.org.uk/object/william-smith-map/"
+  }
+ },
+ {
+  "id": "geo-geosite-stonehenge-sarsens",
+  "name": "Stonehenge — Tracing the giant stones back to their source",
+  "subject": "Geology",
+  "text": "Many of the largest stones at Stonehenge are made of a hard sandstone called sarsen. Researchers matched the chemistry of a sample from one of the great uprights with rock from West Woods on the Marlborough Downs. Most of the other sarsens share a similar chemical signature, suggesting they came from the same area.",
+  "lat": 51.17891,
+  "lon": -1.82685,
+  "source": {
+   "kind": "heritage",
+   "title": "Stonehenge geological site account",
+   "url": "https://www.english-heritage.org.uk/about/search-news/research-reveals-origin-of-stonehenge-stones/"
+  }
  }
 ]
