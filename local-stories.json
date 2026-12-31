@@ -42676,5 +42676,18 @@
    "title": "Sunnyhill Quarry geological site account",
    "url": "https://www.geolsoc.org.uk/science-and-policy/specialist-groups/stratigraphy-commission/proposed-and-ratified-gssps-in-britain/gssp-sunnyhill-quarry/"
   }
+ },
+ {
+  "id": "geo-glodwick-lows-shells",
+  "name": "Glodwick Lows — Shells from water far from the sea",
+  "subject": "Geology",
+  "text": "The old brickworks at Glodwick Lows exposed rocks packed with the shells of bivalves. These animals lived in water away from the open sea, among the lowlands that produced the Coal Measures. In a sandstone higher up, traces interpreted as roots suggest that plants later grew on the ground here. The two layers record a landscape shifting between water and land.",
+  "lat": 53.53442,
+  "lon": -2.08898,
+  "source": {
+   "kind": "heritage",
+   "title": "Glodwick Lows geological site account",
+   "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c10.pdf#page=28"
+  }
  }
 ]
