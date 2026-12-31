@@ -42624,5 +42624,18 @@
    "title": "The Laird’s Pool geological site account",
    "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1224.pdf"
   }
+ },
+ {
+  "id": "geo-gcr-1553",
+  "name": "Joppa Shore — Where the rocks get younger as you walk",
+  "subject": "Geology",
+  "text": "Walk east along Joppa’s rocky shore and you pass from older rocks into younger ones. These layers once lay flat. They formed as rivers, shallow seas and swamp forests took turns occupying this stretch of coast. Later the layers tilted, so your walk crosses a slice through time that would otherwise lie buried beneath your feet.",
+  "lat": 55.94882,
+  "lon": -3.08883,
+  "source": {
+   "kind": "heritage",
+   "title": "Joppa Shore geological site account",
+   "url": "https://edinburghgeolsoc.org/geological-site/joppa-shore/"
+  }
  }
 ]
