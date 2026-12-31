@@ -42611,5 +42611,18 @@
    "title": "Atherfield geological site account",
    "url": "https://cretaceous.ru/files/pub/cretaceous_england_1978.pdf#page=43"
   }
+ },
+ {
+  "id": "geo-gcr-1224",
+  "name": "The Laird’s Pool — A red stripe across the River Inver",
+  "subject": "Geology",
+  "text": "At the Laird’s Pool near Lochinver, a strip of red rock cuts across the River Inver and through the much older grey gneiss. It marks a crack that once filled with magma. As the magma cooled, it left pink feldspar crystals in the red rock. The riverside path brings you close to where the two rocks meet.",
+  "lat": 58.15951,
+  "lon": -5.22601,
+  "source": {
+   "kind": "heritage",
+   "title": "The Laird’s Pool geological site account",
+   "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-1224.pdf"
+  }
  }
 ]
