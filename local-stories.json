@@ -42650,5 +42650,18 @@
    "title": "Mount Wise geological site account",
    "url": "https://www.plymouth.gov.uk/mount-wise-geological-sssi"
   }
+ },
+ {
+  "id": "geo-traeth-mawr-peat",
+  "name": "Traeth Mawr — A climate record under the common",
+  "subject": "Geology",
+  "text": "At Traeth Mawr, wet ground slows the decay of dead plants. Over time their remains build up as peat, trapping pollen from the surrounding landscape. Read the layers from the bottom up and you can follow changes in vegetation since the Ice Age. The wetland on the geotrail holds a record much older than the path across it.",
+  "lat": 51.9267,
+  "lon": -3.48768,
+  "source": {
+   "kind": "heritage",
+   "title": "Traeth Mawr geological site account",
+   "url": "https://www.fforestfawrgeopark.org.uk/enjoying/places-to-go/classic-beacons/mynydd-illtud-and-traeth-mawr/"
+  }
  }
 ]
