@@ -42637,5 +42637,18 @@
    "title": "Joppa Shore geological site account",
    "url": "https://edinburghgeolsoc.org/geological-site/joppa-shore/"
   }
+ },
+ {
+  "id": "geo-mount-wise-shell-bed",
+  "name": "Mount Wise — A shell bed links two Devon coasts",
+  "subject": "Geology",
+  "text": "The limestone at Mount Wise preserves shells from a sea that covered Plymouth in Devonian times. Some belonged to brachiopods, animals that filtered food from the water. Geologists can compare the mix of fossils here with the shells at Lummaton near Torquay. That comparison helps them match layers across two places that are now miles apart.",
+  "lat": 50.36557,
+  "lon": -4.1737,
+  "source": {
+   "kind": "heritage",
+   "title": "Mount Wise geological site account",
+   "url": "https://www.plymouth.gov.uk/mount-wise-geological-sssi"
+  }
  }
 ]
