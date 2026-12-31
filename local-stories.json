@@ -42663,5 +42663,18 @@
    "title": "Traeth Mawr geological site account",
    "url": "https://www.fforestfawrgeopark.org.uk/enjoying/places-to-go/classic-beacons/mynydd-illtud-and-traeth-mawr/"
   }
+ },
+ {
+  "id": "geo-sunnyhill-shale-band",
+  "name": "Sunnyhill Quarry — A thin line that marks a new age",
+  "subject": "Geology",
+  "text": "At Sunnyhill Quarry in Mortimer Forest, two thin seams of shale lie near the top of a limestone bed. The lower seam marks the start of an interval of Silurian time called the Ludfordian. Geologists use this precise spot in a Shropshire quarry to compare rocks of the same age around the world.",
+  "lat": 52.34868,
+  "lon": -2.74279,
+  "source": {
+   "kind": "heritage",
+   "title": "Sunnyhill Quarry geological site account",
+   "url": "https://www.geolsoc.org.uk/science-and-policy/specialist-groups/stratigraphy-commission/proposed-and-ratified-gssps-in-britain/gssp-sunnyhill-quarry/"
+  }
  }
 ]
