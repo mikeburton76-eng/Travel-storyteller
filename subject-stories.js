@@ -37,9 +37,57 @@ const plaques=require('./plaque-stories.json').filter(p=>P.allowed(p.name,p.text
  source:{kind:'heritage',title:'Open Plaques — '+p.name,url:'https://openplaques.org/plaques/'+p.id}
 }));
 const placePhotos=require('./place-photos.json');
+const geologyExamples={
+ "fold": {
+  "id": "File:Folded Strata - geograph.org.uk - 4761432.jpg",
+  "creator": "Bob Harvey",
+  "caption": "Folded strata at West Lulworth",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Folded_Strata_-_geograph.org.uk_-_4761432.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Folded_Strata_-_geograph.org.uk_-_4761432.jpg/330px-Folded_Strata_-_geograph.org.uk_-_4761432.jpg"
+ },
+ "ripple": {
+  "id": "File:Fossil ripple marks in sandstone - geograph.org.uk - 6902167.jpg",
+  "creator": "Gordon Hatton",
+  "caption": "Ancient ripple marks in sandstone at Sandwick",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fossil_ripple_marks_in_sandstone_-_geograph.org.uk_-_6902167.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Fossil_ripple_marks_in_sandstone_-_geograph.org.uk_-_6902167.jpg/250px-Fossil_ripple_marks_in_sandstone_-_geograph.org.uk_-_6902167.jpg"
+ },
+ "ammonite": {
+  "id": "File:Dactylioceras commune.jpg",
+  "creator": "Fred Cherrygarden",
+  "caption": "A fossil ammonite from Whitby",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dactylioceras_commune.jpg",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Dactylioceras_commune.jpg/330px-Dactylioceras_commune.jpg"
+ }
+};
+const geologyTopics=[
+ [/ammonit/i, 'ammonite', 'Ammonite from Whitby'],
+ [/fold|buckl|thrust|tilted|cleavage/i, 'fold', 'Folded rocks at West Lulworth'],
+ [/rippl|river|delta|sandstone|current/i, 'ripple', 'Ancient ripple marks at Sandwick'],
+ [/cave|cavern|karst|stalact/i, 'geo-marble-arch-caves', 'Marble Arch Caves'],
+ [/fluor|crystal|mineral|vein|orebody/i, 'wiki-1046969', 'Blue John veins, Derbyshire'],
+ [/glaci|ice sheet|ice age|moraine|till\\b/i, 'geo-cwm-idwal', 'Glacial scenery at Cwm Idwal'],
+ [/chalk/i, 'geo-the-needles', 'Chalk stacks at the Needles'],
+ [/basalt|lava|volcan|magma|igneous/i, 'wiki-216346', 'Basalt at the Giant’s Causeway'],
+ [/beach|shingle|coast|shore/i, 'geo-chesil-beach', 'Chesil Beach, Dorset'],
+ [/fossil fish|armoured fish|fish fossil/i, 'geo-achanarras', 'Fossil fish from Achanarras'],
+ [/limestone/i, 'geo-malham-cove', 'Limestone at Malham Cove'],
+];
+function geologyPhoto(text){
+ const topic=geologyTopics.find(([pattern])=>pattern.test(text));
+ const [,key,label]=topic||[null,'geo-siccar-point','Rock layers at Siccar Point'];
+ const photo=geologyExamples[key]||placePhotos[key];
+ return {...photo,exampleLabel:'Geology example · '+label};
+}
 const stored=[...require('./local-stories.json'),...plaques].map(row=>({
  ...fields(row.subject),id:row.pageId?'wiki-'+row.pageId:row.id,name:row.name,title:row.name,coord:{lat:row.lat,lon:row.lon},
- image:placePhotos[row.pageId?'wiki-'+row.pageId:row.id]||null,
+ image:placePhotos[row.pageId?'wiki-'+row.pageId:row.id]||(row.subject==='Geology'?geologyPhoto(row.name+' '+row.text):null),
  reason:row.text,background:row.text,supportingSources:row.supportingSources||[],selectionBasis:'source',
  source:row.source||{kind:'wikipedia',title:row.name,url:'https://en.wikipedia.org/?curid='+row.pageId}
 }));
@@ -115,7 +163,7 @@ function fromPage(page){
  if(!hook)return null;
  const detail=hook===first?sentences[1]:hook;
  const reason=detail&&detail.length<=430?[first,detail].join(' '):first;
- return {...fields(subject),id:'wiki-'+page.pageid,name,title:name,reason,background:intro.slice(0,1800),coord:{lat:coord.lat,lon:coord.lon},source:{kind:'wikipedia',title:name,url:'https://en.wikipedia.org/?curid='+page.pageid},selectionBasis:'source'};
+ return {...fields(subject),...(subject==='Geology'?{image:geologyPhoto(name+' '+reason)}:{}),id:'wiki-'+page.pageid,name,title:name,reason,background:intro.slice(0,1800),coord:{lat:coord.lat,lon:coord.lon},source:{kind:'wikipedia',title:name,url:'https://en.wikipedia.org/?curid='+page.pageid},selectionBasis:'source'};
 }
 function mergeStories(items,stories){
  const result=items.slice();

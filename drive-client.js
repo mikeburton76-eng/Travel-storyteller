@@ -143,7 +143,7 @@
    if(/^https:\/\//.test(item.image?.url||'')){
     const image=document.createElement('img');
     image.src=item.image.url;
-    image.alt=item.name;
+    image.alt=item.image.exampleLabel||item.image.caption||item.name;
     image.loading='lazy';
     image.referrerPolicy='no-referrer';
     image.onerror=()=>{image.hidden=true;};
@@ -154,7 +154,7 @@
      credit.href=item.image.sourceUrl;
      credit.target='_blank';
      credit.rel='noopener';
-     credit.textContent=[item.image.creator,item.image.license].filter(Boolean).join(' · ')||'Photo source';
+     credit.textContent=[item.image.exampleLabel,item.image.creator,item.image.license].filter(Boolean).join(' · ')||'Photo source';
      card.append(credit);
     }
    }
