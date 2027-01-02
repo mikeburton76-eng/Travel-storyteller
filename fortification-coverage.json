@@ -19,6 +19,9 @@
     },
     "Period-specific inventories": {
       "cursor": "not started; enumerate coverage of Roman, medieval, post-medieval and modern sites against national sources"
+    },
+    "Cadw properties in care": {
+      "cursor": "North Wales medieval castles: eight linked by Cadw property identifier. Other properties and cross-matching to Coflein remain open."
     }
   },
   "decisions": [
@@ -140,6 +143,62 @@
       "status": "deferred",
       "region": "Derbyshire",
       "reason": "Alleged enclosure near Ball Cross; date and function unconfirmed."
+    },
+    {
+      "sourceId": "Cadw:castell-cricieth",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-cricieth",
+      "region": "Criccieth, Gwynedd",
+      "storyId": "fort-criccieth",
+      "status": "linked"
+    },
+    {
+      "sourceId": "Cadw:castell-dolbadarn",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dolbadarn",
+      "region": "Dolbadarn, Gwynedd",
+      "storyId": "fort-dolbadarn",
+      "status": "linked"
+    },
+    {
+      "sourceId": "Cadw:castell-dolwyddelan",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dolwyddelan",
+      "region": "Dolwyddelan, Conwy",
+      "storyId": "fort-dolwyddelan",
+      "status": "linked"
+    },
+    {
+      "sourceId": "Cadw:castell-ewloe",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-ewloe",
+      "region": "Ewloe, Flintshire",
+      "storyId": "fort-ewloe",
+      "status": "linked"
+    },
+    {
+      "sourceId": "Cadw:flint-castle",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/flint-castle",
+      "region": "Flint, Flintshire",
+      "storyId": "fort-flint",
+      "status": "linked"
+    },
+    {
+      "sourceId": "Cadw:castell-rhuddlan",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-rhuddlan",
+      "region": "Rhuddlan, Denbighshire",
+      "storyId": "fort-rhuddlan",
+      "status": "linked"
+    },
+    {
+      "sourceId": "Cadw:denbigh-castle",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/denbigh-castle",
+      "region": "Denbigh, Denbighshire",
+      "storyId": "fort-denbigh",
+      "status": "linked"
+    },
+    {
+      "sourceId": "Cadw:beaumaris-castle",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/beaumaris-castle",
+      "region": "Beaumaris, Anglesey",
+      "storyId": "fort-beaumaris",
+      "status": "linked"
     }
   ],
   "priorStories": [

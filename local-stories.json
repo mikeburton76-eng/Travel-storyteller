@@ -43534,5 +43534,168 @@
    "title": "Derbyshire Historic Environment Record — Fin Cop Hillfort",
    "url": "https://her.derbyshire.gov.uk/Monument/MDR2043"
   }
+ },
+ {
+  "name": "Criccieth Castle",
+  "id": "fort-criccieth",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Criccieth, Gwynedd",
+  "lat": 52.91613,
+  "lon": -4.23238,
+  "text": "The towers at Criccieth bear the marks of two Welsh princes almost two centuries apart. Llywelyn the Great built the gateway above the beach, with a rounded tower on either side. By 1404 the castle was in English hands. That year Owain Glyndŵr’s men set it alight, and the heat reddened the stone.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Criccieth Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/castell-cricieth"
+  },
+  "searchTerms": [
+   "Castell Cricieth"
+  ],
+  "otherPeriods": [
+   "Late medieval"
+  ]
+ },
+ {
+  "name": "Dolbadarn Castle",
+  "id": "fort-dolbadarn",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Dolbadarn, Gwynedd",
+  "lat": 53.11649,
+  "lon": -4.11419,
+  "text": "At Dolbadarn two kinds of wall tell you where to look. The low enclosure was built from slabs of slate laid without mortar. Above it stands a round tower some fifty feet high. Its design may owe something to the castles of Llywelyn’s rivals. From here his own men could watch the inland route through Llanberis.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Dolbadarn Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/castell-dolbadarn"
+  },
+  "searchTerms": [
+   "Castell Dolbadarn"
+  ]
+ },
+ {
+  "name": "Dolwyddelan Castle",
+  "id": "fort-dolwyddelan",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Dolwyddelan, Conwy",
+  "lat": 53.05286,
+  "lon": -3.90818,
+  "text": "The tower above the Lledr valley changed height when the castle changed hands. Dolwyddelan had guarded a mountain route for the princes of Gwynedd. After Edward the First took it, he had the keep raised and another tower built. Part of the silhouette above the valley belongs to the people who captured the castle.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Dolwyddelan Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/castell-dolwyddelan"
+  },
+  "searchTerms": [
+   "Castell Dolwyddelan"
+  ]
+ },
+ {
+  "name": "Ewloe Castle",
+  "id": "fort-ewloe",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Ewloe, Flintshire",
+  "lat": 53.19993,
+  "lon": -3.0668,
+  "text": "You could pass through the woods at Ewloe without ever seeing a castle on the skyline. The princes built this one in a hollow. Its towers give a clue to its history. The one shaped like a letter D probably came first. The round western tower may have followed almost sixty years later.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Ewloe Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/castell-ewloe"
+  },
+  "searchTerms": [
+   "Castell Ewloe"
+  ]
+ },
+ {
+  "name": "Flint Castle",
+  "id": "fort-flint",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Flint, Flintshire",
+  "lat": 53.25177,
+  "lon": -3.12982,
+  "text": "At Flint, reaching the courtyard still left you a bridge to cross. The great round tower at the south-east corner stood apart across its own ditch, which the tide probably filled from the Dee. Someone standing at the tower door could look across water at the rest of their own castle.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Flint Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/flint-castle"
+  },
+  "searchTerms": [
+   "Flint Castle"
+  ]
+ },
+ {
+  "name": "Rhuddlan Castle",
+  "id": "fort-rhuddlan",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Rhuddlan, Denbighshire",
+  "lat": 53.28916,
+  "lon": -3.46462,
+  "text": "Rhuddlan is several miles inland, yet Edward the First wanted ships to supply his new castle. His builders altered the course of the River Clwyd to bring them up to it. The works began in 1277. Look beyond the walls today and you can still trace another part of the project in the town’s grid of streets.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Rhuddlan Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/castell-rhuddlan"
+  },
+  "searchTerms": [
+   "Castell Rhuddlan"
+  ]
+ },
+ {
+  "name": "Denbigh Castle",
+  "id": "fort-denbigh",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Denbigh, Denbighshire",
+  "lat": 53.18057,
+  "lon": -3.42065,
+  "text": "Denbigh Castle changed shape halfway through construction. Henry de Lacy had started building over the Welsh prince Dafydd’s residence when an uprising interrupted the work. The unfinished castle was captured. When the builders returned they worked to a different plan. The great entrance with its three towers belongs to the castle they reconsidered.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Denbigh Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/denbigh-castle"
+  },
+  "searchTerms": [
+   "Denbigh Castle"
+  ]
+ },
+ {
+  "name": "Beaumaris Castle",
+  "id": "fort-beaumaris",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Beaumaris, Anglesey",
+  "lat": 53.26446,
+  "lon": -4.08959,
+  "text": "At Beaumaris on Anglesey, the low skyline is part of the story. Edward the First’s builders laid out one ring of walls inside another beside the water. The plan was ambitious, but the stonework never reached its intended height. What looks from a distance like a castle worn down by time was also a building left unfinished.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Beaumaris Castle",
+   "url": "https://cadw.gov.wales/visit/places-to-visit/beaumaris-castle"
+  },
+  "searchTerms": [
+   "Beaumaris Castle"
+  ]
  }
 ]
