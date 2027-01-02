@@ -231,10 +231,17 @@
  {
   "name": "Doune Castle",
   "subject": "Filming locations",
-  "text": "Doune Castle played Castle Leoch, home of Clan MacKenzie, in Outlander. The same Scottish castle also appeared in Monty Python and the Holy Grail.",
+  "text": "At Doune, the gateway had a second job. Inside the gatehouse was the lord’s hall, with a double fireplace and a gallery for musicians. Picture arriving at this fourteenth-century castle while a meal was under way overhead. Centuries later, that same Scottish stronghold found another role on screen as Castle Leoch in Outlander.",
   "lat": 56.185158,
   "lon": -4.050253,
-  "pageId": 1011843
+  "pageId": 1011843,
+  "collection": "Forgotten castles and fortifications",
+  "period": "Late medieval",
+  "source": {
+   "kind": "heritage",
+   "title": "Your Stirling — Doune Castle",
+   "url": "https://www.yourstirling.com/experience/doune-castle/"
+  }
  },
  {
   "name": "Glenfinnan Viaduct",
@@ -343,10 +350,17 @@
  {
   "name": "Castell Henllys",
   "subject": "Iron Age archaeology",
-  "text": "The Iron Age hillfort at Castell Henllys has reconstructed roundhouses. Archaeologists used evidence from excavations to place them on the footprints of earlier buildings.",
+  "text": "How do you put a house back in the right place after two thousand years? At Castell Henllys, archaeologists found rings of holes where timber posts had stood. The builders of today’s roundhouses set their posts in those same holes. Inside this Welsh hillfort, you can stand within the circle of somebody’s Iron Age home.",
   "lat": 52.017,
   "lon": -4.745,
-  "pageId": 4297534
+  "pageId": 4297534,
+  "collection": "Forgotten castles and fortifications",
+  "period": "Iron Age",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Origins interpretation plan",
+   "url": "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOrigins_EN.pdf#page=108"
+  }
  },
  {
   "name": "Maiden Castle, Dorset",
@@ -359,10 +373,17 @@
  {
   "name": "Navio Roman Fort",
   "subject": "Roman archaeology",
-  "text": "The Roman fort at Brough overlooks a bend in the River Noe. A civilian settlement grew beside the military site, which was linked by road to Buxton.",
-  "lat": 53.34111111,
-  "lon": -1.73,
-  "pageId": 63398943
+  "text": "The Romans built a fort here at Brough, left it, then came back about a generation later. Around the year 154, the returning builders laid out a timber fort at a different angle to the first. Even the river has redrawn the plan since then. The Noe changed course and carried away the northern corner.",
+  "lat": 53.341183,
+  "lon": -1.728868,
+  "pageId": 63398943,
+  "collection": "Forgotten castles and fortifications",
+  "period": "Roman",
+  "source": {
+   "kind": "heritage",
+   "title": "Derbyshire Historic Environment Record — Navio",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR2311"
+  }
  },
  {
   "name": "Nine Ladies",
@@ -42688,6 +42709,48 @@
    "kind": "heritage",
    "title": "Glodwick Lows geological site account",
    "url": "https://data.jncc.gov.uk/data/93992edc-4f36-403a-af95-fe8d2927d6ae/gcr-v11-british-upper-carboniferous-stratigraphy-c10.pdf#page=28"
+  }
+ },
+ {
+  "name": "Ram’s Hill enclosure, Uffington",
+  "subject": "Bronze Age fortifications",
+  "lat": 51.574747,
+  "lon": -1.547745,
+  "collection": "Forgotten castles and fortifications",
+  "period": "Bronze Age",
+  "text": "On this chalk ridge, the Bronze Age boundary kept changing. First people dug a steep-sided ditch and heaped a bank inside it. Later they set wooden posts around the enclosure, eventually in two rows. The posts have long since rotted. Their holes let archaeologists trace where the fences stood, one generation after another.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England — Rams Hill",
+   "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/229217"
+  }
+ },
+ {
+  "name": "Dunadd Fort",
+  "subject": "Early medieval fortifications",
+  "lat": 56.0858,
+  "lon": -5.4783,
+  "collection": "Forgotten castles and fortifications",
+  "period": "Early medieval",
+  "text": "There’s room for just one foot in an outline cut into the rock at Dunadd. Between about 500 and 800, this hillfort in Argyll was a centre of power for Gaelic kings. One suggestion is that a new ruler placed a foot here during his inauguration. If so, becoming king meant standing in another man’s footsteps.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Dunadd",
+   "url": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-dunadd-fort/history-and-stories/"
+  }
+ },
+ {
+  "name": "Goodrich Castle",
+  "subject": "High medieval fortifications",
+  "lat": 51.8767,
+  "lon": -2.6157,
+  "collection": "Forgotten castles and fortifications",
+  "period": "High medieval",
+  "text": "One of the windows in the old keep at Goodrich started life as a door. The original entrance was a whole floor above the ground. The keep survives from the twelfth century, but there was a castle here even earlier. Its builder, Godric, left something you can still hear every time someone says the name Goodrich.",
+  "source": {
+   "kind": "heritage",
+   "title": "English Heritage — History of Goodrich Castle",
+   "url": "https://www.english-heritage.org.uk/visit/places/goodrich-castle/history-and-stories/history/"
   }
  }
 ]
