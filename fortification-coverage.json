@@ -1,0 +1,318 @@
+{
+  "scope": "UK documented historic fortifications, including islands. Record one decision per inventory identifier; cross-link aliases. Unlisted cursors remain open. Completion requires exhausting each scoped inventory and reporting limitations.",
+  "inventories": {
+    "Atlas of Hillforts UK subset": {
+      "source": "https://doi.org/10.5284/1118744",
+      "cursor": "not started; filter by UK jurisdiction and retain uncertain classifications for review"
+    },
+    "England national and local HERs": {
+      "cursor": "not started"
+    },
+    "Scotland HES designations and local HERs": {
+      "cursor": "Eight individually identified designations linked, no contiguous range exhausted. Continue from unreviewed records, including undesignated sites."
+    },
+    "Wales Coflein and regional HERs": {
+      "cursor": "not started"
+    },
+    "Northern Ireland Sites and Monuments Record": {
+      "cursor": "not started"
+    },
+    "Period-specific inventories": {
+      "cursor": "not started; enumerate coverage of Roman, medieval, post-medieval and modern sites against national sources"
+    }
+  },
+  "decisions": [
+    {
+      "sourceId": "SM90223",
+      "source": "https://portal.historicenvironment.scot/designation/SM90223",
+      "region": "Mousa, Shetland",
+      "storyId": "fort-mousa-broch",
+      "status": "linked"
+    },
+    {
+      "sourceId": "SM90077",
+      "source": "https://portal.historicenvironment.scot/designation/SM90077",
+      "region": "Lerwick, Shetland",
+      "storyId": "fort-clickimin-broch",
+      "status": "linked"
+    },
+    {
+      "sourceId": "SM90218",
+      "source": "https://portal.historicenvironment.scot/designation/SM90218",
+      "region": "Rousay, Orkney",
+      "storyId": "fort-midhowe-broch",
+      "status": "linked"
+    },
+    {
+      "sourceId": "SM90157",
+      "source": "https://portal.historicenvironment.scot/designation/SM90157",
+      "region": "Evie, Mainland, Orkney",
+      "storyId": "fort-broch-of-gurness",
+      "status": "linked"
+    },
+    {
+      "sourceId": "SM90110",
+      "source": "https://portal.historicenvironment.scot/designation/SM90110",
+      "region": "Isle of Lewis, Outer Hebrides",
+      "storyId": "fort-dun-carloway",
+      "status": "linked"
+    },
+    {
+      "sourceId": "SM90068",
+      "source": "https://portal.historicenvironment.scot/designation/SM90068",
+      "region": "Loch Sween, Argyll",
+      "storyId": "fort-castle-sween",
+      "status": "linked"
+    },
+    {
+      "sourceId": "SM90325",
+      "source": "https://portal.historicenvironment.scot/designation/SM90325",
+      "region": "Bracadale, Isle of Skye",
+      "storyId": "fort-dun-beag-broch",
+      "status": "linked"
+    },
+    {
+      "sourceId": "SM90060",
+      "source": "https://portal.historicenvironment.scot/designation/SM90060",
+      "region": "Golspie, Sutherland",
+      "storyId": "fort-carn-liath-broch",
+      "status": "linked"
+    }
+  ],
+  "priorStories": [
+    {
+      "storyId": "wiki-1011843",
+      "name": "Doune Castle",
+      "source": "https://www.yourstirling.com/experience/doune-castle/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "wiki-4297534",
+      "name": "Castell Henllys",
+      "source": "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOrigins_EN.pdf#page=108",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "wiki-157531",
+      "name": "Maiden Castle, Dorset",
+      "source": "https://www.english-heritage.org.uk/visit/places/maiden-castle/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "wiki-63398943",
+      "name": "Navio Roman Fort",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR2311",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "highland-her-12103",
+      "name": "Ardvreck Castle",
+      "source": "https://her.highland.gov.uk/monument/MHG12103",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "highland-her-13002",
+      "name": "Clachtoll Broch",
+      "source": "https://www.clachtollbroch.com/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-ram-s-hill-enclosure-uffington",
+      "name": "Ram’s Hill enclosure, Uffington",
+      "source": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/229217",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-dunadd-fort",
+      "name": "Dunadd Fort",
+      "source": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-dunadd-fort/history-and-stories/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-goodrich-castle",
+      "name": "Goodrich Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/goodrich-castle/history-and-stories/history/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-carrickfergus-castle",
+      "name": "Carrickfergus Castle",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/carrickfergus-castle",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-dundrum-castle-county-down",
+      "name": "Dundrum Castle, County Down",
+      "source": "https://gazetteer.org.uk/place/Dundrum_Castle%2C_Down_332442",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-tully-castle-fermanagh",
+      "name": "Tully Castle, Fermanagh",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/tully-castle",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-portchester-castle",
+      "name": "Portchester Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/portchester-castle/history-and-stories/history/description/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-pevensey-castle",
+      "name": "Pevensey Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/pevensey-castle/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-old-sarum",
+      "name": "Old Sarum",
+      "source": "https://www.english-heritage.org.uk/visit/places/old-sarum/history/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-peveril-castle",
+      "name": "Peveril Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/peveril-castle/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-castell-y-bere",
+      "name": "Castell y Bere",
+      "source": "https://cadw.gov.wales/more-about-castell-y-bere",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-dolforwyn-castle",
+      "name": "Dolforwyn Castle",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dolforwyn",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-dryslwyn-castle",
+      "name": "Dryslwyn Castle",
+      "source": "https://cadw.gov.wales/visit/places-to-visit/castell-dryslwyn",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-ruthven-barracks",
+      "name": "Ruthven Barracks",
+      "source": "https://www.historicenvironment.scot/visit/all/ruthven-barracks/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-corgarff-castle",
+      "name": "Corgarff Castle",
+      "source": "https://www.historicenvironment.scot/visit/all/corgarff-castle/history-and-stories/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-fort-george-ardersier",
+      "name": "Fort George, Ardersier",
+      "source": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/26da187a-f468-40de-8911-b30700a3119e#page=30",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-pendennis-castle",
+      "name": "Pendennis Castle",
+      "source": "https://www.english-heritage.org.uk/pendennis",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-deal-castle",
+      "name": "Deal Castle",
+      "source": "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/deal-castle/schools/teachers-resource-pack-ks2-4-deal-castle_final.pdf#page=3",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-berry-pomeroy-castle",
+      "name": "Berry Pomeroy Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/berry-pomeroy-castle/things-to-do/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-nunney-castle",
+      "name": "Nunney Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/nunney-castle/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-castle-acre-castle",
+      "name": "Castle Acre Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/castle-acre-castle-and-bailey-gate",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-eynsford-castle",
+      "name": "Eynsford Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/eynsford-castle/history/description/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-chesters-roman-fort",
+      "name": "Chesters Roman Fort",
+      "source": "https://www.english-heritage.org.uk/visit/places/chesters-roman-fort-and-museum-hadrians-wall",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-burgh-castle-roman-fort",
+      "name": "Burgh Castle Roman Fort",
+      "source": "https://www.english-heritage.org.uk/visit/places/burgh-castle/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-burghead",
+      "name": "Burghead Fort",
+      "source": "https://aberdeenshire.gov.uk/leisure-sport-and-culture/archaeology/sites-to-visit/burghead",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-lydford",
+      "name": "Lydford Castle",
+      "source": "https://www.english-heritage.org.uk/visit/places/lydford-castle-and-saxon-town/history/lydford-law",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-eddisbury",
+      "name": "Eddisbury Hillfort",
+      "source": "https://historicengland.org.uk/listing/the-list/list-entry/1013295",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-bratton",
+      "name": "Bratton Camp",
+      "source": "https://www.english-heritage.org.uk/visit/places/bratton-camp-and-white-horse/history/",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-trer-ceiri",
+      "name": "Tre’r Ceiri",
+      "source": "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOrigins_EN.pdf#page=101",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-ardoch",
+      "name": "Ardoch Roman Fort",
+      "source": "https://portal.historicenvironment.scot/designation/SM1601",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-monea",
+      "name": "Monea Castle",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/monea-castle",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-harry-avery",
+      "name": "Harry Avery’s Castle",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/harry-averys-castle",
+      "status": "existing; cross-inventory matching pending"
+    },
+    {
+      "storyId": "fort-kinbane",
+      "name": "Kinbane Castle",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/kinbane-castle",
+      "status": "existing; cross-inventory matching pending"
+    }
+  ]
+}

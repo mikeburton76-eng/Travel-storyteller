@@ -43340,5 +43340,141 @@
    "title": "Department for Communities — Kinbane Castle",
    "url": "https://www.communities-ni.gov.uk/heritage-sites/kinbane-castle"
   }
+ },
+ {
+  "name": "Mousa Broch",
+  "id": "fort-mousa-broch",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Mousa, Shetland",
+  "lat": 59.9953,
+  "lon": -1.182,
+  "text": "A shipwreck gave Mousa’s tower a second life in a Norse story. A couple eloping to Iceland are said to have taken shelter here around the year 900. By then the broch had already stood for over a thousand years. Thirteen metres of its stonework still rise above the Shetland shore.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Mousa Broch",
+   "url": "https://www.historicenvironment.scot/visit/all/mousa-broch/"
+  }
+ },
+ {
+  "name": "Clickimin Broch",
+  "id": "fort-clickimin-broch",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Lerwick, Shetland",
+  "lat": 60.1492,
+  "lon": -1.1655,
+  "text": "The walk to Clickimin used to look quite different. Before the loch was lowered in 1874, a narrow causeway led out to the settlement. People had lived here since the Bronze Age. Long after they built the round tower, somebody fitted a new house inside it, using the old broch as the shell of a home.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Clickimin Broch",
+   "url": "https://www.historicenvironment.scot/visit/all/clickimin-broch/history-and-stories/"
+  }
+ },
+ {
+  "name": "Midhowe Broch",
+  "id": "fort-midhowe-broch",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Rousay, Orkney",
+  "lat": 59.15745,
+  "lon": -3.10031,
+  "text": "At Midhowe on Rousay, the little things survived along with the tower. Stone partitions still mark out rooms. There is a fireplace and even a tank for water. Across this narrow stretch of Orkney sea, archaeologists know of at least nine brochs. Few make it quite so easy to picture putting a household meal together.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Midhowe Broch",
+   "url": "https://www.historicenvironment.scot/visit/all/midhowe-broch/"
+  }
+ },
+ {
+  "name": "Broch of Gurness",
+  "id": "fort-broch-of-gurness",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Evie, Mainland, Orkney",
+  "lat": 59.123883,
+  "lon": -3.081394,
+  "text": "Imagine arriving at Gurness from the east. A causeway took you across the ditches into an enclosure crowded with stone houses, yards and sheds. The round tower stood over on the western side. Much later, a Viking woman was buried here with two brooches and a sickle blade, among the remains of that earlier community.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Broch of Gurness",
+   "url": "https://www.historicenvironment.scot/visit/all/broch-of-gurness/history-and-stories/"
+  }
+ },
+ {
+  "name": "Dun Carloway",
+  "id": "fort-dun-carloway",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Isle of Lewis, Outer Hebrides",
+  "lat": 58.269548,
+  "lon": -6.794046,
+  "text": "One side of Dun Carloway still rises above the rocky ground on Lewis. The broken side gives an unusual view into the thickness of an Iron Age tower. The broch probably dates to around 200 BC. Local tradition gives it a later chapter as a stronghold of the Morrisons in the sixteenth century.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Dun Carloway",
+   "url": "https://www.historicenvironment.scot/visit/all/dun-carloway/"
+  }
+ },
+ {
+  "name": "Castle Sween",
+  "id": "fort-castle-sween",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Loch Sween, Argyll",
+  "lat": 55.9478,
+  "lon": -5.6657,
+  "text": "The broad stone buttresses at Castle Sween help date the building to the twelfth century. At the time, this part of Argyll lay outside the kingdom of Scotland. Its likely builder was Suibhne the Red, whose name lives on beside the loch. The castle stayed in use for roughly five hundred years.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Castle Sween",
+   "url": "https://www.historicenvironment.scot/visit/all/castle-sween/history-and-stories/"
+  }
+ },
+ {
+  "name": "Dun Beag Broch",
+  "id": "fort-dun-beag-broch",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Bracadale, Isle of Skye",
+  "lat": 57.360355,
+  "lon": -6.425767,
+  "text": "Dun Beag stands on a rocky knoll above Loch Bracadale on Skye. Its round tower dates to the Iron Age, but a curious find hints at visitors much later on. Excavators working here in the early twentieth century reportedly recovered medieval and later coins. Whoever carried those coins came to a place that was already ancient.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Dun Beag Broch",
+   "url": "https://www.historicenvironment.scot/visit/all/dun-beag-broch/"
+  }
+ },
+ {
+  "name": "Carn Liath Broch",
+  "id": "fort-carn-liath-broch",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Golspie, Sutherland",
+  "lat": 57.987216,
+  "lon": -3.912174,
+  "text": "From outside Carn Liath looks like one round wall. Inside, the builders left room for a staircase between two skins of stone. Houses and outbuildings gathered around the tower. Among the finds was a silver brooch modelled on Roman designs, a small personal possession that links this Sutherland settlement to a much wider world.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Carn Liath Broch",
+   "url": "https://www.historicenvironment.scot/visit/all/carn-liath-broch/history-and-stories/"
+  }
  }
 ]
