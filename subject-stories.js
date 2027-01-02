@@ -85,8 +85,13 @@ function geologyPhoto(text){
  const photo=geologyExamples[key]||placePhotos[key];
  return {...photo,exampleLabel:'Geology example · '+label};
 }
+function collectionFields(row){
+ if(!row.collection)return {};
+ const {collection,period,placeType,area,storyTitle,otherPeriods=[],searchTerms=[]}=row;
+ return {collection,period,placeType,area,storyTitle,otherPeriods,searchTerms};
+}
 const stored=[...require('./local-stories.json'),...plaques].map(row=>({
- ...fields(row.subject),id:row.pageId?'wiki-'+row.pageId:row.id,name:row.name,title:row.name,coord:{lat:row.lat,lon:row.lon},
+ ...fields(row.subject),...collectionFields(row),id:row.pageId?'wiki-'+row.pageId:row.id,name:row.name,title:row.name,coord:{lat:row.lat,lon:row.lon},
  image:placePhotos[row.pageId?'wiki-'+row.pageId:row.id]||(row.subject==='Geology'?geologyPhoto(row.name+' '+row.text):null),
  reason:row.text,background:row.text,supportingSources:row.supportingSources||[],selectionBasis:'source',
  source:row.source||{kind:'wikipedia',title:row.name,url:'https://en.wikipedia.org/?curid='+row.pageId}
@@ -173,11 +178,11 @@ function mergeStories(items,stories){
   if(i<0){result.push(story);continue;}
   const old=result[i];
   if(old.subject===story.subject&&old.reason===story.reason){
-   if(!old.image&&story.image)result[i]={...old,image:story.image};
+   if(story.collection||(!old.image&&story.image))result[i]={...old,...collectionFields(story),image:old.image||story.image};
    continue;
   }
   if(old.romanRoad||old.eventArea||old.historyOnly||old.source?.kind==='route-publisher')continue;
-  result[i]={...old,image:old.image||story.image||null,subject:story.subject,reason:story.reason,source:story.source,
+  result[i]={...old,...collectionFields(story),image:old.image||story.image||null,subject:story.subject,reason:story.reason,source:story.source,
    background:[story.background,old.background].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' '),
    supportingSources:[...new Map([old.source,...old.supportingSources||[],...story.supportingSources||[]].filter(s=>s&&s.url!==story.source.url).map(s=>[s.url,s])).values()]};
  }

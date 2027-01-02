@@ -44,6 +44,7 @@ function segmentLabels(item){
  const labels=item.subject==='Geology'?['Geology']:[];
  if(isBuxtonPilot()){const label=buxtonSegment(item,selected==='attractions'?'history':selected);if(label)labels.push(label);}
  if(selected==='attractions'){
+  if(item.collection)labels.push(item.collection);
   // A property's own visitor website can establish its operator.
   const website=item.website||'';
   if(/^https:\/\/(?:www\.)?nationaltrust\.org\.uk\/visit\/[^/]+\/[^/?#]+/i.test(website))labels.push('National Trust');
@@ -84,6 +85,7 @@ function distanceFromReference(item){
 }
 function distanceText(item){const km=distanceFromReference(item);return !Number.isFinite(km)?'Distance unavailable':km<1?Math.round(km*1000)+' m':km.toFixed(1)+' km';}
 function menuCategory(item){
+ if(item.collection)return 'attractions';
  const previous=item.displayCategory;
  if(previous==='events'){
   if(!item.eventTiming?.start||!(Date.parse(item.eventTiming.end+'T23:59:59.999Z')>=Date.now()))return '';
@@ -120,6 +122,7 @@ function hasFamilyTaster(){
  return !!$('familyFinder') && !!loc && loc.lat>=49.7 && loc.lat<=61.1 && loc.lon>=-8.3 && loc.lon<=2.1;
 }
 function renderCategories(){
+ if($('fortCollection'))$('fortCollection').hidden=selected!=='attractions';
  const visible=Object.keys(sections);
  if(!visible.includes(selected))selected=['arts','events'].includes(selected)?'family':'attractions';
  $('tabs').replaceChildren();
@@ -194,6 +197,7 @@ async function appendDirectory(panel,category,loc,items){
 }
 function render(){
  guide.items=globalThis.DriveLogic.canonicalPlaces(guide.items);
+ if(fortItems&&$('fortCollection').open)renderFortCollection();
  $('introduction').hidden=false;$('results').hidden=false;$('locationName').textContent=guide.location.label;
  $('overview').textContent=guide.overview||''; $('overview').hidden=!guide.overview;
  $('coverage').replaceChildren(...guide.coverage.notes.map(text=>node('p',text)));
@@ -210,26 +214,55 @@ function render(){
  $('cards').replaceChildren();const items=renderSegments(itemsForCategory(guide.items,selected));
  const supplement=!selectedSegment&&((selected==='family'&&hasFamilyTaster())||(selected==='walks'&&mappedPoint(guide?.location)));
  if(!items.length&&!supplement){const p=node('p',guide.complete===false?'Suggestions for this category are still being prepared.':isBuxtonPilot()&&selected==='events'?'No upcoming events with confirmed dates in this guide yet.':selected==='history'?'No supported history or cultural suggestions found in this search yet. This does not mean the place has no history or culture.':'No sufficiently supported '+sections[selected][1].toLowerCase()+' found in this search yet. You can try another category or a nearby town.');p.className='empty';$('cards').append(p);return}
- for(const item of items){
-  const card=document.createElement('article');card.className='card';const photo=node('button',globalThis.DriveLogic.placeIcon(item));photo.className='photo';photo.type='button';photo.setAttribute('aria-label','Read about '+item.title);photo.onclick=()=>openItem(item);
-  if(globalThis.DriveLogic.placePhoto(item)){const img=document.createElement('img');img.src=item.image.url;img.alt=item.image.exampleLabel||item.image.caption||item.name;img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>photo.replaceChildren(document.createTextNode(globalThis.DriveLogic.placeIcon(item)));photo.replaceChildren(img)}
-  const body=document.createElement('div');body.className='body';const kind=node('small',item.romanRoad?'Roman archaeology · '+item.romanRoad.status:originalNames[item.section]||'Place to visit');kind.className='kind';body.append(kind);if(item.image?.exampleLabel)body.append(node('small',item.image.exampleLabel));
-  const h=document.createElement('h3'),title=node('button',item.title);title.className='title';title.onclick=()=>openItem(item);h.append(title);body.append(h);if(item.subject)body.append(node('small',(item.widerHeritage?'Further afield · ':'')+item.subject));body.append(node('p',globalThis.DriveLogic.narration(item,{nearby:false})));if(item.familyActivity&&selected!=='family')body.append(node('small','Family activity · check venue age guidance'));if(item.eventArea){const dates=node('small',eventDateLabel(item));dates.className='event-dates';body.append(dates);}if(item.photoSpot||item.section==='photos'){const badge=node('small','📷 Photo spot');badge.className='photo-badge';body.append(badge);}const distance=node('small',item.eventArea?distanceText(item)+(item.eventTiming?.venue?' to the event venue':' to the event area'):item.historyOnly?'Related to this area':distanceText(item)+' from '+(guide.location.mode==='nearby'?'your search location':'the area’s reference point'));distance.className='distance';body.append(distance);
-  const links=document.createElement('div');links.className='links';const listen=node('button','▶ Listen to this place');listen.className='textbutton';listen.onclick=()=>listenToItem(item);const read=node('button','Read about this place');read.className='textbutton';read.onclick=()=>openItem(item);links.append(read,listen,link(item.eventArea?(item.eventTiming?.venue?'Event venue ↗':'Event area ↗'):item.historyOnly?'Related area ↗':'View map ↗',mapUrl(item)));if(item.website)links.append(link('Venue website ↗',item.website));body.append(links);card.append(photo,body);$('cards').append(card);
- }
+ for(const item of items)$('cards').append(placeCard(item));
  if(supplement){
   const panel=node('div','Finding nearby suggestions…');panel.className='directory-results';
   $('cards').append(panel);appendDirectory(panel,selected,guide.location,items);
  }
 }
+function placeCard(item){
+  const card=document.createElement('article');card.className='card';const photo=node('button',globalThis.DriveLogic.placeIcon(item));photo.className='photo';photo.type='button';photo.setAttribute('aria-label','Read about '+item.title);photo.onclick=()=>openItem(item);
+  if(globalThis.DriveLogic.placePhoto(item)){const img=document.createElement('img');img.src=item.image.url;img.alt=item.image.exampleLabel||item.image.caption||item.name;img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>photo.replaceChildren(document.createTextNode(globalThis.DriveLogic.placeIcon(item)));photo.replaceChildren(img)}
+  const body=document.createElement('div');body.className='body';const kind=node('small',item.collection?item.period+' · '+item.placeType:item.romanRoad?'Roman archaeology · '+item.romanRoad.status:originalNames[item.section]||'Place to visit');kind.className='kind';body.append(kind);if(item.image?.exampleLabel)body.append(node('small',item.image.exampleLabel));
+  const h=document.createElement('h3'),title=node('button',item.storyTitle||item.title);title.className='title';title.onclick=()=>openItem(item);h.append(title);body.append(h);if(item.subject&&!item.collection)body.append(node('small',(item.widerHeritage?'Further afield · ':'')+item.subject));body.append(node('p',globalThis.DriveLogic.narration(item,{nearby:false})));if(item.familyActivity&&selected!=='family')body.append(node('small','Family activity · check venue age guidance'));if(item.eventArea){const dates=node('small',eventDateLabel(item));dates.className='event-dates';body.append(dates);}if(item.photoSpot||item.section==='photos'){const badge=node('small','📷 Photo spot');badge.className='photo-badge';body.append(badge);}const distance=node('small',item.collection&&!mappedPoint(guide?.location)?item.area:item.eventArea?distanceText(item)+(item.eventTiming?.venue?' to the event venue':' to the event area'):item.historyOnly?'Related to this area':distanceText(item)+' from '+(guide.location.mode==='nearby'?'your search location':'the area’s reference point'));distance.className='distance';body.append(distance);
+  const links=document.createElement('div');links.className='links';const listen=node('button','▶ Listen to this place');listen.className='textbutton';listen.onclick=()=>listenToItem(item);const read=node('button','Read about this place');read.className='textbutton';read.onclick=()=>openItem(item);links.append(read,listen,link(item.eventArea?(item.eventTiming?.venue?'Event venue ↗':'Event area ↗'):item.historyOnly?'Related area ↗':'View map ↗',mapUrl(item)));if(item.website)links.append(link('Venue website ↗',item.website));body.append(links);card.append(photo,body);return card;
+ }
+const fortPeriods=['Bronze Age','Iron Age','Roman','Early medieval','High medieval','Late medieval','Early modern','Georgian','20th century'];
+let fortItems;
+function renderFortCollection(){
+ const period=$('fortPeriod').value,query=$('fortSearch').value.trim().toLowerCase();
+ const matches=fortItems.filter(item=>{
+  const periods=[item.period,...item.otherPeriods];
+  const words=[item.name,item.area,item.placeType,...periods,...item.searchTerms].join(' ').toLowerCase();
+  return (!period||periods.includes(period))&&words.includes(query);
+ }).sort((a,b)=>distanceFromReference(a)-distanceFromReference(b)||a.name.localeCompare(b.name,'en'));
+ $('fortCount').textContent=matches.length+(matches.length===1?' story':' stories');
+ $('fortCards').replaceChildren(...matches.map(placeCard));
+}
+if($('fortCollection')){
+ for(const period of fortPeriods)$('fortPeriod').append(new Option(period,period));
+ $('fortPeriod').onchange=$('fortSearch').oninput=()=>{if(fortItems)renderFortCollection();};
+ $('fortCollection').ontoggle=async()=>{
+  if(!$('fortCollection').open)return;
+  try{
+   if(!fortItems){
+    $('fortCount').textContent='Loading stories…';
+    const response=await fetch('/api/fortifications');
+    if(!response.ok)throw Error();
+    fortItems=await response.json();
+   }
+   renderFortCollection();
+  }catch{$('fortCount').textContent='Could not load the stories. Close and reopen the collection to retry.';}
+ };
+}
 function openItem(item){
- item={...item,image:globalThis.DriveLogic.placePhoto(item)};activeItem=item;$('detailTitle').textContent=item.title;$('detailKind').textContent=originalNames[item.section]||'Place to visit';const opening=globalThis.DriveLogic.narration(item,{nearby:false});
+ item={...item,image:globalThis.DriveLogic.placePhoto(item)};activeItem=item;$('detailTitle').textContent=item.storyTitle||item.title;$('detailKind').textContent=item.collection?item.period+' · '+item.placeType:originalNames[item.section]||'Place to visit';const opening=globalThis.DriveLogic.narration(item,{nearby:false});
  $('detailReason').textContent=opening;
  const more=globalThis.DriveLogic.followUp(item,opening);
  $('detailBackground').textContent=more;
  $('background').hidden=!more;
  $('background').open=false;
- $('detailDistance').textContent=item.eventArea?eventDateLabel(item)+(item.eventTiming?.venue?'. The map shows the listed venue.':'. The map shows the wider event area.')+' Check the organiser’s programme and age guidance.':item.historyOnly?'This story is associated with the area shown on the map.':distanceText(item)+' in a straight line from the search reference point. Check a suitable route and current access before travelling.';
+ $('detailDistance').textContent=item.collection&&!mappedPoint(guide?.location)?item.area:item.eventArea?eventDateLabel(item)+(item.eventTiming?.venue?'. The map shows the listed venue.':'. The map shows the wider event area.')+' Check the organiser’s programme and age guidance.':item.historyOnly?'This story is associated with the area shown on the map.':distanceText(item)+' in a straight line from the search reference point. Check a suitable route and current access before travelling.';
  const image=$('detailImage');image.replaceChildren();image.hidden=!item.image;
  if(globalThis.DriveLogic.placePhoto(item)){const img=document.createElement('img');img.src=item.image.url;img.alt=item.image.exampleLabel||item.image.caption||item.name;img.referrerPolicy='no-referrer';img.onerror=()=>{image.hidden=true};const credit=document.createElement('figcaption');credit.append(node('small',[item.image.exampleLabel,item.image.creator,item.image.license].filter(Boolean).join(' · ')+' '),link('Photo and licence ↗',item.image.sourceUrl));image.append(img,credit)}
  $('detailLinks').replaceChildren(link('Source: '+item.source.title+' ↗',item.source.url),link(item.eventArea?(item.eventTiming?.venue?'Event venue ↗':'Event area ↗'):item.historyOnly?'Related area ↗':'View map ↗',mapUrl(item)));
@@ -238,7 +271,7 @@ function openItem(item){
  for(const source of item.supportingSources||[])$('detailLinks').append(link('Local guide: '+source.title+' ↗',source.url));
  $('reportText').hidden=true;document.body.style.overflow='hidden';const wasOpen=$('dialog').open;$('dialog').showModal();$('dialog').scrollTop=0;if(!wasOpen&&globalThis.history?.pushState){try{globalThis.history.pushState({...globalThis.history.state,discoverPlaceDetail:true},'');detailHistory=true;}catch{detailHistory=false;}}
 }
-function listenToItem(item){if(globalThis.ExploreNarration){globalThis.ExploreNarration.listen(item,guide.location);if($('dialog').open)$('dialog').close();}}
+function listenToItem(item){if(globalThis.ExploreNarration){globalThis.ExploreNarration.listen(item,guide?.location||{label:item.name,mode:'nearby'});if($('dialog').open)$('dialog').close();}}
 $('listenDetail').onclick=()=>{if(activeItem)listenToItem(activeItem)};
 function closeDetail(){if($('dialog').open)$('dialog').close();}
 $('close').onclick=closeDetail;if($('closeDetailBottom'))$('closeDetailBottom').onclick=closeDetail;

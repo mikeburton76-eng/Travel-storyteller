@@ -235,13 +235,15 @@
   "lat": 56.185158,
   "lon": -4.050253,
   "pageId": 1011843,
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Late medieval",
   "source": {
    "kind": "heritage",
    "title": "Your Stirling — Doune Castle",
    "url": "https://www.yourstirling.com/experience/doune-castle/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Doune, Stirling"
  },
  {
   "name": "Glenfinnan Viaduct",
@@ -354,13 +356,15 @@
   "lat": 52.017,
   "lon": -4.745,
   "pageId": 4297534,
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Iron Age",
   "source": {
    "kind": "heritage",
    "title": "Cadw — Origins interpretation plan",
    "url": "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOrigins_EN.pdf#page=108"
-  }
+  },
+  "placeType": "Hillfort",
+  "area": "Pembrokeshire, Wales"
  },
  {
   "name": "Maiden Castle, Dorset",
@@ -369,13 +373,15 @@
   "lat": 50.695,
   "lon": -2.47,
   "pageId": 157531,
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Iron Age",
   "source": {
    "kind": "heritage",
    "title": "Maiden Castle",
    "url": "https://www.english-heritage.org.uk/visit/places/maiden-castle/"
-  }
+  },
+  "placeType": "Hillfort",
+  "area": "Dorchester, Dorset"
  },
  {
   "name": "Navio Roman Fort",
@@ -384,13 +390,15 @@
   "lat": 53.341183,
   "lon": -1.728868,
   "pageId": 63398943,
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Roman",
   "source": {
    "kind": "heritage",
    "title": "Derbyshire Historic Environment Record — Navio",
    "url": "https://her.derbyshire.gov.uk/Monument/MDR2311"
-  }
+  },
+  "placeType": "Fort",
+  "area": "Brough, Hope Valley, Derbyshire"
  },
  {
   "name": "Nine Ladies",
@@ -1063,8 +1071,10 @@
    "title": "Highland Historic Environment Record — Ardvreck Castle",
    "url": "https://her.highland.gov.uk/monument/MHG12103"
   },
-  "collection": "Forgotten castles and fortifications",
-  "period": "Early modern"
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Early modern",
+  "placeType": "Tower house",
+  "area": "Loch Assynt, Highlands"
  },
  {
   "id": "highland-her-13002",
@@ -1078,8 +1088,10 @@
    "title": "Clachtoll Broch",
    "url": "https://www.clachtollbroch.com/"
   },
-  "collection": "Forgotten castles and fortifications",
-  "period": "Iron Age"
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Broch",
+  "area": "Assynt, Highlands"
  },
  {
   "id": "highland-her-12104",
@@ -42727,42 +42739,51 @@
   "subject": "Bronze Age fortifications",
   "lat": 51.574747,
   "lon": -1.547745,
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Bronze Age",
   "text": "On this chalk ridge, the Bronze Age boundary kept changing. First people dug a steep-sided ditch and heaped a bank inside it. Later they set wooden posts around the enclosure, eventually in two rows. The posts have long since rotted. Their holes let archaeologists trace where the fences stood, one generation after another.",
   "source": {
    "kind": "heritage",
    "title": "Historic England — Rams Hill",
    "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/229217"
-  }
+  },
+  "placeType": "Hilltop enclosure",
+  "area": "Uffington, Oxfordshire",
+  "id": "fort-ram-s-hill-enclosure-uffington"
  },
  {
   "name": "Dunadd Fort",
   "subject": "Early medieval fortifications",
   "lat": 56.0858,
   "lon": -5.4783,
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Early medieval",
   "text": "There’s room for just one foot in an outline cut into the rock at Dunadd. Between about 500 and 800, this hillfort in Argyll was a centre of power for Gaelic kings. One suggestion is that a new ruler placed a foot here during his inauguration. If so, becoming king meant standing in another man’s footsteps.",
   "source": {
    "kind": "heritage",
    "title": "Historic Environment Scotland — Dunadd",
    "url": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-dunadd-fort/history-and-stories/"
-  }
+  },
+  "placeType": "Hillfort",
+  "area": "Kilmartin, Argyll",
+  "id": "fort-dunadd-fort"
  },
  {
   "name": "Goodrich Castle",
   "subject": "High medieval fortifications",
   "lat": 51.8767,
   "lon": -2.6157,
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "text": "One of the windows in the old keep at Goodrich started life as a door. The original entrance was a whole floor above the ground. The keep survives from the twelfth century, but there was a castle here even earlier. Its builder, Godric, left something you can still hear every time someone says the name Goodrich.",
   "source": {
    "kind": "heritage",
    "title": "English Heritage — History of Goodrich Castle",
    "url": "https://www.english-heritage.org.uk/visit/places/goodrich-castle/history-and-stories/history/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Goodrich, Herefordshire",
+  "id": "fort-goodrich-castle"
  },
  {
   "name": "Carrickfergus Castle",
@@ -42770,13 +42791,22 @@
   "lon": -5.8063,
   "subject": "High medieval fortifications",
   "text": "A French force captured this castle on Belfast Lough in 1760. By then the stronghold was already centuries old. King John had besieged it in 1210, and Edward Bruce followed just over a hundred years later. The surprise at Carrickfergus is how long a Norman castle still mattered to people arriving by sea.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Department for Communities — Carrickfergus Castle",
    "url": "https://www.communities-ni.gov.uk/heritage-sites/carrickfergus-castle"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Carrickfergus, County Antrim",
+  "id": "fort-carrickfergus-castle",
+  "otherPeriods": [
+   "Georgian"
+  ],
+  "searchTerms": [
+   "Norman"
+  ]
  },
  {
   "name": "Dundrum Castle, County Down",
@@ -42784,13 +42814,16 @@
   "lon": -5.846094,
   "subject": "High medieval fortifications",
   "text": "Read Dundrum Castle from the hilltop down. The great round keep had four storeys. The gatehouse probably came later, in the thirteenth century, and the enclosed yard stretching downhill later still. Those ruins above the County Down coast record a series of building decisions that gradually took in more of the slope.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Dundrum Castle, Down | Gazetteer of British Place Names",
    "url": "https://gazetteer.org.uk/place/Dundrum_Castle%2C_Down_332442"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Dundrum, County Down",
+  "id": "fort-dundrum-castle-county-down"
  },
  {
   "name": "Tully Castle, Fermanagh",
@@ -42798,13 +42831,16 @@
   "lon": -7.805391,
   "subject": "Early modern fortifications",
   "text": "At Tully in Fermanagh, the household had two boundaries. One was the wall of Sir John Hume’s house. The other was the bawn, the enclosed yard around it. The house burned on Christmas Eve in 1641 and nobody lived there again. A nearby farmhouse was restored, and that’s where the castle’s story is told today.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Early modern",
   "source": {
    "kind": "heritage",
    "title": "Tully Castle | Department for Communities",
    "url": "https://www.communities-ni.gov.uk/heritage-sites/tully-castle"
-  }
+  },
+  "placeType": "Fortified house",
+  "area": "Lower Lough Erne, County Fermanagh",
+  "id": "fort-tully-castle-fermanagh"
  },
  {
   "name": "Portchester Castle",
@@ -42812,13 +42848,19 @@
   "lon": -1.113034,
   "subject": "Roman fortifications",
   "text": "At Portchester, the tall tower catches your eye first, but the low lines around it are older. Roman builders laid out the great enclosure beside the harbour more than seventeen centuries ago. Look along the south wall and you can still pick out the courses of brick and stone running through the flint.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Roman",
   "source": {
    "kind": "heritage",
    "title": "Description of Portchester Castle",
    "url": "https://www.english-heritage.org.uk/visit/places/portchester-castle/history-and-stories/history/description/"
-  }
+  },
+  "placeType": "Fort",
+  "area": "Portchester, Hampshire",
+  "id": "fort-portchester-castle",
+  "otherPeriods": [
+   "High medieval"
+  ]
  },
  {
   "name": "Pevensey Castle",
@@ -42826,13 +42868,25 @@
   "lon": 0.3331,
   "subject": "High medieval fortifications",
   "text": "When William landed at Pevensey in 1066, someone had already done much of the building. A Roman enclosure stood here, and the Normans put their fortress inside it. Nearly nine centuries later, soldiers returned in 1940 and disguised new posts in the old masonry. Three very different arrivals made use of the same walls.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Pevensey Castle",
    "url": "https://www.english-heritage.org.uk/visit/places/pevensey-castle/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Pevensey, East Sussex",
+  "id": "fort-pevensey-castle",
+  "otherPeriods": [
+   "Roman",
+   "20th century"
+  ],
+  "searchTerms": [
+   "Norman",
+   "Second World War"
+  ],
+  "storyTitle": "Pevensey Castle and the walls that served three armies"
  },
  {
   "name": "Old Sarum",
@@ -42840,13 +42894,22 @@
   "lon": -1.8053773,
   "subject": "High medieval fortifications",
   "text": "Imagine fitting a royal castle and a cathedral inside one hillfort. At Old Sarum the Normans did just that, using an enclosure laid out in the Iron Age. For a time, king and bishop shared the hilltop. Then the cathedral community moved down to Salisbury, leaving its old footprint high above the new city.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "History of Old Sarum",
    "url": "https://www.english-heritage.org.uk/visit/places/old-sarum/history/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Salisbury, Wiltshire",
+  "id": "fort-old-sarum",
+  "otherPeriods": [
+   "Iron Age"
+  ],
+  "searchTerms": [
+   "Norman"
+  ]
  },
  {
   "name": "Peveril Castle",
@@ -42854,13 +42917,19 @@
   "lon": -1.7772,
   "subject": "High medieval fortifications",
   "text": "Peveril Castle has a small detail that makes life above Castleton easy to picture. When Henry the Second added the square keep, its builders gave it a toilet that emptied straight into the chasm. The same sheer drops that made this Peak District hilltop a good place for a castle also took care of the plumbing.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Peveril Castle",
    "url": "https://www.english-heritage.org.uk/visit/places/peveril-castle/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Castleton, Derbyshire",
+  "id": "fort-peveril-castle",
+  "searchTerms": [
+   "Norman"
+  ]
  },
  {
   "name": "Castell y Bere",
@@ -42868,13 +42937,16 @@
   "lon": -3.9711,
   "subject": "High medieval fortifications",
   "text": "Why build a castle in this quiet Welsh valley? Think of cattle moving along the route inland from the coast. In medieval Gwynedd those animals represented wealth. In 1221 Llywelyn took the site from his own son and began building Castell y Bere. The lonely ruin once watched over a route worth a family quarrel.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "More about Castell y Bere | Cadw",
    "url": "https://cadw.gov.wales/more-about-castell-y-bere"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Llanfihangel-y-pennant, Gwynedd",
+  "id": "fort-castell-y-bere"
  },
  {
   "name": "Dolforwyn Castle",
@@ -42882,13 +42954,16 @@
   "lon": -3.2524,
   "subject": "High medieval fortifications",
   "text": "Who had the right to build a castle above the Severn? In 1273 Llywelyn began work at Dolforwyn. When the English king objected, Llywelyn’s answer was that he needed nobody’s permission to build on his own land. Four years later the argument reached this hillside in person. The castle changed hands after a fortnight’s siege.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Castell Dolforwyn | Cadw",
    "url": "https://cadw.gov.wales/visit/places-to-visit/castell-dolforwyn"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Abermule, Powys",
+  "id": "fort-dolforwyn-castle"
  },
  {
   "name": "Dryslwyn Castle",
@@ -42896,13 +42971,16 @@
   "lon": -4.1008,
   "subject": "High medieval fortifications",
   "text": "The hill at Dryslwyn rises on its own above the river Tywi. In 1287 this stronghold of the Welsh ruler Rhys ap Maredudd drew an extraordinary crowd into the valley. Cadw records that eleven thousand English troops were sent to besiege it. The few walls on the hill today give little hint of that scale.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Castell Dryslwyn | Cadw",
    "url": "https://cadw.gov.wales/visit/places-to-visit/castell-dryslwyn"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Tywi Valley, Carmarthenshire",
+  "id": "fort-dryslwyn-castle"
  },
  {
   "name": "Ruthven Barracks",
@@ -42910,13 +42988,16 @@
   "lon": -4.0391,
   "subject": "Georgian fortifications",
   "text": "In 1745 three hundred Jacobites came to Ruthven and failed to take these barracks. A second attempt the next year succeeded. Then came a stranger reversal. After defeat at Culloden, Jacobites gathered here themselves. In the space of a year this Highland garrison had gone from a place they wanted to capture to a place they could rally.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Georgian",
   "source": {
    "kind": "heritage",
    "title": "Ruthven Barracks | Historic Scotland",
    "url": "https://www.historicenvironment.scot/visit/all/ruthven-barracks/"
-  }
+  },
+  "placeType": "Barracks",
+  "area": "Kingussie, Highlands",
+  "id": "fort-ruthven-barracks"
  },
  {
   "name": "Corgarff Castle",
@@ -42924,13 +43005,16 @@
   "lon": -3.23417,
   "subject": "Georgian fortifications",
   "text": "From a distance Corgarff looks like a tall white house in the hills. Look lower and the outline changes. A star-shaped wall wraps around the tower. It belongs to a later chapter, when the castle became an army barracks. The house and its strange enclosure tell two different parts of the story in one glance.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Georgian",
   "source": {
    "kind": "heritage",
    "title": "History and stories | Corgarff Castle",
    "url": "https://www.historicenvironment.scot/visit/all/corgarff-castle/history-and-stories/"
-  }
+  },
+  "placeType": "Tower house",
+  "area": "Strathdon, Aberdeenshire",
+  "id": "fort-corgarff-castle"
  },
  {
   "name": "Fort George, Ardersier",
@@ -42938,13 +43022,16 @@
   "lon": -4.0709,
   "subject": "Georgian fortifications",
   "text": "Fort George took more than twenty years to build after Culloden. One small corner of the fortress tells a more personal story. Ground near the sea wall became a cemetery for regimental mascots and officers’ dogs. Among all the buildings made for soldiers, the garrison set aside a place for the animals that shared their lives.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Georgian",
   "source": {
    "kind": "heritage",
    "title": "Historic Environment Scotland — Fort George statement of significance",
    "url": "https://app-hes-pubs-prod-neu-01.azurewebsites.net/api/file/26da187a-f468-40de-8911-b30700a3119e#page=30"
-  }
+  },
+  "placeType": "Fort",
+  "area": "Ardersier, Highlands",
+  "id": "fort-fort-george-ardersier"
  },
  {
   "name": "Pendennis Castle",
@@ -42952,13 +43039,23 @@
   "lon": -5.04692,
   "subject": "Tudor fortifications",
   "text": "The view out to sea explains why people kept coming back to Pendennis. Henry the Eighth built a fortress here above Falmouth. Four centuries later, this same headland was still in military use during the Second World War. Someone looking out from the Cornish coast in the 1940s stood watch beside a Tudor castle.",
-  "collection": "Forgotten castles and fortifications",
-  "period": "Tudor",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Early modern",
   "source": {
    "kind": "heritage",
    "title": "Visit Pendennis Castle",
    "url": "https://www.english-heritage.org.uk/pendennis"
-  }
+  },
+  "placeType": "Coastal fort",
+  "area": "Falmouth, Cornwall",
+  "id": "fort-pendennis-castle",
+  "searchTerms": [
+   "Tudor",
+   "Second World War"
+  ],
+  "otherPeriods": [
+   "20th century"
+  ]
  },
  {
   "name": "Deal Castle",
@@ -42966,13 +43063,19 @@
   "lon": 1.40356,
   "subject": "Tudor fortifications",
   "text": "Deal Castle has a shape that’s much easier to understand from above. Rounded stone lobes cluster around a central tower. Henry the Eighth’s builders kept the whole thing squat, a sharp change from the tall keeps of earlier castles. From the shore in Kent you can trace the curves that give the building its unusual outline.",
-  "collection": "Forgotten castles and fortifications",
-  "period": "Tudor",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Early modern",
   "source": {
    "kind": "heritage",
    "title": "DEAL’S CIRCULAR DESIGN",
    "url": "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/deal-castle/schools/teachers-resource-pack-ks2-4-deal-castle_final.pdf#page=3"
-  }
+  },
+  "placeType": "Coastal fort",
+  "area": "Deal, Kent",
+  "id": "fort-deal-castle",
+  "searchTerms": [
+   "Tudor"
+  ]
  },
  {
   "name": "Berry Pomeroy Castle",
@@ -42980,13 +43083,16 @@
   "lon": -3.636628,
   "subject": "Early modern fortifications",
   "text": "At Berry Pomeroy the empty windows give little idea of what the rooms once held. The Seymour family built a grand house within the castle walls, with a marble fireplace, tapestries and an elaborate plaster ceiling. A different clue survives on the stone itself: a painting of the three Wise Men visiting the infant Jesus.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Early modern",
   "source": {
    "kind": "heritage",
    "title": "Berry Pomeroy Castle Things to See and Do",
    "url": "https://www.english-heritage.org.uk/visit/places/berry-pomeroy-castle/things-to-do/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Totnes, Devon",
+  "id": "fort-berry-pomeroy-castle"
  },
  {
   "name": "Nunney Castle",
@@ -42994,13 +43100,19 @@
   "lon": -2.3783,
   "subject": "Late medieval fortifications",
   "text": "Count the round towers at Nunney and you can trace the whole little castle. There’s one at each corner, with the moat drawn tight around the walls. It went up in the 1370s. Look at how little room there is between stone and water: even the short journey from the village to the front door meant crossing a bridge.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Late medieval",
   "source": {
    "kind": "heritage",
    "title": "Nunney Castle",
    "url": "https://www.english-heritage.org.uk/visit/places/nunney-castle/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Nunney, Somerset",
+  "id": "fort-nunney-castle",
+  "searchTerms": [
+   "medieval"
+  ]
  },
  {
   "name": "Castle Acre Castle",
@@ -43008,13 +43120,19 @@
   "lon": 0.683294,
   "subject": "High medieval fortifications",
   "text": "At Castle Acre the gate in the village tells you how far the castle story reaches. Around the year 1200 two stone gatehouses were added to the settlement’s great earth banks. The surviving Bailey Gate belonged to a planned Norman community. Castle, houses, parish church and priory were all parts of the Warennes’ project.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Castle Acre Castle and Bailey Gate",
    "url": "https://www.english-heritage.org.uk/visit/places/castle-acre-castle-and-bailey-gate"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Castle Acre, Norfolk",
+  "id": "fort-castle-acre-castle",
+  "searchTerms": [
+   "Norman"
+  ]
  },
  {
   "name": "Eynsford Castle",
@@ -43022,13 +43140,19 @@
   "lon": 0.21344669,
   "subject": "High medieval fortifications",
   "text": "If you look for a great central tower at Eynsford, you’ll keep looking. This Norman castle was built without one. People crossed a timber drawbridge over a shallow moat and passed through a gatehouse. The real landmark was the wall wrapped around the enclosure. Parts of it still stand as high as their builders left them.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "High medieval",
   "source": {
    "kind": "heritage",
    "title": "Description of Eynsford Castle",
    "url": "https://www.english-heritage.org.uk/visit/places/eynsford-castle/history/description/"
-  }
+  },
+  "placeType": "Castle",
+  "area": "Eynsford, Kent",
+  "id": "fort-eynsford-castle",
+  "searchTerms": [
+   "Norman"
+  ]
  },
  {
   "name": "Chesters Roman Fort",
@@ -43036,13 +43160,16 @@
   "lon": -2.137706,
   "subject": "Roman fortifications",
   "text": "At Chesters, following a Roman soldier off duty takes you towards the river. Between the fort and the Tyne stood the garrison’s bathhouse. Around five hundred cavalrymen were based here. The surviving bathing rooms bring a different sound to mind from the horses in the fort: the splash and chatter at the end of a working day.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Roman",
   "source": {
    "kind": "heritage",
    "title": "English Heritage — Chesters Roman Fort",
    "url": "https://www.english-heritage.org.uk/visit/places/chesters-roman-fort-and-museum-hadrians-wall"
-  }
+  },
+  "placeType": "Fort",
+  "area": "Chollerford, Northumberland",
+  "id": "fort-chesters-roman-fort"
  },
  {
   "name": "Burgh Castle Roman Fort",
@@ -43050,12 +43177,49 @@
   "lon": 1.6538,
   "subject": "Roman fortifications",
   "text": "Three walls at Burgh Castle still rise almost as high as the Romans built them. Look for the fourth and the rectangle opens onto marshland. The missing wall collapsed into the marsh long ago. This Norfolk fort belonged to a chain along the late Roman coast, but the ground itself has changed the shape its builders drew.",
-  "collection": "Forgotten castles and fortifications",
+  "collection": "Fortifications and Forgotten Castles",
   "period": "Roman",
   "source": {
    "kind": "heritage",
    "title": "Burgh Castle Roman Fort",
    "url": "https://www.english-heritage.org.uk/visit/places/burgh-castle/"
+  },
+  "placeType": "Fort",
+  "area": "Burgh Castle, Norfolk",
+  "id": "fort-burgh-castle-roman-fort"
+ },
+ {
+  "name": "Burghead Fort",
+  "id": "fort-burghead",
+  "subject": "Early medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Early medieval",
+  "placeType": "Promontory fort",
+  "area": "Burghead, Moray",
+  "lat": 57.703249,
+  "lon": -3.49664,
+  "text": "A bull keeps turning up at Burghead. Several stones from this headland carry carvings of the animal, a clue to the Picts who lived here. The modern village grew across much of their fort, which once had an upper and a lower enclosure. The carved bulls travelled further: some are now in Elgin and Edinburgh.",
+  "source": {
+   "kind": "heritage",
+   "title": "Aberdeenshire Council — Burghead",
+   "url": "https://aberdeenshire.gov.uk/leisure-sport-and-culture/archaeology/sites-to-visit/burghead"
+  }
+ },
+ {
+  "name": "Lydford Castle",
+  "id": "fort-lydford",
+  "subject": "High medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Lydford, Devon",
+  "lat": 50.64358,
+  "lon": -4.10942,
+  "text": "The mound around Lydford Castle came after the tower. In the thirteenth century people banked earth against a building already used as a prison. What had been its ground floor became an underground cell. Look at the tower from outside and the hill seems to hold it up. In fact, the hill buried part of it.",
+  "source": {
+   "kind": "heritage",
+   "title": "English Heritage — Lydford Law",
+   "url": "https://www.english-heritage.org.uk/visit/places/lydford-castle-and-saxon-town/history/lydford-law"
   }
  }
 ]
