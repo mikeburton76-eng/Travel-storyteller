@@ -43289,5 +43289,56 @@
    "title": "Historic Environment Scotland — Ardoch Roman military complex",
    "url": "https://portal.historicenvironment.scot/designation/SM1601"
   }
+ },
+ {
+  "name": "Monea Castle",
+  "id": "fort-monea",
+  "subject": "Early modern fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Early modern",
+  "placeType": "Castle",
+  "area": "Monea, County Fermanagh",
+  "lat": 54.393,
+  "lon": -7.748,
+  "text": "One of the towers at Monea Castle ended up housing pigeons. When Malcolm Hamilton’s castle was finished in 1619, it stood in a corner of a walled yard called a bawn. Two round towers helped guard that enclosure. One later became a dovecote, giving a building made for watchmen an altogether different set of occupants.",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Monea Castle",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/monea-castle"
+  }
+ },
+ {
+  "name": "Harry Avery’s Castle",
+  "id": "fort-harry-avery",
+  "subject": "Late medieval fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Late medieval",
+  "placeType": "Castle",
+  "area": "Newtownstewart, County Tyrone",
+  "lat": 54.71333,
+  "lon": -7.39307,
+  "text": "The twin towers on this Tyrone hill look like the entrance to a bigger castle. In fact, the building itself served as a tower house. A slot survives where a heavy bar secured the main door. The castle takes its name from Harry Avery O’Neill, a local chief who died in 1392.",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Harry Avery’s Castle",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/harry-averys-castle"
+  }
+ },
+ {
+  "name": "Kinbane Castle",
+  "id": "fort-kinbane",
+  "subject": "Early modern fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Early modern",
+  "placeType": "Castle",
+  "area": "Ballycastle, County Antrim",
+  "lat": 55.229167,
+  "lon": -6.291389,
+  "text": "Kinbane takes its name from the pale chalk headland beneath it. The castle is said to have been built for Colla MacDonnell shortly before 1551. That very year it was captured and partly destroyed. Yet people came back to this narrow piece of coast, and tradition says the castle remained in use into the eighteenth century.",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Kinbane Castle",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/kinbane-castle"
+  }
  }
 ]
