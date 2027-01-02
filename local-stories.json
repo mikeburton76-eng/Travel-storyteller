@@ -43221,5 +43221,73 @@
    "title": "English Heritage — Lydford Law",
    "url": "https://www.english-heritage.org.uk/visit/places/lydford-castle-and-saxon-town/history/lydford-law"
   }
+ },
+ {
+  "name": "Eddisbury Hillfort",
+  "id": "fort-eddisbury",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Hillfort",
+  "area": "Delamere, Cheshire",
+  "lat": 53.220095,
+  "lon": -2.6722066,
+  "text": "Eddisbury’s first fort occupied only half the hill, with guard rooms by the entrance. Later builders took in the western half behind two banks. Centuries later, people came back with a different use for those earthworks. They built huts over the ruined inner bank and used them as homes and workshops.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic England — Eddisbury hillfort",
+   "url": "https://historicengland.org.uk/listing/the-list/list-entry/1013295"
+  }
+ },
+ {
+  "name": "Bratton Camp",
+  "id": "fort-bratton",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Hillfort",
+  "area": "Westbury, Wiltshire",
+  "lat": 51.263856,
+  "lon": -2.1432295,
+  "text": "The white horse on the hillside at Westbury is the youngest of three landmarks here. Above it, Iron Age builders enclosed the hilltop with banks and ditches. Inside their fort lay a long burial mound. It was already about three thousand years old when those builders arrived. The horse came centuries after them both.",
+  "source": {
+   "kind": "heritage",
+   "title": "English Heritage — History of Bratton Camp and White Horse",
+   "url": "https://www.english-heritage.org.uk/visit/places/bratton-camp-and-white-horse/history/"
+  }
+ },
+ {
+  "name": "Tre’r Ceiri",
+  "id": "fort-trer-ceiri",
+  "subject": "Iron Age fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Iron Age",
+  "placeType": "Hillfort",
+  "area": "Yr Eifl, Llŷn Peninsula, Gwynedd",
+  "lat": 52.973992,
+  "lon": -4.424483,
+  "text": "Tre’r Ceiri means ‘town of the giants’. What survives on this Welsh summit is remarkable for its human scale. Inside the stone walls you can trace the outlines of more than a hundred and fifty houses. A spring just outside the enclosure probably supplied the water that people and their animals needed up here.",
+  "source": {
+   "kind": "heritage",
+   "title": "Cadw — Tre’r Ceiri",
+   "url": "https://cadw.gov.wales/sites/default/files/2019-04/InterpplanOrigins_EN.pdf#page=101"
+  }
+ },
+ {
+  "name": "Ardoch Roman Fort",
+  "id": "fort-ardoch",
+  "subject": "Roman fortifications",
+  "collection": "Fortifications and Forgotten Castles",
+  "period": "Roman",
+  "placeType": "Fort",
+  "area": "Braco, Perth and Kinross",
+  "lat": 56.267475,
+  "lon": -3.876044,
+  "text": "At Ardoch, near Braco, the Roman gates have gone, but you can still pick out where all four stood. At two of them, strips of solid ground cross the ditches to the entrances. The earthworks belong to several Roman forts built over one another. Nearby, temporary camps left outlines of their own.",
+  "source": {
+   "kind": "heritage",
+   "title": "Historic Environment Scotland — Ardoch Roman military complex",
+   "url": "https://portal.historicenvironment.scot/designation/SM1601"
+  }
  }
 ]
