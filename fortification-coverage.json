@@ -3,10 +3,10 @@
   "inventories": {
     "Atlas of Hillforts UK subset": {
       "source": "https://doi.org/10.5284/1118744",
-      "cursor": "not started; filter by UK jurisdiction and retain uncertain classifications for review"
+      "cursor": "Derbyshire EN2968 matched. Other UK records remain open."
     },
     "England national and local HERs": {
-      "cursor": "not started"
+      "cursor": "Derbyshire thematic pass: MDR2223, MDR3477, MDR2043 linked; five neighbouring enclosure records deferred. No contiguous county range exhausted."
     },
     "Scotland HES designations and local HERs": {
       "cursor": "Eight individually identified designations linked, no contiguous range exhausted. Continue from unreviewed records, including undesignated sites."
@@ -77,6 +77,69 @@
       "region": "Golspie, Sutherland",
       "storyId": "fort-carn-liath-broch",
       "status": "linked"
+    },
+    {
+      "sourceId": "MDR2223",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR2223",
+      "region": "Derbyshire",
+      "storyId": "fort-mam-tor",
+      "status": "linked"
+    },
+    {
+      "sourceId": "MDR3477",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR3477",
+      "region": "Derbyshire",
+      "storyId": "fort-ball-cross",
+      "status": "linked"
+    },
+    {
+      "sourceId": "MDR2043",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR2043",
+      "region": "Derbyshire",
+      "storyId": "fort-fin-cop",
+      "status": "linked"
+    },
+    {
+      "sourceId": "EN2968",
+      "source": "https://hillforts.arch.ox.ac.uk/records/EN2968.html",
+      "region": "Derbyshire",
+      "storyId": "fort-mam-tor",
+      "status": "linked"
+    },
+    {
+      "sourceId": "MDR1812",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR1812",
+      "status": "deferred",
+      "region": "Derbyshire",
+      "reason": "Date and interpretation unresolved; investigate excavations before assigning a period."
+    },
+    {
+      "sourceId": "MDR7587",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR7587",
+      "status": "deferred",
+      "region": "Derbyshire",
+      "reason": "Prehistoric enclosure confirmed; investigate defensive function before including."
+    },
+    {
+      "sourceId": "MDR2242",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR2242",
+      "status": "deferred",
+      "region": "Derbyshire",
+      "reason": "Separate, unlocated earthwork below Mam Tor; relationship to hillfort unresolved."
+    },
+    {
+      "sourceId": "MDR2084",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR2084",
+      "status": "deferred",
+      "region": "Derbyshire",
+      "reason": "Separate cropmark east of Fin Cop; defensive function unconfirmed."
+    },
+    {
+      "sourceId": "MDR3469",
+      "source": "https://her.derbyshire.gov.uk/Monument/MDR3469",
+      "status": "deferred",
+      "region": "Derbyshire",
+      "reason": "Alleged enclosure near Ball Cross; date and function unconfirmed."
     }
   ],
   "priorStories": [

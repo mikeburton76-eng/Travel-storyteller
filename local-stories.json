@@ -43476,5 +43476,63 @@
    "title": "Historic Environment Scotland — Carn Liath Broch",
    "url": "https://www.historicenvironment.scot/visit/all/carn-liath-broch/history-and-stories/"
   }
+ },
+ {
+  "id": "fort-mam-tor",
+  "name": "Mam Tor Hillfort",
+  "collection": "Fortifications and Forgotten Castles",
+  "subject": "Bronze Age fortifications",
+  "period": "Bronze Age",
+  "placeType": "Hillfort",
+  "area": "Castleton, Derbyshire",
+  "lat": 53.34914,
+  "lon": -1.81069,
+  "text": "On Mam Tor the bank follows the shoulder of the hill, then disappears where the ground drops away. It is tempting to blame the landslip for carrying the defences downhill. But one slip was already here when the fort was built. Its builders may simply have let the broken hillside stand in for a wall.",
+  "source": {
+   "kind": "heritage",
+   "title": "Derbyshire Historic Environment Record — Mam Tor Hillfort",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR2223"
+  },
+  "supportingSources": [
+   {
+    "kind": "heritage",
+    "title": "Atlas of Hillforts — Mam Tor",
+    "url": "https://hillforts.arch.ox.ac.uk/records/EN2968.html"
+   }
+  ]
+ },
+ {
+  "id": "fort-ball-cross",
+  "name": "Ball Cross Hillfort",
+  "collection": "Fortifications and Forgotten Castles",
+  "subject": "Iron Age fortifications",
+  "period": "Iron Age",
+  "placeType": "Hillfort",
+  "area": "Bakewell, Derbyshire",
+  "lat": 53.218469,
+  "lon": -1.660002,
+  "text": "Three stones in the bank at Ball Cross carried a surprise. When archaeologists opened the Iron Age defences above Bakewell, they found hollows and rings carved into stones built into the wall itself. The carvings belonged to an older tradition. What had once been a marked stone had become part of somebody’s building material.",
+  "source": {
+   "kind": "heritage",
+   "title": "Derbyshire Historic Environment Record — Ball Cross Hillfort",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR3477"
+  }
+ },
+ {
+  "id": "fort-fin-cop",
+  "name": "Fin Cop Hillfort",
+  "collection": "Fortifications and Forgotten Castles",
+  "subject": "Iron Age fortifications",
+  "period": "Iron Age",
+  "placeType": "Hillfort",
+  "area": "Ashford-in-the-Water, Derbyshire",
+  "lat": 53.23583,
+  "lon": -1.73694,
+  "text": "The River Wye bends around the foot of Fin Cop, nearly five hundred feet below parts of the hilltop. Trace the fort on a plan and its outline makes sense. The banks curve round to meet the steep slope, while a second ditch runs along only part of the circuit. The hillside itself completes the enclosure.",
+  "source": {
+   "kind": "heritage",
+   "title": "Derbyshire Historic Environment Record — Fin Cop Hillfort",
+   "url": "https://her.derbyshire.gov.uk/Monument/MDR2043"
+  }
  }
 ]
