@@ -15,7 +15,7 @@
       "cursor": "not started"
     },
     "Northern Ireland Sites and Monuments Record": {
-      "cursor": "not started"
+      "cursor": "Twelve state-care castles matched by individual monument number. Continue with unreviewed records across all six counties, including earthworks and other periods. No county or numerical range exhausted."
     },
     "Period-specific inventories": {
       "cursor": "not started; enumerate coverage of Roman, medieval, post-medieval and modern sites against national sources"
@@ -199,6 +199,90 @@
       "region": "Beaumaris, Anglesey",
       "storyId": "fort-beaumaris",
       "status": "linked"
+    },
+    {
+      "sourceId": "ANT 052:059",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/carrickfergus-castle",
+      "region": "Carrickfergus, County Antrim",
+      "storyId": "fort-carrickfergus-castle",
+      "status": "linked"
+    },
+    {
+      "sourceId": "DOW 044:006",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/dundrum-castle",
+      "region": "Dundrum, County Down",
+      "storyId": "fort-dundrum-castle-county-down",
+      "status": "linked"
+    },
+    {
+      "sourceId": "FER 172:031",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/tully-castle",
+      "region": "Lower Lough Erne, County Fermanagh",
+      "storyId": "fort-tully-castle-fermanagh",
+      "status": "linked"
+    },
+    {
+      "sourceId": "FER 191:061",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/monea-castle",
+      "region": "Monea, County Fermanagh",
+      "storyId": "fort-monea",
+      "status": "linked"
+    },
+    {
+      "sourceId": "TYR 017:012",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/harry-averys-castle",
+      "region": "Newtownstewart, County Tyrone",
+      "storyId": "fort-harry-avery",
+      "status": "linked"
+    },
+    {
+      "sourceId": "ANT 004:004",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/kinbane-castle",
+      "region": "Ballycastle, County Antrim",
+      "storyId": "fort-kinbane",
+      "status": "linked"
+    },
+    {
+      "sourceId": "FER 246:057",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/castle-balfour",
+      "region": "Lisnaskea, County Fermanagh",
+      "storyId": "fort-castle-balfour",
+      "status": "linked"
+    },
+    {
+      "sourceId": "TYR 054:001",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/castle-caulfield",
+      "region": "Castlecaulfield, County Tyrone",
+      "storyId": "fort-castle-caulfield",
+      "status": "linked"
+    },
+    {
+      "sourceId": "ANT 002:003",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/dunluce-castle",
+      "region": "Bushmills, County Antrim",
+      "storyId": "fort-dunluce-castle",
+      "status": "linked"
+    },
+    {
+      "sourceId": "DOW 057:003",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/greencastle",
+      "region": "Carlingford Lough, County Down",
+      "storyId": "fort-greencastle-county-down",
+      "status": "linked"
+    },
+    {
+      "sourceId": "DOW 045:020",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/jordans-castle",
+      "region": "Ardglass, County Down",
+      "storyId": "fort-jordans-castle",
+      "status": "linked"
+    },
+    {
+      "sourceId": "DOW 031:006",
+      "source": "https://www.communities-ni.gov.uk/heritage-sites/audleys-castle",
+      "region": "Strangford Lough, County Down",
+      "storyId": "fort-audleys-castle",
+      "status": "linked"
     }
   ],
   "priorStories": [
@@ -260,19 +344,19 @@
       "storyId": "fort-carrickfergus-castle",
       "name": "Carrickfergus Castle",
       "source": "https://www.communities-ni.gov.uk/heritage-sites/carrickfergus-castle",
-      "status": "existing; cross-inventory matching pending"
+      "status": "linked to NISMR ANT 052:059"
     },
     {
       "storyId": "fort-dundrum-castle-county-down",
       "name": "Dundrum Castle, County Down",
       "source": "https://gazetteer.org.uk/place/Dundrum_Castle%2C_Down_332442",
-      "status": "existing; cross-inventory matching pending"
+      "status": "linked to NISMR DOW 044:006"
     },
     {
       "storyId": "fort-tully-castle-fermanagh",
       "name": "Tully Castle, Fermanagh",
       "source": "https://www.communities-ni.gov.uk/heritage-sites/tully-castle",
-      "status": "existing; cross-inventory matching pending"
+      "status": "linked to NISMR FER 172:031"
     },
     {
       "storyId": "fort-portchester-castle",
@@ -422,19 +506,19 @@
       "storyId": "fort-monea",
       "name": "Monea Castle",
       "source": "https://www.communities-ni.gov.uk/heritage-sites/monea-castle",
-      "status": "existing; cross-inventory matching pending"
+      "status": "linked to NISMR FER 191:061"
     },
     {
       "storyId": "fort-harry-avery",
       "name": "Harry Avery’s Castle",
       "source": "https://www.communities-ni.gov.uk/heritage-sites/harry-averys-castle",
-      "status": "existing; cross-inventory matching pending"
+      "status": "linked to NISMR TYR 017:012"
     },
     {
       "storyId": "fort-kinbane",
       "name": "Kinbane Castle",
       "source": "https://www.communities-ni.gov.uk/heritage-sites/kinbane-castle",
-      "status": "existing; cross-inventory matching pending"
+      "status": "linked to NISMR ANT 004:004"
     }
   ]
 }

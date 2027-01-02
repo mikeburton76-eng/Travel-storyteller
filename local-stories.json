@@ -43697,5 +43697,107 @@
   "searchTerms": [
    "Beaumaris Castle"
   ]
+ },
+ {
+  "name": "Castle Balfour",
+  "id": "fort-castle-balfour",
+  "subject": "Early modern fortifications",
+  "period": "Early modern",
+  "placeType": "Castle",
+  "area": "Lisnaskea, County Fermanagh",
+  "lat": 54.248141,
+  "lon": -7.448673,
+  "text": "The kitchen at Castle Balfour still has the remains of a little oven beside a great fireplace. Above these vaulted ground-floor rooms stood a house laid out like the letter T. Sir James Balfour began building here in Lisnaskea around 1618. The shape of the house brought a little of his native Scotland to Fermanagh.",
+  "collection": "Fortifications and Forgotten Castles",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Castle Balfour",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/castle-balfour"
+  }
+ },
+ {
+  "name": "Castle Caulfield",
+  "id": "fort-castle-caulfield",
+  "subject": "Early modern fortifications",
+  "period": "Early modern",
+  "placeType": "Castle",
+  "area": "Castlecaulfield, County Tyrone",
+  "lat": 54.506015,
+  "lon": -6.834185,
+  "text": "Look at the outline of Castle Caulfield today and you see the letter L. Sir Toby Caulfield’s house of 1619 had another wing. That wing disappeared so thoroughly that even the ground where it stood was cut away. The surviving rows of carefully dressed windows give a glimpse of the house when it was whole.",
+  "collection": "Fortifications and Forgotten Castles",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Castle Caulfield",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/castle-caulfield"
+  }
+ },
+ {
+  "name": "Dunluce Castle",
+  "id": "fort-dunluce-castle",
+  "subject": "Early modern fortifications",
+  "period": "Early modern",
+  "placeType": "Castle",
+  "area": "Bushmills, County Antrim",
+  "lat": 55.211106,
+  "lon": -6.579716,
+  "text": "At Dunluce the cliff edge has helped shape the stories told about the castle. One tale has the kitchens falling into the sea on a stormy night in 1639. The written trail starts earlier: the MacQuillans built here around 1500, and by 1513 their clifftop stronghold had already found its way into the records.",
+  "collection": "Fortifications and Forgotten Castles",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Dunluce Castle",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/dunluce-castle"
+  }
+ },
+ {
+  "name": "Greencastle, County Down",
+  "id": "fort-greencastle-county-down",
+  "subject": "High medieval fortifications",
+  "period": "High medieval",
+  "placeType": "Castle",
+  "area": "Carlingford Lough, County Down",
+  "lat": 54.040388,
+  "lon": -6.097249,
+  "text": "From Greencastle on the County Down shore, another castle is visible across Carlingford Lough. Ships entering the narrow channel passed within sight of both. Greencastle went up around 1250. More than three centuries and several changes of hands later, it was still staffed by a garrison in Queen Elizabeth’s reign.",
+  "collection": "Fortifications and Forgotten Castles",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Greencastle, County Down",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/greencastle"
+  }
+ },
+ {
+  "name": "Jordan’s Castle",
+  "id": "fort-jordans-castle",
+  "subject": "Late medieval fortifications",
+  "period": "Late medieval",
+  "placeType": "Tower house",
+  "area": "Ardglass, County Down",
+  "lat": 54.25894,
+  "lon": -5.605266,
+  "text": "Jordan’s Castle rises four storeys beside Ardglass harbour. Two little towers project from its northern face. One held the stairs and the other the toilets. Those ordinary provisions must have mattered to the Jordan family when the O’Neills blockaded the house. The blockade lasted three years, ending in 1601.",
+  "collection": "Fortifications and Forgotten Castles",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Jordan’s Castle",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/jordans-castle"
+  }
+ },
+ {
+  "name": "Audley’s Castle",
+  "id": "fort-audleys-castle",
+  "subject": "Late medieval fortifications",
+  "period": "Late medieval",
+  "placeType": "Tower house",
+  "area": "Strangford Lough, County Down",
+  "lat": 54.37944,
+  "lon": -5.57186,
+  "text": "Audley’s Castle had a second career as part of a garden. The Ward family bought the tower and its estate in 1646. By 1738 they were using it to catch the eye at the far end of Temple Water, their artificial lake. A medieval tower house had become the finishing touch to a carefully planned view.",
+  "collection": "Fortifications and Forgotten Castles",
+  "source": {
+   "kind": "heritage",
+   "title": "Department for Communities — Audley’s Castle",
+   "url": "https://www.communities-ni.gov.uk/heritage-sites/audleys-castle"
+  }
  }
 ]
